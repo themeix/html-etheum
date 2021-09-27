@@ -4,15 +4,7 @@
   $(window).on('load',function(){
     var preLoder = $(".preloader");         
     preLoder.fadeOut(1500);
-  });  
-  /*  Fixed Header*/
-  $(window).scroll(function() {
-    if ($(this).scrollTop() > 0) {
-        $(".header-area").addClass("header-sticky");
-    } else {
-        $(".header-area").removeClass("header-sticky");  
-    }
-  });   
+  });    
    /*  Mobile Menu */
    $(".mobile-toggle").on("click", function () {
     $(this).toggleClass("open");
@@ -112,11 +104,16 @@ $('.image-popup').magnificPopup({
     duration: 300 
   }
 });
-  /* LocomotiveScroll Js */
-const scroller = new LocomotiveScroll({
-  el: document.querySelector('[data-scroll-main]'),
-  smooth: true   
-});
+  /* Aos Js */
+  AOS.init({
+    offset: 0, 
+    delay: 0,  
+    duration: 1000,             
+    easing: 'ease', 
+    once: true,
+    mirror: true,
+    anchorPlacement: 'top-center',
+}); 
 /*  Video-popup  */
 $('.video-popup').magnificPopup({
   type: 'iframe',

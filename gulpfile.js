@@ -13,7 +13,7 @@
     */
     var File_Name = 'html-etheum.zip';
     var CSS_Files = [  
-        './node_modules/locomotive-scroll/dist/locomotive-scroll.min.css',
+        './node_modules/aos/dist/aos.css',
         './node_modules/slick-carousel/slick/slick.css',
         './node_modules/prismjs/themes/prism.css',
         './node_modules/magnific-popup/dist/magnific-popup.css',
@@ -25,7 +25,7 @@
     var JS_Files = [
         './node_modules/jquery/dist/jquery.min.js',
         './node_modules/jquery.easing/jquery.easing.min.js',  	
-        './node_modules/locomotive-scroll/dist/locomotive-scroll.min.js',  	
+        './node_modules/aos/dist/aos.js',
         './node_modules/slick-carousel/slick/slick.min.js',  	
         './node_modules/prismjs/prism.js',
         './node_modules/fitvids/dist/fitvids.min.js',
@@ -35,7 +35,7 @@
         './assets/js/app.js'
     ];
     var Production_CSS_Files = [ 
-        './dist/production/assets/css/locomotive-scroll.min.css',
+        './dist/production/assets/css/aos.css',
         './dist/production/assets/css/slick.css',
         './dist/production/assets/css/prism.css',
         './dist/production/assets/css/magnific-popup.css',
@@ -47,7 +47,7 @@
     var Production_JS_Files = [ 
         './dist/production/assets/js/jquery.min.js',
         './dist/production/assets/js/jquery.easing.min.js',  	
-        './dist/production/assets/js/locomotive-scroll.min.js',  	
+        './dist/production/assets/js/aos.js',  	
         './dist/production/assets/js/slick.min.js',  	
         './dist/production/assets/js/prism.js',
         './dist/production/assets/js/fitvids.min.js',
