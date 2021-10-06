@@ -114,20 +114,6 @@ $('.image-popup').magnificPopup({
     mirror: true,
     anchorPlacement: 'top-center',
 }); 
-/*  Video-popup  */
-$('.video-popup').magnificPopup({
-  type: 'iframe',
-  iframe: {
-      patterns: {
-          youtube: {
-              index: 'youtube.com/',
-              id: 'v=',
-              src: 'http://www.youtube.com/embed/%id%?autoplay=1'
-          },
-      },
-      srcAction: 'iframe_src',
-  }
-});
   /*  Nice results */
    $(document).ready(function() {
     $('.multiple-select').niceSelect();   
