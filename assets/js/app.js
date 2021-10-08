@@ -114,6 +114,13 @@ $('.image-popup').magnificPopup({
     mirror: true,
     anchorPlacement: 'top-center',
 }); 
+  /*  clipboard.js  */
+  var clipboard = new ClipboardJS('.clipboard');  
+  /*  Clock timer */
+  var customtimestamp = new Date();
+  customtimestamp = customtimestamp.getTime();
+  customtimestamp = customtimestamp+1123200000+10800000+14000;
+  $("#clock1").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
   /*  Nice results */
    $(document).ready(function() {
     $('.multiple-select').niceSelect();   

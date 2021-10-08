@@ -32,6 +32,8 @@
         './node_modules/infinite-scroll/dist/infinite-scroll.pkgd.min.js',
         './node_modules/magnific-popup/dist/jquery.magnific-popup.min.js',
         './node_modules/jquery-nice-select/js/jquery.nice-select.min.js', 
+        './node_modules/jquery-clock-plugin/jqClock.min.js', 
+        './node_modules/clipboard/dist/clipboard.min.js', 
         './assets/js/app.js'
     ];
     var Production_CSS_Files = [ 
@@ -54,6 +56,8 @@
         './dist/production/assets/js/infinite-scroll.pkgd.min.js',
         './dist/production/assets/js/jquery.magnific-popup.min.js',
         './dist/production/assets/js/jquery.nice-select.min.js', 
+        './dist/production/assets/js/jqClock.min.js', 
+        './dist/production/assets/js/clipboard.min.js', 
         './dist/production/assets/js/app.js'
     ];
     /*
