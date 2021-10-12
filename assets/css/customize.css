@@ -55,13 +55,7 @@ body::-webkit-scrollbar-thumb {
   top: 20px;
   transform: rotate(45deg);
 } 
-@media only screen and (max-width: 1024px) {
-  .mobile-menu{
-    overflow-y: auto;
-    max-height: 32rem;      
-  }  
-}
-@media only screen and (min-width: 1024px) {
+@media only screen and (min-width: 976px) { 
   .mobile-menu .dropdown .submenu, 
   .mobile-menu .dropdown .author-submenu{ 
     opacity: 0;
@@ -132,7 +126,20 @@ body::-webkit-scrollbar-thumb {
     position: absolute;
 
 }
-.section-title .section-btn::before{
+.section-title .section-breadcrumb a{
+  background-image: url(../images/breadcrumb-line-icon.svg);
+  background-position: right;
+  background-repeat: no-repeat; 
+}
+.section-title .section-breadcrumb a:last-child{
+  background-image: none;
+}
+/* READMORE BTN STYLES */
+.readmore-btn span{
+  position: relative; 
+  z-index: 3;
+}
+.readmore-btn::before{
   content: "";
   background-image: url(../images/section-arrow-icon.svg);
   display: block;
@@ -141,8 +148,9 @@ body::-webkit-scrollbar-thumb {
   right: 0;
   top: 5px;
   position: absolute;
+  z-index: 2;
 }
-.section-title .section-btn::after{
+.readmore-btn::after{
   content: "";
   background-color: var(--teal-300);
   display: block;
@@ -151,19 +159,11 @@ body::-webkit-scrollbar-thumb {
   right: 0;
   bottom: 2px;
   position: absolute; 
-  z-index: -1;
+  z-index: 1;
   transition: .4s ease-in; 
 }
-.section-title .section-btn:hover:after{
+.readmore-btn:hover:after{
   height: 12px;
-}
-.section-title .section-breadcrumb a{
-  background-image: url(../images/breadcrumb-line-icon.svg);
-  background-position: right;
-  background-repeat: no-repeat; 
-}
-.section-title .section-breadcrumb a:last-child{
-  background-image: none;
 }
 /* START BORDER GRADIENT STYLES */
 .border-gradient {
