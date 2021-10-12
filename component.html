@@ -24,42 +24,54 @@
           <img class="h-10" src="assets/images/header-logo.svg" alt="title">
           </a>
           <div class="w-full flex-grow lg:flex lg:items-center lg:w-auto">
-             <ul class="mobile-menu bg-white lg:bg-transparent shadow lg:shadow-none absolute lg:relative inset-x-0 hidden lg:flex lg:flex-grow items-center font-semibold mt-8 lg:mt-0 mobile-hover">
+             <ul class="mobile-menu bg-white lg:bg-transparent shadow lg:shadow-none absolute lg:relative inset-x-0 hidden lg:flex lg:flex-grow items-center mt-8 lg:mt-0 mobile-hover">
                 <li class="relative dropdown lg:mr-4">
                    <a class="p-4 flex items-center text-coolGray-600 font-normal transition-all duration-500 hover:text-teal-400 arrow" href="#"> Home <span class="leading-6 text-2xl text-center bg-coolGray-200 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
-                   <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-44 transition-all duration-500 submenu">
+                   <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-44 submenu">
                       <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition-all duration-500 hover:text-teal-400" href="index.html"> Home v1</a></li>
                    </ul>
                 </li>
                 <li class="relative dropdown lg:mr-4">
                    <a class="p-4 flex items-center text-coolGray-600 font-normal transition-all duration-500 hover:text-teal-400 arrow" href="#"> Pages  <span class="leading-6 text-2xl text-center bg-coolGray-200 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
-                   <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-44 transition-all duration-500 submenu">
+                   <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-44 submenu">
                       <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition-all duration-500 hover:text-teal-400" href="create-item.html"> Create Item </a></li>
                       <li class="relative dropdown">
                          <a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition-all duration-500 hover:text-teal-400 arrow" href="#"> Authors <span class="leading-6 text-2xl text-center bg-coolGray-200 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
-                         <ul class="hidden lg:block bg-white lg:absolute top-0 left-full lg:shadow lg:w-44 transition-all duration-500 submenu">
+                         <ul class="hidden lg:block bg-white lg:absolute top-0 left-full lg:shadow lg:w-44 submenu">
                             <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition-all duration-500 hover:text-teal-400" href="creator-published.html">Authors</a></li>
                          </ul>
                       </li>
                       <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition-all duration-500 hover:text-teal-400" href="404.html"> 404 </a></li>
                    </ul>
                 </li>
+                <li class="relative lg:mr-4">
+                  <a class="p-4 flex items-center text-coolGray-600 font-normal transition-all duration-500 hover:text-teal-400 arrow" href="#"> Pages</a>
+                </li>
+                <li class="relative lg:mr-4">
+                  <a class="p-4 flex items-center text-coolGray-600 font-normal transition-all duration-500 hover:text-teal-400 arrow" href="#"> Pages</a>
+                </li>
+                <li class="relative lg:mr-4">
+                  <a class="p-4 flex items-center text-coolGray-600 font-normal transition-all duration-500 hover:text-teal-400 arrow" href="#"> Pages</a>
+                </li>
+                <li class="relative lg:mr-4">
+                  <a class="p-4 flex items-center text-coolGray-600 font-normal transition-all duration-500 hover:text-teal-400 arrow" href="#"> Pages</a>
+                </li>
              </ul>
-             <form class="w-full max-w-sm">
+             <form class="hidden xl:flex w-full max-w-sm">
               <div class="relative flex items-center">
                   <img class="w-4 absolute top-4 left-4" src="assets/images/search-icon.svg" alt="title">
                   <input class="w-full border border-coolGray-300 placeholder-coolGray-300 rounded focus:outline-none focus:shadow-lg px-10 py-3" type="text" placeholder="Type to search">
               </div>
             </form>
-              <ul class="mobile-menu flex flex-shrink-0">
-                 <li class="relative ml-4">
+              <ul class="mobile-menu flex">
+                 <li class="hidden xl:flex relative ml-4">
                   <a href="#" class="w-10 h-10 flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100"><img class="h-4" src="assets/images/wallet-icon.svg" alt="title"></a>
                  </li>
-                 <li class="relative ml-4">
+                 <li class="hidden xl:flex relative ml-4">
                   <a href="#" class="w-10 h-10 flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100"><span class="relative"><img class="h-5" src="assets/images/alert-bell-icon.svg" alt="title"><img class="w-2 absolute top-0 right-0" src="assets//images/alert-live-icon.svg" alt="title"></span></a>
                  </li>
-                 <li class="relative dropdown ml-4"><a href="#" class="flex items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100 pr-4"><img class="w-10 h-10 border border-2 border-teal-100 object-cover rounded-full flex-shrink-0 mr-3" src="assets/images/author/3.jpg" title="ittle">5.42 ETH</a>
-                   <ul class="hidden lg:block bg-white lg:absolute rounded top-full right-0 shadow-lg lg:w-60 transition-all duration-500 submenu">
+                 <li class="hidden lg:flex relative dropdown ml-4"><a href="#" class="flex items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100 pr-4"><img class="w-10 h-10 border border-2 border-teal-100 object-cover rounded-full flex-shrink-0 mr-3" src="assets/images/author/3.jpg" title="ittle">5.42 ETH</a>
+                   <ul class="hidden lg:block bg-white lg:absolute rounded top-full right-0 shadow-lg lg:w-60 submenu">
                       <li><p class="px-4 pt-4 flex items-center text-teal-400 font-bold transition-all duration-500 hover:text-teal-400">S. Robert</p> <span class="px-4 pb-2 flex justify-between items-center break-all text-coolGray-600 font-normal transition-all duration-500 hover:text-teal-400"> <span id="profile2">1xd071cd262bcd34</span> <span class="clipboard" data-clipboard-target="#profile2"><img class="w-4 h-4 flex-shrink-0 cursor-pointer ml-4" src="assets/images/profile-copy.svg" title="title"></span></span></li>
                       <li><a class="px-4 py-2 border-b border-coolGray-300 flex items-center text-coolGray-600 font-medium transition-all duration-500 hover:text-teal-400" href="creator-published.html">My Profile</a></li>
                       <li><a class="px-4 py-2 border-b border-coolGray-300 flex items-center text-coolGray-600 font-medium transition-all duration-500 hover:text-teal-400" href="create.html">Create Item</a></li>
