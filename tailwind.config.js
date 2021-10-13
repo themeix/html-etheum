@@ -44,6 +44,7 @@ module.exports = {
           "teal-300": "#5EEAD4",      
           "teal-200": "#99F6E4",      
           "teal-100": "#00CDAC",       
+          "teal-50": "#e7fffb",       
           "yellow-400": "#FACC15",      
           "yellow-100": "#FEF9C3",      
           "yellow-50": "#FEFCE8",      
