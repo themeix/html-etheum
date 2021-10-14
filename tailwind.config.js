@@ -35,6 +35,7 @@ module.exports = {
           "coolGray-400": "#9CA3AF",      
           "coolGray-300": "#D1D5DB",      
           "coolGray-200": "#E5E7EB",      
+          "coolGray-50": "#F9FAFB",      
           "blue-500": "#3B82F6",      
           "lightBlue-500": "#0EA5E9",      
           "purple-500": "#A855F7",      
@@ -58,6 +59,9 @@ module.exports = {
           "lime-50": "#F7FEE7",      
           "white": "#FFFFFF",      
         }, 
+        borderWidth: { 
+         '8': '16px',
+        },
         borderRadius: {
         'sm': '4px',
           DEFAULT: '8px',
