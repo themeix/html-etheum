@@ -179,6 +179,9 @@ body::-webkit-scrollbar-thumb {
 .btn-gradient:hover img {
   filter:none; 
 }
+.social-share a:hover img { 
+  filter: brightness(0) invert(1); 
+} 
 /* START ANIMATION STYLES */ 
 @keyframes animate_1 {
   0% {
