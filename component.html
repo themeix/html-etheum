@@ -16,531 +16,536 @@
    </head>
    <body>
       <main class="main-area">
-      <header class="header-area w-full py-6">
-         <div class="relative px-4 2xl:px-28 z-20">
-            <nav class="flex items-center justify-between relative">
-               <a href="index.html" class="flex items-center flex-shrink-0 mr-6">
-               <img class="h-10" src="assets/images/header-logo.svg" alt="title">
-               </a>
-               <div class="w-full flex-grow lg:flex lg:items-center lg:w-auto">
-                  <ul class="mobile-menu bg-white lg:bg-transparent shadow lg:shadow-none absolute lg:relative inset-x-0 hidden lg:flex lg:flex-grow items-center mt-8 lg:mt-0 mobile-hover">
-                     <li class="relative dropdown lg:mr-4">
-                        <a class="p-4 flex items-center text-coolGray-600 font-mediumtransition duration-500 hover:text-teal-400 arrow" href="#"> Explore <span class="leading-6 text-2xl text-center bg-coolGray-200 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
-                        <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-44 submenu">
-                           <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="index.html"> Home v1</a></li>
-                        </ul>
-                     </li>
-                     <li class="relative dropdown lg:mr-4">
-                        <a class="p-4 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Pages  <span class="leading-6 text-2xl text-center bg-coolGray-200 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
-                        <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-44 submenu">
-                           <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="create-item.html"> Create Item </a></li>
-                           <li class="relative dropdown">
-                              <a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 arrow" href="#"> Authors <span class="leading-6 text-2xl text-center bg-coolGray-200 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
-                              <ul class="hidden lg:block bg-white lg:absolute top-0 left-full lg:shadow lg:w-44 submenu">
-                                 <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="creator-published.html">Authors</a></li>
-                              </ul>
-                           </li>
-                           <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="404.html"> 404 </a></li>
-                        </ul>
-                     </li>
-                     <li class="relative lg:mr-4">
-                        <a class="p-4 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Activity</a>
-                     </li>
-                     <li class="relative lg:mr-4">
-                        <a class="p-4 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Blog</a>
-                     </li>
-                     <li class="relative lg:mr-4">
-                        <a class="p-4 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Rankings</a>
-                     </li>
-                  </ul>
-                  <form class="hidden xl:flex w-full max-w-sm">
-                     <div class="relative w-full flex items-center">
-                        <img class="w-4 absolute top-3 left-4" src="assets/images/search-icon.svg" alt="title">
-                        <input class="w-full border bg-white border-coolGray-300 placeholder-coolGray-300 rounded transition duration-500 focus:outline-none focus:shadow-lg px-10 py-2" type="text" placeholder="Type to search">
-                     </div>
-                  </form>
-                  <ul class="mobile-menu flex">
-                     <li class="hidden xl:flex relative ml-4">
-                        <a href="#popup-modal" class="popup-modal w-10 h-10 flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100"><img class="h-4" src="assets/images/wallet-icon.svg" alt="title"></a>
-                     </li>
-                     <li class="hidden lg:flex relative dropdown ml-4">
-                        <a href="#" class="w-10 h-10 flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100"><span class="relative"><img class="h-5" src="assets/images/alert-bell-icon.svg" alt="title"><img class="w-2 absolute top-0 right-0" src="assets//images/alert-live-icon.svg" alt="title"></span></a>
-                        <ul class="hidden lg:block bg-white lg:absolute rounded top-full right-0 shadow-lg lg:w-72 px-6 py-2 submenu">
-                           <li class="py-2 border-b border-coolGray-300">
-                              <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="item-details.html">Visa Kitties Crypto Punk</a></h4>
-                              <p class="text-coolGray-600 text-sm font-normal mb-1">Item listed for 1.4 ETH by @<a href="creator.html" class="font-medium transition duration-500 hover:text-teal-400">Nikky_Smith</a>  </p>
-                              <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
-                           </li>
-                           <li class="py-2 border-b border-coolGray-300">
-                              <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="item-details.html">Visa Kitties Crypto Punk</a></h4>
-                              <p class="text-coolGray-600 text-sm font-normal mb-1">Purchased by @<a href="creator.html" class="font-medium transition duration-500 hover:text-teal-400">Philip_Hobs</a> for 0.16 ETH from  @<a href="creator.html" class="font-medium transition duration-500 hover:text-teal-400">Alex</a> </p>
-                              <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
-                           </li>
-                           <li class="pt-2">
-                              <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="item-details.html">Jhon Doe</a></h4>
-                              <p class="text-coolGray-600 text-sm font-normal mb-1">Purchased by @<a href="creator.html" class="font-medium transition duration-500 hover:text-teal-400">Philip_Hobs</a> </p>
-                              <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
-                           </li>
-                        </ul>
-                     </li>
-                     <li class="hidden lg:flex relative dropdown ml-4">
-                        <a href="#" class="flex items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100 pr-4"><img class="w-10 h-10 border border-2 border-teal-100 object-cover rounded-full flex-shrink-0 mr-3" src="assets/images/author/3.jpg" title="ittle">5.42 ETH</a>
-                        <ul class="hidden lg:block bg-white lg:absolute rounded top-full right-0 shadow-lg lg:w-60 px-6 py-2 submenu">
-                           <li>
-                              <p class="pt-4 flex items-center text-teal-400 font-bold transition duration-500 hover:text-teal-400">S. Robert</p>
-                              <span class="pb-2 flex justify-between items-center break-all text-sm text-coolGray-600 font-normal transition duration-500 hover:text-teal-400"> <span id="profile2">1xd071cd262bcd34</span> <span class="clipboard" data-clipboard-target="#profile2"><img class="h-3 flex-shrink-0 cursor-pointer ml-4" src="assets/images/profile-copy.svg" title="title"></span></span>
-                           </li>
-                           <li><a class="py-2 border-b border-coolGray-300 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400" href="creator-published.html">My Profile</a></li>
-                           <li><a class="py-2 border-b border-coolGray-300 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400" href="create.html">Create Item</a></li>
-                           <li><a class="py-2 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400" href="login.html">Logout</a></li>
-                        </ul>
-                     </li>
-                  </ul>
-               </div>
-               <button class="bg-coolGray-200 mobile-toggle block lg:hidden">
+         <header class="header-area w-full py-6">
+            <div class="relative px-4 2xl:px-28 z-20">
+               <nav class="flex items-center justify-between relative">
+                  <a href="index.html" class="flex items-center flex-shrink-0 mr-6">
+                  <img class="h-10" src="assets/images/header-logo.svg" alt="title">
+                  </a>
+                  <div class="w-full flex-grow lg:flex lg:items-center lg:w-auto">
+                     <ul class="mobile-menu bg-white lg:bg-transparent shadow lg:shadow-none absolute lg:relative inset-x-0 hidden lg:flex lg:flex-grow items-center mt-8 lg:mt-0 mobile-hover">
+                        <li class="relative dropdown lg:mr-4">
+                           <a class="p-4 flex items-center text-coolGray-600 font-mediumtransition duration-500 hover:text-teal-400 arrow" href="#"> Explore <span class="leading-6 text-2xl text-center bg-coolGray-200 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
+                           <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-44 submenu">
+                              <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="index.html"> Home v1</a></li>
+                           </ul>
+                        </li>
+                        <li class="relative dropdown lg:mr-4">
+                           <a class="p-4 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Pages  <span class="leading-6 text-2xl text-center bg-coolGray-200 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
+                           <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-44 submenu">
+                              <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="create-item.html"> Create Item </a></li>
+                              <li class="relative dropdown">
+                                 <a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 arrow" href="#"> Authors <span class="leading-6 text-2xl text-center bg-coolGray-200 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
+                                 <ul class="hidden lg:block bg-white lg:absolute top-0 left-full lg:shadow lg:w-44 submenu">
+                                    <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="creator-published.html">Authors</a></li>
+                                 </ul>
+                              </li>
+                              <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="404.html"> 404 </a></li>
+                           </ul>
+                        </li>
+                        <li class="relative lg:mr-4">
+                           <a class="p-4 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Activity</a>
+                        </li>
+                        <li class="relative lg:mr-4">
+                           <a class="p-4 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Blog</a>
+                        </li>
+                        <li class="relative lg:mr-4">
+                           <a class="p-4 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Rankings</a>
+                        </li>
+                     </ul>
+                     <form class="hidden xl:flex w-full max-w-sm">
+                        <div class="relative w-full flex items-center">
+                           <button type="submit"><img class="w-4 absolute top-3 left-4" src="assets/images/search-icon.svg" alt="title"></button>
+                           <input class="w-full border bg-white border-coolGray-300 placeholder-coolGray-300 rounded transition duration-500 focus:outline-none focus:shadow-lg px-10 py-2" type="text" placeholder="Type to search">
+                        </div>
+                     </form>
+                     <ul class="mobile-menu flex">
+                        <li class="flex lg:hidden relative ml-auto mr-14">
+                           <a href="#popup-search" class="popup-modal w-10 h-10 flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100"><img class="h-4" src="assets/images/search-icon-white.svg" alt="title"></a>
+                        </li>
+                        <li class="hidden xl:flex relative ml-4">
+                           <a href="#popup-modal" class="popup-modal w-10 h-10 flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100"><img class="h-4" src="assets/images/wallet-icon.svg" alt="title"></a>
+                        </li>
+                        <li class="hidden lg:flex relative dropdown ml-4">
+                           <a href="#" class="w-10 h-10 flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100"><span class="relative"><img class="h-5" src="assets/images/alert-bell-icon.svg" alt="title"><img class="w-2 absolute top-0 right-0" src="assets//images/alert-live-icon.svg" alt="title"></span></a>
+                           <ul class="hidden lg:block bg-white lg:absolute rounded top-full right-0 shadow-lg lg:w-72 px-6 py-2 submenu">
+                              <li class="py-2 border-b border-coolGray-300">
+                                 <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="item-details.html">Visa Kitties Crypto Punk</a></h4>
+                                 <p class="text-coolGray-600 text-sm font-normal mb-1">Item listed for 1.4 ETH by @<a href="creator.html" class="font-medium transition duration-500 hover:text-teal-400">Nikky_Smith</a>  </p>
+                                 <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
+                              </li>
+                              <li class="py-2 border-b border-coolGray-300">
+                                 <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="item-details.html">Visa Kitties Crypto Punk</a></h4>
+                                 <p class="text-coolGray-600 text-sm font-normal mb-1">Purchased by @<a href="creator.html" class="font-medium transition duration-500 hover:text-teal-400">Philip_Hobs</a> for 0.16 ETH from  @<a href="creator.html" class="font-medium transition duration-500 hover:text-teal-400">Alex</a> </p>
+                                 <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
+                              </li>
+                              <li class="pt-2">
+                                 <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="item-details.html">Jhon Doe</a></h4>
+                                 <p class="text-coolGray-600 text-sm font-normal mb-1">Purchased by @<a href="creator.html" class="font-medium transition duration-500 hover:text-teal-400">Philip_Hobs</a> </p>
+                                 <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
+                              </li>
+                           </ul>
+                        </li>
+                        <li class="hidden lg:flex relative dropdown ml-4">
+                           <a href="#" class="flex items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100 pr-4"><img class="w-10 h-10 border border-2 border-teal-100 object-cover rounded-full flex-shrink-0 mr-3" src="assets/images/author/3.jpg" title="ittle">5.42 ETH</a>
+                           <ul class="hidden lg:block bg-white lg:absolute rounded top-full right-0 shadow-lg lg:w-60 px-6 py-2 submenu">
+                              <li>
+                                 <p class="pt-4 flex items-center text-teal-400 font-bold transition duration-500 hover:text-teal-400">S. Robert</p>
+                                 <span class="pb-2 flex justify-between items-center break-all text-sm text-coolGray-600 font-normal transition duration-500 hover:text-teal-400"> <span id="profile2">1xd071cd262bcd34</span> <span class="clipboard" data-clipboard-target="#profile2"><img class="h-3 flex-shrink-0 cursor-pointer ml-4" src="assets/images/profile-copy.svg" title="title"></span></span>
+                              </li>
+                              <li><a class="py-2 border-b border-coolGray-300 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400" href="creator-published.html">My Profile</a></li>
+                              <li><a class="py-2 border-b border-coolGray-300 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400" href="create.html">Create Item</a></li>
+                              <li><a class="py-2 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400" href="login.html">Logout</a></li>
+                           </ul>
+                        </li>
+                     </ul>
+                  </div>
+                  <button class="bg-coolGray-200 mobile-toggle block lg:hidden">
                   <span class="bg-coolGray-600"></span>
                   <span class="bg-coolGray-600"></span>
                   <span class="bg-coolGray-600"></span>  
-               </button> 
-            </nav>
-         </div>
-         <div id="popup-modal" class="max-w-lg m-auto bg-white rounded shadow-lg zoom-anim-dialog mfp-hide p-10">
-            <h3 class="text-coolGray-900 font-bold text-center text-2xl my-6">Connect Wallet</h3>
-             <p class="text-coolGray-900 font-medium text-center mb-6">Scan OR code</p>
-             <img class="w-full md:w-72 m-auto mb-6" src="assets/images/QR-code-Transparent.png" alt="title">
-             <a href="#" class="flex justify-center items-center border border-teal-400 text-white font-medium rounded px-6 py-3 transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100">Download Now</a>
-         </div>
-      </header>
-      <div class="container">
-         <div class="component-section mb-10">
-            <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">button</h2>
-            <div class="">
-               <a href="item-details-2.html" class="btn-gradient flex items-center justify-center border text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-teal-400 px-4 py-2"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/buy-now-icon.svg" alt="link"> BUY NOW</a>
-            
-               <a href="#" class="inline-flex items-center border border-teal-400 text-white font-medium rounded-full px-6 py-3 transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100"><img class="transition duration-300 w-4 h-4 mr-2 animate-spin" src="assets/images/loadmore-icon.svg" alt="link"> LOAD MORE</a>
-
-               <a href="#" class="inline-flex items-center border border-2 text-xl border-teal-400 text-white font-bold rounded-full px-8 p-3.5 transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100">EXPLORE ITEMS</a> 
-
-               <a href="#" class="flex items-center justify-center border btn-gradient text-coolGray-600 text-sm font-medium rounded-full transition duration-500 hover:text-teal-400 px-4 py-2"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/plus-icon.svg" alt="link"> FOLLOWD</a>
-
-               <a href="#" class="flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-full px-4 py-2 transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/plus-icon-white.svg" alt="link"> FOLLOW</a>
-
-               <a href="#" class="cursor-not-allowed	flex justify-center items-center border border-gray-50 text-coolGray-400 text-sm font-medium rounded-full px-4 py-2 transition duration-500 bg-gray-50"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/plus-icon-gray.svg" alt="link"> FOLLOWED</a>
-
-               <a href="#" class="inline-flex items-center border border-2 border-gray font-medium rounded-full px-6 py-2.5 transition duration-500"> LOAD MORE</a> 
+                  </button> 
+               </nav>
             </div>
-         </div>
-         <div class="component-section mb-10">
-            <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Creator Card</h2>
-            <div class="grid gap-4 grid-cols-4">
-               <div class="card-creator-style p-4 bg-white shadow rounded transition duration-500 hover:shadow-lg">
-                  <div class="card-creator-image relative mb-6">
-                     <img class="w-full object-cover h-20 rounded" src="assets/images/author-bg/1.jpg" alt="title">
-                     <div class="card-creator-author flex w-20 ml-auto mr-auto relative -mt-10"><img class="w-20 h-20 object-cover rounded-lg" src="assets/images/author/1.jpg" alt="title"><span class="flex justify-center items-center bg-blue-500 w-6 h-6 rounded-full absolute bottom-1 -right-0.5"><img class="w-3 h-3" src="assets/images/sign-icon.svg" alt="title"></span></div>
+            <div id="popup-search" class="max-w-lg m-auto bg-white rounded shadow-lg zoom-anim-dialog mfp-hide p-10">
+               <form class="flex w-full max-w-sm mt-8">
+                  <div class="relative w-full flex items-center">
+                     <button type="submit"><img class="w-4 absolute top-5 left-4" src="assets/images/search-icon.svg" alt="title"></button>
+                     <input class="w-full border bg-white border-coolGray-300 placeholder-coolGray-300 rounded transition duration-500 focus:outline-none focus:shadow-lg px-10 py-4" type="text" placeholder="Type to search">
                   </div>
-                  <div class="card-creator-intro relative mb-4">
-                     <h4 class="text-coolGray-900 font-bold text-center transition duration-500 hover:text-teal-400"><a href="creator.html">Steven Robart</a></h4>
-                     <div class="flex items-center justify-center">
-                        <p class="text-coolGray-600 font-normal" id="foo2">0xd07dc42.....243 </p>
-                        <button type="button" class="clipboard" data-clipboard-target="#foo2"><img class="ml-2 h-4" src="assets/images/copy-icon.svg" alt="title"></button>
-                     </div>
-                  </div>
-                  <div class="social-share flex items-center justify-center mb-4"> 
-                     <a class="flex items-center justify-center w-8 h-8 bg-white rounded-lg border border-teal-400 transition duration-500 hover:bg-teal-400 mr-2" href="https://www.themeix.com"><img class="w-3 h-3" src="assets/images/website-icon.svg" alt="title"></a>
-                     <a class="flex items-center justify-center w-8 h-8 bg-white rounded-lg border border-teal-400 transition duration-500 hover:bg-teal-400 mr-2" href="https://www.instagram.com"><img class="w-3 h-3" src="assets/images/instagram-icon.svg" alt="title"></a>
-                     <a class="flex items-center justify-center w-8 h-8 bg-white rounded-lg border border-teal-400 transition duration-500 hover:bg-teal-400 mr-2" href="https://www.twitter.com"><img class="w-3 h-3" src="assets/images/twitter-icon.svg" alt="title"></a>
-                     <a class="flex items-center justify-center w-8 h-8 bg-white rounded-lg border border-teal-400 transition duration-500 hover:bg-teal-400" href="https://www.facebook.com"><img class="w-3 h-3" src="assets/images/facebook-icon.svg" alt="title"></a>
-                  </div>
-                  <div class="card-creator-info flex items-center justify-between mb-6">
-                     <div class="text-center">
-                        <h5 class="text-coolGray-900 font-bold">890</h5>
-                        <p class="leading-4	text-sm font-normal text-coolGray-600">Followers</p>
-                     </div>
-                     <div class="text-center">
-                        <h5 class="text-coolGray-900 font-bold">17</h5>
-                        <p class="leading-4	text-sm font-normal text-coolGray-600">Items</p>
-                     </div>
-                  </div>
-                  <a href="creator.html" class="flex items-center justify-center border btn-gradient text-coolGray-600 text-sm font-medium rounded-full transition duration-500 hover:text-teal-400 px-4 py-2"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/plus-icon.svg" alt="link"> FOLLOWD</a>
-               </div>
-               <div class="card-collection-style p-4 bg-white shadow rounded border border-white transition duration-500 hover:border-teal-400 hover:shadow-lg">
-                  <div class="card-collection-image relative mb-6">
-                     <img class="w-full object-cover h-32 rounded" src="assets/images/author-bg/1.jpg" alt="title">
-                     <div class="card-collection-author flex w-14 ml-auto mr-auto absolute bottom-4 left-4"><img class="w-14 h-14 object-cover rounded-lg" src="assets/images/author/1.jpg" alt="title"><span class="flex justify-center items-center bg-blue-500 w-4 h-4 rounded-full absolute bottom-1 -right-0"><img class="w-2 h-2" src="assets/images/sign-icon.svg" alt="title"></span></div>
-                  </div>
-                  <div class="card-collection-title relative mb-6">
-                     <h4 class="text-coolGray-900 font-bold text-center transition duration-500 hover:text-teal-400"><a href="item-collection.html">Digital Art Gallery</a></h4>
-                  </div>
-                  <div class="card-collection-info flex items-center justify-between mb-6">
-                     <div class="text-center">
-                        <h5 class="text-coolGray-900 font-bold">12</h5>
-                        <p class="leading-4	text-sm font-normal text-coolGray-600">Owners</p>
-                     </div>
-                     <div class="text-center">
-                        <h5 class="text-coolGray-900 font-bold">100</h5>
-                        <p class="leading-4	text-sm font-normal text-coolGray-600">Items</p>
-                     </div>
-                     <div class="text-center">
-                        <h5 class="text-coolGray-900 font-bold flex items-center"><img class="w-4 h-4 mr-2" src="assets/images/crypto-icon.svg" alt="title"> 2.5K</h5>
-                        <p class="leading-4	text-sm font-normal text-coolGray-600">Sold</p>
-                     </div>
-                  </div>
-                   <p class="text-center text-coolGray-600 leading-7 font-normal">Welcome to Digital Art Gallery! I've been mining my brains out to bring you these seeds of the metaverse...</p>
+               </form> 
+            </div>
+            <div id="popup-modal" class="max-w-lg m-auto bg-white rounded shadow-lg zoom-anim-dialog mfp-hide p-10">
+               <h3 class="text-coolGray-900 font-bold text-center text-2xl my-6">Connect Wallet</h3>
+               <p class="text-coolGray-900 font-medium text-center mb-6">Scan OR code</p>
+               <img class="w-full md:w-72 m-auto mb-6" src="assets/images/QR-code-Transparent.png" alt="title">
+               <a href="#" class="flex justify-center items-center border border-teal-400 text-white font-medium rounded px-6 py-3 transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100">Download Now</a>
+            </div>
+         </header>
+         <div class="container">
+            <div class="component-section mb-10">
+               <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">button</h2>
+               <div class="">
+                  <a href="item-details-2.html" class="btn-gradient inline-flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-1.5"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/place-bid-icon.svg" alt="link"> PLACE BID</a>
+                  <a href="item-details-2.html" class="btn-gradient inline-flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-1.5"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/buy-now-icon.svg" alt="link"> BUY NOW</a>
+                  <a href="item-details-2.html" class="btn-gradient inline-flex items-center justify-center border border-teal-400 text-coolGray-600  font-medium rounded-full transition-all duration-500 hover:text-white px-6 py-3"><img class="transition duration-300 animate-spin w-4 h-4 mr-2" src="assets/images/loadmore-icon.svg" alt="link"> LOAD MORE</a>
+                  <a href="item-details-2.html" class="btn-gradient inline-flex items-center justify-center border border-2 border-teal-400 text-teal-400 text-xl font-bold rounded-full transition-all duration-500 hover:text-white px-8 p-3.5"> EXPLORE ITEMS </a>
+                  <a href="item-details-2.html" class="inline-flex items-center justify-center border border-2 border-coolGray-300 text-coolGray-600 font-medium rounded-full transition-all duration-500 hover:text-teal-400 hover:border-teal-400 px-6 py-2.5"> LOAD MORE </a>
+                  <a href="item-details-2.html" class="btn-gradient inline-flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-2"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/plus-icon.svg" alt="link"> FOLLOW</a>
+                  <a href="item-details-2.html" class="bg-coolGray-200 inline-flex items-center justify-center border border-coolGray-200 text-coolGray-400 text-sm font-medium rounded-full transition-all duration-500 hover:bg-coolGray-50 px-4 py-2"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/plus-icon-gray.svg" alt="link"> FOLLOW</a>
                </div>
             </div>
-         </div>
-         <div class="component-section mb-10">
-            <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Product Card</h2>
-            <div class="grid gap-4 grid-cols-4">
-               <div class="card-product-style bg-white rounded transition duration-500 hover:shadow-lg">
-                  <div class="card-product-image relative">
-                     <img class="w-full rounded" src="assets/images/product/1.jpg" alt="title">
-                     <span class="card-product-label absolute top-4 right-4 bg-white rounded-full text-coolGray-600 text-sm font-normal flex justify-center items-center py-px px-3"><img class="h-3 mr-1" src="assets/images/like-icon.svg" alt="title"> 12</span>
-                  </div>
-                  <div class="card-product-content px-4 py-6">
-                     <p class="text-teal-400 font-medium text-sm flex items-center mb-2">MarsCatDog <img class="w-4 h-4 ml-2" src="assets/images/verified-icon.svg" alt="title"></p>
-                     <h2 class="text-coolGray-900 text-lg font-bold transition duration-500 hover:text-teal-400 mb-2"><a href="item-details-2.html">The Paradox Ford</a></h2>
-                     <div class="text-sm flex items-center mb-6">
-                        <p class="text-coolGray-600 font-medium flex items-center"><img class="w-4 h-4 mr-1" src="assets/images/crypto-icon.svg" alt="title"> 0.008 ETH</p>
-                        <p class="text-coolGray-600 font-normal ml-2">≈$26.69</p>
+            <div class="component-section mb-10">
+               <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Creator Card</h2>
+               <div class="grid gap-4 grid-cols-4">
+                  <div class="card-creator-style p-4 bg-white shadow rounded transition duration-500 hover:shadow-lg">
+                     <div class="card-creator-image relative mb-6">
+                        <img class="w-full object-cover h-20 rounded" src="assets/images/author-bg/1.jpg" alt="title">
+                        <div class="card-creator-author flex w-20 ml-auto mr-auto relative -mt-10"><img class="w-20 h-20 object-cover rounded-lg" src="assets/images/author/1.jpg" alt="title"><span class="flex justify-center items-center bg-blue-500 w-6 h-6 rounded-full absolute bottom-1 -right-0.5"><img class="w-3 h-3" src="assets/images/sign-icon.svg" alt="title"></span></div>
                      </div>
-                     <a href="item-details-2.html" class="inline-flex items-center border btn-gradient text-coolGray-600 text-sm font-medium rounded-full transition duration-500 hover:text-teal-400 px-4 py-1.5"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/buy-now-icon2.svg" alt="link"> BUY NOW</a>
-                  </div>
-               </div>
-               <div class="card-product-style bg-white rounded transition duration-500 hover:shadow-lg">
-                  <div class="card-product-image relative">
-                     <img class="w-full rounded" src="assets/images/product/1.jpg" alt="title">
-                     <span class="card-product-label absolute top-4 right-4 bg-white rounded-full text-coolGray-600 text-sm flex justify-center items-center py-px px-3"><img class="h-3 mr-1" src="assets/images/like-icon.svg" alt="title"> 12</span>
-                     <span class="card-product-date absolute bottom-4 left-4 bg-white rounded-full text-coolGray-600 text-sm font-normal flex justify-center items-center py-px px-3"><img class="w-4 h-4 mr-1" src="assets/images/clock-icon.svg" alt="title"><span id="clock1"></span></span>
-                  </div>
-                  <div class="card-product-content px-4 py-6">
-                     <p class="text-teal-400 font-medium text-sm flex items-center mb-2">MarsCatDog <img class="w-4 h-4 ml-2" src="assets/images/verified-icon.svg" alt="title"></p>
-                     <h2 class="text-coolGray-900 text-lg font-bold transition duration-500 hover:text-teal-400 mb-2"><a href="item-details.html">The Paradox Ford</a></h2>
-                     <div class="text-sm flex items-center mb-6">
-                        <p class="text-coolGray-600 font-medium flex items-center"><img class="w-4 h-4 mr-1" src="assets/images/crypto-icon.svg" alt="title"> 0.008 ETH</p>
-                        <p class="text-coolGray-600 ml-2">≈$26.69</p>
+                     <div class="card-creator-intro relative mb-4">
+                        <h4 class="text-coolGray-900 font-bold text-center transition duration-500 hover:text-teal-400"><a href="creator.html">Steven Robart</a></h4>
+                        <div class="flex items-center justify-center">
+                           <p class="text-coolGray-600 font-normal" id="foo2">0xd07dc42.....243 </p>
+                           <button type="button" class="clipboard" data-clipboard-target="#foo2"><img class="ml-2 h-4" src="assets/images/copy-icon.svg" alt="title"></button>
+                        </div>
                      </div>
-                     <a href="item-details.html" class="inline-flex items-center border btn-gradient text-coolGray-600 text-sm font-medium rounded-full transition duration-500 hover:text-teal-400 px-4 py-1.5"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/place-bid-icon.svg" alt="link"> PLACE BID</a>
+                     <div class="social-share flex items-center justify-center mb-4"> 
+                        <a class="flex items-center justify-center w-8 h-8 bg-white rounded-lg border border-teal-400 transition duration-500 hover:bg-teal-400 mr-2" href="https://www.themeix.com"><img class="w-3 h-3" src="assets/images/website-icon.svg" alt="title"></a>
+                        <a class="flex items-center justify-center w-8 h-8 bg-white rounded-lg border border-teal-400 transition duration-500 hover:bg-teal-400 mr-2" href="https://www.instagram.com"><img class="w-3 h-3" src="assets/images/instagram-icon.svg" alt="title"></a>
+                        <a class="flex items-center justify-center w-8 h-8 bg-white rounded-lg border border-teal-400 transition duration-500 hover:bg-teal-400 mr-2" href="https://www.twitter.com"><img class="w-3 h-3" src="assets/images/twitter-icon.svg" alt="title"></a>
+                        <a class="flex items-center justify-center w-8 h-8 bg-white rounded-lg border border-teal-400 transition duration-500 hover:bg-teal-400" href="https://www.facebook.com"><img class="w-3 h-3" src="assets/images/facebook-icon.svg" alt="title"></a>
+                     </div>
+                     <div class="card-creator-info flex items-center justify-between mb-6">
+                        <div class="text-center">
+                           <h5 class="text-coolGray-900 font-bold">890</h5>
+                           <p class="leading-4	text-sm font-normal text-coolGray-600">Followers</p>
+                        </div>
+                        <div class="text-center">
+                           <h5 class="text-coolGray-900 font-bold">17</h5>
+                           <p class="leading-4	text-sm font-normal text-coolGray-600">Items</p>
+                        </div>
+                     </div>
+                     <a href="item-details-2.html" class="btn-gradient flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-2"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/plus-icon.svg" alt="link"> FOLLOW</a>
+                  </div>
+                  <div class="card-collection-style p-4 bg-white shadow rounded border border-white transition duration-500 hover:border-teal-400 hover:shadow-lg">
+                     <div class="card-collection-image relative mb-6">
+                        <img class="w-full object-cover h-32 rounded" src="assets/images/author-bg/1.jpg" alt="title">
+                        <div class="card-collection-author flex w-14 ml-auto mr-auto absolute bottom-4 left-4"><img class="w-14 h-14 object-cover rounded-lg" src="assets/images/author/1.jpg" alt="title"><span class="flex justify-center items-center bg-blue-500 w-4 h-4 rounded-full absolute bottom-1 -right-0"><img class="w-2 h-2" src="assets/images/sign-icon.svg" alt="title"></span></div>
+                     </div>
+                     <div class="card-collection-title relative mb-6">
+                        <h4 class="text-coolGray-900 font-bold text-center transition duration-500 hover:text-teal-400"><a href="item-collection.html">Digital Art Gallery</a></h4>
+                     </div>
+                     <div class="card-collection-info flex items-center justify-between mb-6">
+                        <div class="text-center">
+                           <h5 class="text-coolGray-900 font-bold">12</h5>
+                           <p class="leading-4	text-sm font-normal text-coolGray-600">Owners</p>
+                        </div>
+                        <div class="text-center">
+                           <h5 class="text-coolGray-900 font-bold">100</h5>
+                           <p class="leading-4	text-sm font-normal text-coolGray-600">Items</p>
+                        </div>
+                        <div class="text-center">
+                           <h5 class="text-coolGray-900 font-bold flex items-center"><img class="w-4 h-4 mr-2" src="assets/images/crypto-icon.svg" alt="title"> 2.5K</h5>
+                           <p class="leading-4	text-sm font-normal text-coolGray-600">Sold</p>
+                        </div>
+                     </div>
+                     <p class="text-center text-coolGray-600 leading-7 font-normal">Welcome to Digital Art Gallery! I've been mining my brains out to bring you these seeds of the metaverse...</p>
                   </div>
                </div>
             </div>
-         </div>
-         <div class="component-section mb-10">
-            <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Activity Card</h2>
-            <div class="grid gap-4">
-               <div class="card-activity-style p-5 flex items-center justify-between bg-white rounded transition duration-500 hover:shadow-lg">
-                  <div class="card-activity-box-inner flex items-center">
-                     <img class="card-activity-image w-16 h-16 object-cover rounded" src="assets/images/product/1.jpg" alt="title">
-                     <div class="card-activity-content pl-6">
-                        <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400 "><a href="item-details.html">Visa Kitties Crypto Punk</a></h4>
-                        <p class="text-coolGray-600 text-sm font-normal mb-1">Item listed for 1.4 ETH by @<a href="creator.html" class="text-teal-400 font-medium">Nikky_Smith</a> </p>
-                        <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
+            <div class="component-section mb-10">
+               <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Product Card</h2>
+               <div class="grid gap-4 grid-cols-4">
+                  <div class="card-product-style bg-white rounded transition duration-500 hover:shadow-lg">
+                     <div class="card-product-image relative">
+                        <img class="w-full rounded" src="assets/images/product/1.jpg" alt="title">
+                        <span class="card-product-label absolute top-4 right-4 bg-white rounded-full text-coolGray-600 text-sm font-normal flex justify-center items-center py-px px-3"><img class="h-3 mr-1" src="assets/images/like-icon.svg" alt="title"> 12</span>
                      </div>
-                  </div> 
-                  <div class="card-activity-logo ml-4 flex items-center justify-center w-14 h-14 rounded-full bg-lightBlue-500">
-                     <img class="h-5" src="assets/images/activity-icon1.svg" alt="title">
-                  </div>      
-               </div>
-               <div class="card-activity-box p-5 flex items-center justify-between bg-white rounded transition duration-500 hover:shadow-lg">
-                  <div class="card-activity-box-inner flex items-center">
-                     <img class="card-activity-image w-16 h-16 object-cover rounded" src="assets/images/product/2.jpg" alt="title">
-                     <div class="card-activity-content pl-6">
-                        <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="item-details.html">Visa Kitties Crypto Punk</a></h4>
-                        <p class="text-coolGray-600 text-sm font-normal mb-1">Item listed for 1.4 ETH by @<a href="creator.html" class="text-teal-400 font-medium">Nikky_Smith</a> </p>
-                        <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
+                     <div class="card-product-content px-4 py-6">
+                        <p class="text-teal-400 font-medium text-sm flex items-center mb-2">MarsCatDog <img class="w-4 h-4 ml-2" src="assets/images/verified-icon.svg" alt="title"></p>
+                        <h2 class="text-coolGray-900 text-lg font-bold transition duration-500 hover:text-teal-400 mb-2"><a href="item-details-2.html">The Paradox Ford</a></h2>
+                        <div class="text-sm flex items-center mb-6">
+                           <p class="text-coolGray-600 font-medium flex items-center"><img class="w-4 h-4 mr-1" src="assets/images/crypto-icon.svg" alt="title"> 0.008 ETH</p>
+                           <p class="text-coolGray-600 font-normal ml-2">≈$26.69</p>
+                        </div>
+                        <a href="item-details-2.html" class="btn-gradient inline-flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-1.5"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/buy-now-icon.svg" alt="link"> BUY NOW</a>
                      </div>
                   </div>
-                  <div class="card-activity-logo ml-4 flex items-center justify-center w-14 h-14 rounded-full bg-purple-500">
-                     <img class="h-5" src="assets/images/activity-icon2.svg" alt="title">
-                  </div>
-               </div>
-               <div class="card-activity-box p-5 flex items-center justify-between bg-white rounded transition duration-500 hover:shadow-lg">
-                  <div class="card-activity-box-inner flex items-center">
-                     <img class="card-activity-image w-16 h-16 object-cover rounded" src="assets/images/product/3.jpg" alt="title">
-                     <div class="card-activity-content pl-6">
-                        <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="item-details.html">Visa Kitties Crypto Punk</a></h4>
-                        <p class="text-coolGray-600 text-sm font-normal mb-1">Purchased by @<a href="creator.html" class="text-teal-400 font-medium">Philip_Hobs</a> for 0.16 ETH from @<a href="creator.html" class="text-teal-400 font-medium">Alex</a> </p>
-                        <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
+                  <div class="card-product-style bg-white rounded transition duration-500 hover:shadow-lg">
+                     <div class="card-product-image relative">
+                        <img class="w-full rounded" src="assets/images/product/1.jpg" alt="title">
+                        <span class="card-product-label absolute top-4 right-4 bg-white rounded-full text-coolGray-600 text-sm flex justify-center items-center py-px px-3"><img class="h-3 mr-1" src="assets/images/like-icon.svg" alt="title"> 12</span>
+                        <span class="card-product-date absolute bottom-4 left-4 bg-white rounded-full text-coolGray-600 text-sm font-normal flex justify-center items-center py-px px-3"><img class="w-4 h-4 mr-1" src="assets/images/clock-icon.svg" alt="title"><span id="clock1"></span></span>
                      </div>
-                  </div>
-                  <div class="card-activity-logo ml-4 flex items-center justify-center w-14 h-14 rounded-full bg-teal-500">
-                     <img class="h-5" src="assets/images/activity-icon3.svg" alt="title">
-                  </div>
-               </div>
-               <div class="card-activity-box p-5 flex items-center justify-between bg-white rounded transition duration-500 hover:shadow-lg">
-                  <div class="card-activity-box-inner flex items-center">
-                     <img class="card-activity-image w-16 h-16 object-cover rounded" src="assets/images/author/4.jpg" alt="title">
-                     <div class="card-activity-content pl-6">
-                        <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="creator.html">Jhon Doe</a></h4>
-                        <p class="text-coolGray-600 text-sm font-normal mb-1">Removed Following @<a href="creator.html" class="text-teal-400 font-medium">Philip_Hobs</a> </p>
-                        <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
+                     <div class="card-product-content px-4 py-6">
+                        <p class="text-teal-400 font-medium text-sm flex items-center mb-2">MarsCatDog <img class="w-4 h-4 ml-2" src="assets/images/verified-icon.svg" alt="title"></p>
+                        <h2 class="text-coolGray-900 text-lg font-bold transition duration-500 hover:text-teal-400 mb-2"><a href="item-details.html">The Paradox Ford</a></h2>
+                        <div class="text-sm flex items-center mb-6">
+                           <p class="text-coolGray-600 font-medium flex items-center"><img class="w-4 h-4 mr-1" src="assets/images/crypto-icon.svg" alt="title"> 0.008 ETH</p>
+                           <p class="text-coolGray-600 ml-2">≈$26.69</p>
+                        </div>
+                        <a href="item-details.html" class="btn-gradient inline-flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-1.5"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/place-bid-icon.svg" alt="link"> PLACE BID</a>
                      </div>
-                  </div>
-                  <div class="card-activity-logo ml-4 flex items-center justify-center w-14 h-14 rounded-full bg-blue-500">
-                     <img class="h-5" src="assets/images/activity-icon4.svg" alt="title">
-                  </div>
-               </div>
-               <div class="card-activity-box p-5 flex items-center justify-between bg-white rounded transition duration-500 hover:shadow-lg">
-                  <div class="card-activity-box-inner flex items-center">
-                     <img class="card-activity-image w-16 h-16 object-cover rounded" src="assets/images/author/5.jpg" alt="title">
-                     <div class="card-activity-content pl-6">
-                        <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="creator.html">Jhon Doe</a></h4>
-                        <p class="text-coolGray-600 text-sm font-normal mb-1">Removed Following @<a href="creator.html" class="text-teal-400 font-medium">Philip_Hobs</a> </p>
-                        <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
-                     </div>
-                  </div>
-                  <div class="card-activity-logo ml-4 flex items-center justify-center w-14 h-14 rounded-full bg-red-500">
-                     <img class="h-5" src="assets/images/activity-icon5.svg" alt="title">
                   </div>
                </div>
             </div>
-         </div>
-         <div class="component-section mb-10">
-            <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Section Title</h2>
-            <div class="section-title mb-10">
-               <span class="label-before-2 inline-block relative pl-10 text-teal-400 text-sm font-medium mb-2">FEATURED</span>
-               <h2 class="text-coolGray-900 leading-10 text-4xl font-bold">Featured Product</h2>
+            <div class="component-section mb-10">
+               <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Activity Card</h2>
+               <div class="grid gap-4">
+                  <div class="card-activity-style p-5 flex justify-between bg-white rounded transition duration-500 hover:shadow-lg">
+                     <div class="card-activity-box-inner flex items-center">
+                        <img class="card-activity-image w-16 h-16 object-cover rounded" src="assets/images/product/1.jpg" alt="title">
+                        <div class="card-activity-content pl-6">
+                           <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400 "><a href="item-details.html">Visa Kitties Crypto Punk</a></h4>
+                           <p class="text-coolGray-600 text-sm font-normal mb-1">Item listed for 1.4 ETH by @<a href="creator.html" class="text-teal-400 font-medium">Nikky_Smith</a> </p>
+                           <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
+                        </div>
+                     </div>
+                     <div class="card-activity-logo ml-4 flex flex-shrink-0 items-center justify-center w-14 h-14 rounded-full bg-lightBlue-500">
+                        <img class="h-5" src="assets/images/activity-icon1.svg" alt="title">
+                     </div>
+                  </div>
+                  <div class="card-activity-box p-5 flex justify-between bg-white rounded transition duration-500 hover:shadow-lg">
+                     <div class="card-activity-box-inner flex items-center">
+                        <img class="card-activity-image w-16 h-16 object-cover rounded" src="assets/images/product/2.jpg" alt="title">
+                        <div class="card-activity-content pl-6">
+                           <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="item-details.html">Visa Kitties Crypto Punk</a></h4>
+                           <p class="text-coolGray-600 text-sm font-normal mb-1">Item listed for 1.4 ETH by @<a href="creator.html" class="text-teal-400 font-medium">Nikky_Smith</a> </p>
+                           <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
+                        </div>
+                     </div>
+                     <div class="card-activity-logo ml-4 flex flex-shrink-0 items-center justify-center w-14 h-14 rounded-full bg-purple-500">
+                        <img class="h-5" src="assets/images/activity-icon2.svg" alt="title">
+                     </div>
+                  </div>
+                  <div class="card-activity-box p-5 flex justify-between bg-white rounded transition duration-500 hover:shadow-lg">
+                     <div class="card-activity-box-inner flex items-center">
+                        <img class="card-activity-image w-16 h-16 object-cover rounded" src="assets/images/product/3.jpg" alt="title">
+                        <div class="card-activity-content pl-6">
+                           <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="item-details.html">Visa Kitties Crypto Punk</a></h4>
+                           <p class="text-coolGray-600 text-sm font-normal mb-1">Purchased by @<a href="creator.html" class="text-teal-400 font-medium">Philip_Hobs</a> for 0.16 ETH from @<a href="creator.html" class="text-teal-400 font-medium">Alex</a> </p>
+                           <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
+                        </div>
+                     </div>
+                     <div class="card-activity-logo ml-4 flex flex-shrink-0 items-center justify-center w-14 h-14 rounded-full bg-teal-500">
+                        <img class="h-5" src="assets/images/activity-icon3.svg" alt="title">
+                     </div>
+                  </div>
+                  <div class="card-activity-box p-5 flex justify-between bg-white rounded transition duration-500 hover:shadow-lg">
+                     <div class="card-activity-box-inner flex items-center">
+                        <img class="card-activity-image w-16 h-16 object-cover rounded" src="assets/images/author/4.jpg" alt="title">
+                        <div class="card-activity-content pl-6">
+                           <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="creator.html">Jhon Doe</a></h4>
+                           <p class="text-coolGray-600 text-sm font-normal mb-1">Removed Following @<a href="creator.html" class="text-teal-400 font-medium">Philip_Hobs</a> </p>
+                           <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
+                        </div>
+                     </div>
+                     <div class="card-activity-logo ml-4 flex flex-shrink-0 items-center justify-center w-14 h-14 rounded-full bg-blue-500">
+                        <img class="h-5" src="assets/images/activity-icon4.svg" alt="title">
+                     </div>
+                  </div>
+                  <div class="card-activity-box p-5 flex justify-between bg-white rounded transition duration-500 hover:shadow-lg">
+                     <div class="card-activity-box-inner flex items-center">
+                        <img class="card-activity-image w-16 h-16 object-cover rounded" src="assets/images/author/5.jpg" alt="title">
+                        <div class="card-activity-content pl-6">
+                           <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="creator.html">Jhon Doe</a></h4>
+                           <p class="text-coolGray-600 text-sm font-normal mb-1">Removed Following @<a href="creator.html" class="text-teal-400 font-medium">Philip_Hobs</a> </p>
+                           <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal"><img class="w-3 h-3 mr-1" src="assets/images/clock-icon-gray.svg" alt="title"> 1 mins ago</p>
+                        </div>
+                     </div>
+                     <div class="card-activity-logo ml-4 flex flex-shrink-0 items-center justify-center w-14 h-14 rounded-full bg-red-500">
+                        <img class="h-5" src="assets/images/activity-icon5.svg" alt="title">
+                     </div>
+                  </div>
+               </div>
             </div>
-            <div class="section-title flex items-end justify-between mb-10">
-               <div>
-                  <span class="label-before inline-block relative px-12 text-teal-400 text-sm font-normal mb-2">FEATURED</span>
+            <div class="component-section mb-10">
+               <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Section Title</h2>
+               <div class="section-title mb-10">
+                  <span class="label-before-2 inline-block relative pl-10 text-teal-400 text-sm font-medium mb-2">FEATURED</span>
                   <h2 class="text-coolGray-900 leading-10 text-4xl font-bold">Featured Product</h2>
                </div>
-               <a href="#" class="readmore-btn text-coolGray-900 font-medium relative pr-4"><span>VIEW ALL</span></a>
-            </div>
-            <div class="section-title text-center mb-10">
-               <span class="label-before label-after inline-block relative px-12 text-teal-400 text-sm font-normal mb-2">FEATURED</span>
-               <h2 class="text-coolGray-900 leading-10 text-4xl font-bold">Featured Product</h2>
-            </div>
-         </div>
-         <div class="component-section mb-10">
-            <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Sub Hero Section</h2>
-            <div class="section-title text-center mb-10">
-               <h2 class="text-coolGray-900 leading-tight text-6xl font-bold">Explore</h2>
-            </div>
-            <div class="section-title text-center mb-10">
-               <h2 class="text-coolGray-900 leading-tight text-6xl font-bold mb-4">Explore</h2>
-               <div class="section-breadcrumb flex items-center justify-center">
-                  <a class="text-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 pl-4 pr-6" href="#">Home</a>
-                  <a class="text-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 pl-4 pr-6" href="#">Explore</a>
+               <div class="section-title flex flex-wrap items-end justify-between mb-10">
+                  <div>
+                     <span class="label-before inline-block relative px-12 text-teal-400 text-sm font-normal mb-2">FEATURED</span>
+                     <h2 class="text-coolGray-900 leading-10 text-4xl font-bold">Featured Product</h2>
+                  </div>
+                  <a href="#" class="readmore-btn text-coolGray-900 font-medium relative mt-2 pr-4"><span>VIEW ALL</span></a>
+               </div>
+               <div class="section-title text-center mb-10">
+                  <span class="label-before label-after inline-block relative px-12 text-teal-400 text-sm font-normal mb-2">FEATURED</span>
+                  <h2 class="text-coolGray-900 leading-10 text-4xl font-bold">Featured Product</h2>
                </div>
             </div>
-         </div>
-         <div class="component-section mb-10">
-            <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Bid Card</h2>
-            <div class="grid gap-4 grid-cols-2">
-               <div class="card-bid-style p-5 flex items-center justify-between bg-white rounded transition duration-500 hover:shadow-lg">
-                  <div class="card-bid-left flex items-center pr-2">
-                     <img class="w-16 h-16 object-cover rounded-full" src="assets/images/author/1.jpg" alt="title">
-                     <div class="pl-4">
-                        <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="creator.html">Richerd Willson SR</a></h4>
-                        <div class="text-sm flex items-center">
-                           <a href="item-details.html" class="text-coolGray-600 text-sm font-normal transition duration-500 hover:text-teal-400 mr-2">Placed a Bid </a> 
-                           <p class="text-teal-400 text-sm font-normal">15 mins ago</p>
+            <div class="component-section mb-10">
+               <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Sub Hero Section</h2>
+               <div class="section-title text-center mb-10">
+                  <h2 class="text-coolGray-900 leading-tight text-6xl font-bold">Explore</h2>
+               </div>
+               <div class="section-title text-center mb-10">
+                  <h2 class="text-coolGray-900 leading-tight text-6xl font-bold mb-4">Explore</h2>
+                  <div class="section-breadcrumb flex items-center justify-center">
+                     <a class="text-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 pl-4 pr-6" href="#">Home</a>
+                     <a class="text-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 pl-4 pr-6" href="#">Explore</a>
+                  </div>
+               </div>
+            </div>
+            <div class="component-section mb-10">
+               <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Bid Card</h2>
+               <div class="grid gap-4 grid-cols-2">
+                  <div class="card-bid-style p-5 flex items-center justify-between bg-white rounded transition duration-500 hover:shadow-lg">
+                     <div class="card-bid-left flex items-center pr-2">
+                        <img class="w-16 h-16 object-cover rounded-full" src="assets/images/author/1.jpg" alt="title">
+                        <div class="pl-4">
+                           <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="creator.html">Richerd Willson SR</a></h4>
+                           <div class="text-sm flex items-center">
+                              <a href="item-details.html" class="text-coolGray-600 text-sm font-normal transition duration-500 hover:text-teal-400 mr-2">Placed a Bid </a> 
+                              <p class="text-teal-400 text-sm font-normal">15 mins ago</p>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="card-bid-right flex flex-wrap items-center">
+                        <p class="text-coolGray-900 font-bold flex items-center"><img class="w-6 h-6 mr-1" src="assets/images/crypto-icon.svg" alt="title"> 0.008 ETH</p>
+                        <p class="text-coolGray-600 font-normal text-sm ml-2">≈$26.69</p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="component-section mb-10">
+               <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Wallet Card</h2>
+               <div class="grid gap-4 grid-cols-4">
+                  <div class="card-wallet-style p-6 bg-white rounded transition duration-500 hover:shadow-lg">
+                     <img class="card-wallet-logo w-24 h-24 rounded object-cover" src="assets/images/wallet/1.jpg" alt="Trustee Wallet">
+                     <h5 class="card-wallet-name text-coolGray-900 font-bold transition duration-500 hover:text-teal-400 mt-4 mb-2"><a href="#">Trustee Wallet</a></h5>
+                     <p class="card-wallet-description text-coolGray-600 font-normal">This ship alone, endeavours for or motyrannize. Every forest are findings. </p>
+                  </div>
+               </div>
+            </div>
+            <div class="component-section mb-10">
+               <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Blog  Card</h2>
+               <div class="grid gap-4 grid-cols-2">
+                  <div class="card-blog-style-1 blog-box p-5 bg-white relative rounded transition duration-500 hover:shadow-lg">
+                     <span class="card-blog-date uppercase text-coolGray-300 font-bold rotate-90 absolute top-14 -left-7">12 June 2021</span>
+                     <div class="block lg:flex pl-5">
+                        <div class="card-blog-left flex-shrink-0 w-full lg:w-40 xl:w-60 rounded">
+                           <img class="w-full h-60 object-cover rounded mb-6" src="assets/images/blog/1.jpg" alt="Blog Title">
+                           <div class="flex items-center">
+                              <img class="w-8 h-8 object-cover rounded-full mr-1" src="assets/images/author/3.jpg" alt="Robert Alex">
+                              <a class="text-coolGray-900 font-medium text-sm transition duration-500 hover:text-teal-400" href="blog-author.html">Robert Alex</a>
+                           </div>
+                        </div>
+                        <div class="card-blog-right lg:ml-6">
+                           <h4 class="blog-title text-3xl text-coolGray-900 font-bold transition duration-500 hover:text-teal-400 mb-4"><a href="blog-details.html">Why you must experience podcast at least once in your lifetime</a></h4>
+                           <a href="blog-category.html" class="blog-category inline-flex justify-center items-center border border-gray-200 text-coolGray-900 text-sm font-medium rounded-full px-2 py-1 mb-1 mr-1 transition duration-500 bg-gray-200 hover:bg-gray-50"><img class="transition duration-300 w-3 h-3 mr-1" src="assets/images/writer-icon.svg" alt="link"> NFT World</a>
+                           <a href="blog-category.html" class="blog-category inline-flex justify-center items-center border border-gray-200 text-coolGray-900 text-sm font-medium rounded-full px-2 py-1 mb-1 mr-1 transition duration-500 bg-gray-200 hover:bg-gray-50"><img class="transition duration-300 w-3 h-3 mr-1" src="assets/images/writer-icon.svg" alt="link"> Marketplace</a>
+                           <p class="blog-excerpt text-coolGray-600 font-normal my-4">Follow then a pay yes, could inquickly etired than reached could inquickly etired than reached</p>
+                           <a href="blog-details.html" class="blog-readmore readmore-btn text-coolGray-900 font-medium relative pr-4"><span>READ MORE</span></a>
                         </div>
                      </div>
                   </div>
-                  <div class="card-bid-right flex flex-wrap items-center">
-                     <p class="text-coolGray-900 font-bold flex items-center"><img class="w-6 h-6 mr-1" src="assets/images/crypto-icon.svg" alt="title"> 0.008 ETH</p>
-                     <p class="text-coolGray-600 font-normal text-sm ml-2">≈$26.69</p>
+               </div>
+            </div>
+            <div class="component-section mb-10">
+               <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Ranking Card</h2>
+               <div class="overflow-x-auto w-full">
+                  <table class="table w-full">
+                     <thead class="h-12 text-left text-white font-medium rounded-full bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 border-b-8 border-white">
+                        <tr>
+                           <th></th>
+                           <th>
+                              <p>Collection</p>
+                           </th>
+                           <th class="w-48">
+                              <p>Volume</p>
+                           </th>
+                           <th class="w-48">
+                              <p>24h %</p>
+                           </th>
+                           <th class="w-48">
+                              <p>24h %</p>
+                           </th>
+                           <th class="w-48">
+                              <p>Floor Price</p>
+                           </th>
+                        </tr>
+                     </thead>
+                     <tbody>
+                        <tr class="bg-coolGray-50 border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">1</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/1.jpg" alt="title"><span class="whitespace-nowrap">Mega Boss (New)</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><img class="w-4 h-4 object-contain mr-2" src="assets/images/ranking-icon.svg" alt="title"> 7,000.00 </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+100%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+87%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><img class="w-4 h-4 object-contain mr-2" src="assets/images/ranking-icon.svg" alt="title"> 4.17</p>
+                           </td>
+                        </tr>
+                        <tr class="bg-white border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">1</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/1.jpg" alt="title"><span class="whitespace-nowrap">Mega Boss (New)</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><img class="w-4 h-4 object-contain mr-2" src="assets/images/ranking-icon.svg" alt="title"> 7,000.00 </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+100%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+87%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><img class="w-4 h-4 object-contain mr-2" src="assets/images/ranking-icon.svg" alt="title"> 4.17</p>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+               </div>
+            </div>
+         </div>
+         <footer class="footer-area py-28 bg-cover bg-top bg-no-repeat relative" style="background-image: url(assets/images/footer-bg.svg);">
+            <div class="absolute z-10 opacity-40 lg:opacity-100 top-0 bottom-0 right-0 left-0">
+               <img class="animate-1 w-20 h-20 object-contain absolute left-16 top-96" src="assets/images/animation-icon/1.svg" alt="title">
+               <img class="animate-2 w-5 h-5 object-contain absolute left-28 top-80" src="assets/images/animation-icon/2.svg" alt="title">
+               <img class="animate-3 w-8 h-8 object-contain absolute left-32 top-40" src="assets/images/animation-icon/3.svg" alt="title">
+               <img class="animate-4 w-10 h-10 object-contain absolute left-96 top-40" src="assets/images/animation-icon/4.svg" alt="title">
+               <img class="animate-5 w-5 h-5 object-contain absolute right-96 top-52" src="assets/images/animation-icon/5.svg" alt="title">
+               <img class="animate-1 w-5 h-5 object-contain absolute right-80 top-40" src="assets/images/animation-icon/6.svg" alt="title">
+               <img class="animate-2 w-20 h-20 object-contain absolute right-32 top-52" src="assets/images/animation-icon/7.svg" alt="title">
+               <img class="animate-3 w-10 h-10 object-contain absolute right-16 top-52" src="assets/images/animation-icon/3.svg" alt="title">
+               <img class="animate-4 w-8 h-8 object-contain absolute right-20 top-80" src="assets/images/animation-icon/8.svg" alt="title">
+               <img class="animate-5 w-4 h-4 object-contain absolute right-72 top-96" src="assets/images/animation-icon/9.svg" alt="title">
+               <img class="animate-1 w-8 h-8 object-contain absolute right-32 bottom-40" src="assets/images/animation-icon/10.svg" alt="title">
+            </div>
+            <div class="container z-20 relative">
+               <div class="relative mb-20 lg:mb-40">
+                  <div class="client-slider z-20">
+                     <div><img class="h-8 m-auto" src="assets/images/client/1.png" alt="title"></div>
+                     <div><img class="h-8 m-auto" src="assets/images/client/2.png" alt="title"></div>
+                     <div><img class="h-8 m-auto" src="assets/images/client/3.png" alt="title"></div>
+                     <div><img class="h-8 m-auto" src="assets/images/client/4.png" alt="title"></div>
+                     <div><img class="h-8 m-auto" src="assets/images/client/5.png" alt="title"></div>
+                     <div><img class="h-8 m-auto" src="assets/images/client/6.png" alt="title"></div>
+                     <div><img class="h-8 m-auto" src="assets/images/client/1.png" alt="title"></div>
+                  </div>
+                  <ul class="absolute z-10 top-0 bottom-0 right-0 left-0 flex justify-between">
+                     <li class="relative xl:-left-6"><button class="client-prev"><img class="h-8" src="assets/images/back.png" alt="title"></button></li>
+                     <li class="relative xl:-right-6"><button class="client-next"><img class="h-8" src="assets/images/next.png" alt="title"></button></li>
+                  </ul>
+               </div>
+               <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                  <div class="footer-widget">
+                     <h4 class="text-2xl text-coolGray-900 font-bold">My Account</h4>
+                     <ul class="mt-5 flex flex-wrap xl:block">
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">Creator Dashboard</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">Wallet</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">Create Item</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">My Account</a></li>
+                     </ul>
+                  </div>
+                  <div class="footer-widget">
+                     <h4 class="text-2xl text-coolGray-900 font-bold">Web Links</h4>
+                     <ul class="mt-5 flex flex-wrap xl:block">
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#"> Collections</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">Item Details</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#"> Rankings</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">User Profile </a></li>
+                     </ul>
+                  </div>
+                  <div class="footer-widget">
+                     <h4 class="text-2xl text-coolGray-900 font-bold">Community</h4>
+                     <ul class="mt-5 flex flex-wrap xl:block">
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#"> Blog Category</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">Blog Author</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#"> Blog</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">Blog Details </a></li>
+                     </ul>
+                  </div>
+                  <div class="footer-widget">
+                     <h4 class="text-2xl text-coolGray-900 font-bold">Contact</h4>
+                     <ul class="mt-5 flex flex-wrap xl:block">
+                        <li class="mb-4 mr-4">
+                           <p class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400"> 12 New Elephant Road, P.O. 1334 NY, United States</p>
+                        </li>
+                        <li class="mb-4 mr-4">
+                           <p class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400">P. 012 345 678 90</p>
+                        </li>
+                        <li class="mb-4 mr-4">
+                           <p class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400"> E. support@themeix.com</p>
+                        </li>
+                     </ul>
                   </div>
                </div>
-            </div>
-         </div>
-         <div class="component-section mb-10">
-            <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Wallet Card</h2>
-            <div class="grid gap-4 grid-cols-4">
-               <div class="card-wallet-style p-6 bg-white rounded transition duration-500 hover:shadow-lg">
-                  <img class="card-wallet-logo w-24 h-24 rounded object-cover" src="assets/images/wallet/1.jpg" alt="Trustee Wallet">
-                  <h5 class="card-wallet-name text-coolGray-900 font-bold transition duration-500 hover:text-teal-400 mt-4 mb-2"><a href="#">Trustee Wallet</a></h5>
-                  <p class="card-wallet-description text-coolGray-600 font-normal">This ship alone, endeavours for or motyrannize. Every forest are findings. </p>
+               <div class="social-share flex flex-wrap border-b border-t border-coolGray-300 items-center justify-center py-3 mb-14">
+                  <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-3 py-px md:px-6 md:py-3 my-1 mr-2 md:mr-4" href="#"><img class="h-4 mr-4" src="assets/images/facebook-gradient-icon.svg" alt="title">Facebook</a>
+                  <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-3 py-px md:px-6 md:py-3 my-1 mr-2 md:mr-4" href="#"><img class="h-4 mr-4" src="assets/images/twitter-gradient-icon.svg" alt="title">Twitter</a>
+                  <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-3 py-px md:px-6 md:py-3 my-1 mr-2 md:mr-4" href="#"><img class="h-4 mr-4" src="assets/images/linkedin-gradient-icon.svg" alt="title">Linkedin</a>
+                  <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-3 py-px md:px-6 md:py-3 my-1" href="#"><img class="h-4 mr-4" src="assets/images/instagram-gradient-icon.svg" alt="title">Instagram</a>
                </div>
-            </div>
-         </div>
-         <div class="component-section mb-10">
-            <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Blog  Card</h2>
-            <div class="grid gap-4 grid-cols-2">
-               <div class="card-blog-style-1 blog-box p-5 bg-white relative rounded transition duration-500 hover:shadow-lg">
-                  <span class="card-blog-date uppercase text-coolGray-300 font-bold rotate-90 absolute top-14 -left-7">12 June 2021</span>
-                  <div class="block lg:flex pl-5">
-                     <div class="card-blog-left flex-shrink-0 w-full lg:w-40 xl:w-60 rounded">
-                        <img class="w-full h-60 object-cover rounded mb-6" src="assets/images/blog/1.jpg" alt="Blog Title">
-                        <div class="flex items-center">
-                           <img class="w-8 h-8 object-cover rounded-full mr-1" src="assets/images/author/3.jpg" alt="Robert Alex">
-                           <a class="text-coolGray-900 font-medium text-sm transition duration-500 hover:text-teal-400" href="blog-author.html">Robert Alex</a>
-                        </div>
-                     </div>
-                     <div class="card-blog-right lg:ml-6">
-                        <h4 class="blog-title text-3xl text-coolGray-900 font-bold transition duration-500 hover:text-teal-400 mb-4"><a href="blog-details.html">Why you must experience podcast at least once in your lifetime</a></h4>
-                        <a href="blog-category.html" class="blog-category inline-flex justify-center items-center border border-gray-200 text-coolGray-900 text-sm font-medium rounded-full px-2 py-1 mb-1 mr-1 transition duration-500 bg-gray-200 hover:bg-gray-50"><img class="transition duration-300 w-3 h-3 mr-1" src="assets/images/writer-icon.svg" alt="link"> NFT World</a>
-                        <a href="blog-category.html" class="blog-category inline-flex justify-center items-center border border-gray-200 text-coolGray-900 text-sm font-medium rounded-full px-2 py-1 mb-1 mr-1 transition duration-500 bg-gray-200 hover:bg-gray-50"><img class="transition duration-300 w-3 h-3 mr-1" src="assets/images/writer-icon.svg" alt="link"> Marketplace</a>
-                        <p class="blog-excerpt text-coolGray-600 font-normal my-4">Follow then a pay yes, could inquickly etired than reached could inquickly etired than reached</p>
-                        <a href="blog-details.html" class="blog-readmore readmore-btn text-coolGray-900 font-medium relative pr-4"><span>READ MORE</span></a>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-         <div class="component-section mb-10">
-            <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Ranking Card</h2>
-            <div class="overflow-x-auto w-full">
-               <table class="table w-full">
-                  <thead class="h-12 text-left text-white font-medium rounded-full bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 border-b-8 border-white">
-                     <tr>
-                        <th></th>
-                        <th>
-                           <p>Collection</p>
-                        </th>
-                        <th class="w-48">
-                           <p>Volume</p>
-                        </th>
-                        <th class="w-48">
-                           <p>24h %</p>
-                        </th>
-                        <th class="w-48">
-                           <p>24h %</p>
-                        </th>
-                        <th class="w-48">
-                           <p>Floor Price</p>
-                        </th>
-                     </tr>
-                  </thead>
-                  <tbody>
-                     <tr class="bg-coolGray-50 border-b-8 border-white">
-                        <td>
-                           <p class="text-coolGray-600 font-normal pr-2">1</p>
-                        </td>
-                        <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/1.jpg" alt="title"><span class="whitespace-nowrap">Mega Boss (New)</span></a></td>
-                        <td>
-                           <p class="flex items-center text-coolGray-900 font-normal pr-10"><img class="w-4 h-4 object-contain mr-2" src="assets/images/ranking-icon.svg" alt="title"> 7,000.00 </p>
-                        </td>
-                        <td>
-                           <p class="flex items-center text-teal-400 font-medium pr-10">+100%</p>
-                        </td>
-                        <td>
-                           <p class="flex items-center text-teal-400 font-medium pr-10">+87%</p>
-                        </td>
-                        <td>
-                           <p class="flex items-center text-coolGray-900 font-normal pr-10"><img class="w-4 h-4 object-contain mr-2" src="assets/images/ranking-icon.svg" alt="title"> 4.17</p>
-                        </td>
-                     </tr>
-                     <tr class="bg-white border-b-8 border-white">
-                        <td>
-                           <p class="text-coolGray-600 font-normal pr-2">1</p>
-                        </td>
-                        <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/1.jpg" alt="title"><span class="whitespace-nowrap">Mega Boss (New)</span></a></td>
-                        <td>
-                           <p class="flex items-center text-coolGray-900 font-normal pr-10"><img class="w-4 h-4 object-contain mr-2" src="assets/images/ranking-icon.svg" alt="title"> 7,000.00 </p>
-                        </td>
-                        <td>
-                           <p class="flex items-center text-teal-400 font-medium pr-10">+100%</p>
-                        </td>
-                        <td>
-                           <p class="flex items-center text-teal-400 font-medium pr-10">+87%</p>
-                        </td>
-                        <td>
-                           <p class="flex items-center text-coolGray-900 font-normal pr-10"><img class="w-4 h-4 object-contain mr-2" src="assets/images/ranking-icon.svg" alt="title"> 4.17</p>
-                        </td>
-                     </tr>
-                  </tbody>
-               </table>
-            </div>
-         </div>
-      </div>
-      <footer class="footer-area py-28 bg-cover bg-top bg-no-repeat relative" style="background-image: url(assets/images/footer-bg.svg);">
-         <div class="absolute z-10 opacity-40 lg:opacity-100 top-0 bottom-0 right-0 left-0">
-            <img class="animate-1 w-20 h-20 object-contain absolute left-16 top-96" src="assets/images/animation-icon/1.svg" alt="title">
-            <img class="animate-2 w-5 h-5 object-contain absolute left-28 top-80" src="assets/images/animation-icon/2.svg" alt="title">
-            <img class="animate-3 w-8 h-8 object-contain absolute left-32 top-40" src="assets/images/animation-icon/3.svg" alt="title">
-            <img class="animate-4 w-10 h-10 object-contain absolute left-96 top-40" src="assets/images/animation-icon/4.svg" alt="title">
-            <img class="animate-5 w-5 h-5 object-contain absolute right-96 top-52" src="assets/images/animation-icon/5.svg" alt="title">
-            <img class="animate-1 w-5 h-5 object-contain absolute right-80 top-40" src="assets/images/animation-icon/6.svg" alt="title">
-            <img class="animate-2 w-20 h-20 object-contain absolute right-32 top-52" src="assets/images/animation-icon/7.svg" alt="title">
-            <img class="animate-3 w-10 h-10 object-contain absolute right-16 top-52" src="assets/images/animation-icon/3.svg" alt="title">
-            <img class="animate-4 w-8 h-8 object-contain absolute right-20 top-80" src="assets/images/animation-icon/8.svg" alt="title">
-            <img class="animate-5 w-4 h-4 object-contain absolute right-72 top-96" src="assets/images/animation-icon/9.svg" alt="title">
-            <img class="animate-1 w-8 h-8 object-contain absolute right-32 bottom-40" src="assets/images/animation-icon/10.svg" alt="title">
-         </div>
-         <div class="container z-20 relative">
-            <div class="relative mb-40">
-               <div class="client-slider z-20">
-                  <div><img class="h-8 m-auto" src="assets/images/client/1.png" alt="title"></div>
-                  <div><img class="h-8 m-auto" src="assets/images/client/2.png" alt="title"></div>
-                  <div><img class="h-8 m-auto" src="assets/images/client/3.png" alt="title"></div>
-                  <div><img class="h-8 m-auto" src="assets/images/client/4.png" alt="title"></div>
-                  <div><img class="h-8 m-auto" src="assets/images/client/5.png" alt="title"></div>
-                  <div><img class="h-8 m-auto" src="assets/images/client/6.png" alt="title"></div>
-                  <div><img class="h-8 m-auto" src="assets/images/client/1.png" alt="title"></div>
-               </div>
-               <ul class="absolute z-10 top-0 bottom-0 right-0 left-0 flex justify-between">
-                  <li class="relative lg:-left-6"><button class="client-prev"><img class="h-8" src="assets/images/back.png" alt="title"></button></li>
-                  <li class="relative lg:-right-6"><button class="client-next"><img class="h-8" src="assets/images/next.png" alt="title"></button></li>
-               </ul>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
-               <div class="footer-widget">
-                  <h4 class="text-2xl text-coolGray-900 font-bold">My Account</h4>
-                  <ul class="mt-5 flex flex-wrap xl:block">
-                     <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">Creator Dashboard</a></li>
-                     <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">Wallet</a></li>
-                     <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">Create Item</a></li>
-                     <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">My Account</a></li>
-                  </ul>
-               </div>
-               <div class="footer-widget">
-                  <h4 class="text-2xl text-coolGray-900 font-bold">Web Links</h4>
-                  <ul class="mt-5 flex flex-wrap xl:block">
-                     <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#"> Collections</a></li>
-                     <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">Item Details</a></li>
-                     <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#"> Rankings</a></li>
-                     <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">User Profile </a></li>
-                  </ul>
-               </div>
-               <div class="footer-widget">
-                  <h4 class="text-2xl text-coolGray-900 font-bold">Community</h4>
-                  <ul class="mt-5 flex flex-wrap xl:block">
-                     <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#"> Blog Category</a></li>
-                     <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">Blog Author</a></li>
-                     <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#"> Blog</a></li>
-                     <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#">Blog Details </a></li>
-                  </ul>
-               </div>
-               <div class="footer-widget">
-                  <h4 class="text-2xl text-coolGray-900 font-bold">Contact</h4>
-                  <ul class="mt-5 flex flex-wrap xl:block">
-                     <li class="mb-4 mr-4">
-                        <p class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400"> 12 New Elephant Road, P.O. 1334 NY, United States</p>
-                     </li>
-                     <li class="mb-4 mr-4">
-                        <p class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400">P. 012 345 678 90</p>
-                     </li>
-                     <li class="mb-4 mr-4">
-                        <p class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400"> E. support@themeix.com</p>
-                     </li>
+               <div class="justify-between grid grid-cols-1 md:grid-cols-2">
+                  <p class="text-center md:text-left">&copy; Copyright - <span id="spanYear">2021</span>  etheum  - Designed by <a class="text-teal-400 hover:underline" href="https://themeix.com/">Themeix</a></p>
+                  <ul class="flex items-center m-auto md:ml-auto">
+                     <li><a class="inline-flex leading-3 text-center items-center text-coolGray-600 font-medium border-r border-coolGray-900 transition duration-500 hover:text-teal-400 pr-2 mb-2 mr-2" href="#">Privacy Policy</a></li>
+                     <li><a class="inline-flex leading-3 text-center items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 mb-2" href="#">Term of Service</a></li>
                   </ul>
                </div>
             </div>
-            <div class="social-share flex flex-wrap border-b border-t border-coolGray-300 items-center justify-center py-3 mb-14">
-               <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-3 py-px md:px-6 md:py-3 my-1 mr-2 md:mr-4" href="#"><img class="h-4 mr-4" src="assets/images/facebook-gradient-icon.svg" alt="title">Facebook</a>
-               <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-3 py-px md:px-6 md:py-3 my-1 mr-2 md:mr-4" href="#"><img class="h-4 mr-4" src="assets/images/twitter-gradient-icon.svg" alt="title">Twitter</a>
-               <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-3 py-px md:px-6 md:py-3 my-1 mr-2 md:mr-4" href="#"><img class="h-4 mr-4" src="assets/images/linkedin-gradient-icon.svg" alt="title">Linkedin</a>
-               <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-3 py-px md:px-6 md:py-3 my-1" href="#"><img class="h-4 mr-4" src="assets/images/instagram-gradient-icon.svg" alt="title">Instagram</a>
-            </div>
-            <div class="justify-between grid grid-cols-1 md:grid-cols-2">
-               <p class="text-center md:text-left">&copy; Copyright - <span id="spanYear">2021</span>  etheum  - Designed by <a class="text-teal-400 hover:underline" href="https://themeix.com/">Themeix</a></p>
-               <ul class="flex items-center m-auto md:ml-auto">
-                  <li><a class="inline-flex leading-3 text-center items-center text-coolGray-600 font-medium border-r border-coolGray-900 transition duration-500 hover:text-teal-400 pr-2 mb-2 mr-2" href="#">Privacy Policy</a></li>
-                  <li><a class="inline-flex leading-3 text-center items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 mb-2" href="#">Term of Service</a></li>
-               </ul>
-            </div>
-         </div>
-         <a href="#" class="footer-back w-10 h-10 hidden fixed bottom-8 right-8 z-50 bg-black rounded-lg items-center justify-center">
-            <svg width="18" height="10" viewBox="0 0 18 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-               <path d="M1 9L9 1L17 9" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
-            </svg>
-         </a>
-      </footer>
-   </main>
+            <a href="#" class="footer-back w-10 h-10 hidden fixed bottom-8 right-8 z-50 bg-black rounded-lg items-center justify-center">
+               <svg width="18" height="10" viewBox="0 0 18 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 9L9 1L17 9" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+               </svg>
+            </a>
+         </footer>
+      </main>
       <!-- gulp:js -->
       <script src="assets/js/build.min.js"></script>
       <!-- endgulp -->

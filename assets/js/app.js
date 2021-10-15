@@ -32,22 +32,20 @@
         settings: {
           slidesToShow: 4,
           slidesToScroll: 4,
-          infinite: true,
-          dots: true
         }
       },
       {
-        breakpoint: 600,
+        breakpoint: 768,
         settings: {
           slidesToShow: 2,
           slidesToScroll: 2
         }
       },
       {
-        breakpoint: 480,
+        breakpoint: 320,  
         settings: {
           slidesToShow: 1,
-          slidesToScroll: 1
+          slidesToScroll: 1 
         }
       }
     ]

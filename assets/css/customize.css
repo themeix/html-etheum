@@ -167,14 +167,13 @@ body::-webkit-scrollbar-thumb {
 } 
 /* START BORDER GRADIENT STYLES */
 .btn-gradient {
-  background: linear-gradient(90deg,#fff 0,#fff 33%,#fff 66%,#fff 100%) var(--x,0)/200%;
+  background: linear-gradient(90deg,var(--white) 0,var(--white) 33%,var(--white) 66%,var(--white) 100%) 0/200%; 
  }
  .btn-gradient:hover { 
-  background: linear-gradient(90deg,#fff 0,#fff 33%,rgb(255, 176, 176) 66%,rgb(164, 251, 130) 100%) var(--x,0)/200%;
-   --x: 100%; 
+  background: linear-gradient(90deg,var(--teal-400) 0,var(--teal-400) 33%,var(--teal-100) 66%,var(--teal-100) 100%) 100%/200%;
 } 
 .btn-gradient img {
-  -webkit-filter: brightness(51%) contrast(103%) grayscale(100%) saturate(200%);
+  -webkit-filter: brightness(51%) contrast(103%) grayscale(100%) saturate(200%); 
   filter: brightness(51%) contrast(103%) grayscale(100%) saturate(200%);
 }
 .btn-gradient:hover img {
