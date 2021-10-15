@@ -165,6 +165,16 @@ body::-webkit-scrollbar-thumb {
 .readmore-btn:hover:after{
   height: 16px;
 } 
+/* START HOVER STYLES */
+.card-product-style:hover .btn-gradient img,
+.card-creator-style:hover .btn-gradient img{ 
+    filter:none; 
+}
+.card-product-style:hover .btn-gradient, 
+.card-creator-style:hover .btn-gradient{ 
+    color: var(--white);   
+    background: linear-gradient(90deg,var(--teal-400) 0,var(--teal-400) 33%,var(--teal-100) 66%,var(--teal-100) 100%) 100%/200%;
+}
 /* START BORDER GRADIENT STYLES */
 .btn-gradient {
   background: linear-gradient(90deg,var(--white) 0,var(--white) 33%,var(--white) 66%,var(--white) 100%) 0/200%; 
