@@ -122,7 +122,15 @@ $('.popup-modal').magnificPopup({
   preloader: false,
   midClick: true,
   removalDelay: 300,
-  mainClass: 'my-mfp-zoom-in'
+  mainClass: 'my-mfp-zoom-in',
+  callbacks: {
+    open: function() {
+      $(".main-area").addClass('mfp-zoom-blur');  
+    },
+    close: function() {
+      $(".main-area").removeClass('mfp-zoom-blur');  
+    },
+  }   
 });
 /*  Image-popup  */
 $('.image-popup').magnificPopup({
