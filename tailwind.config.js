@@ -14,10 +14,9 @@ module.exports = {
           padding: '1rem',
          }, 
          screens: {
-          sm: '480px',
           md: '768px',
           lg: '976px',
-          xl: '1440px',
+          xl: '1352px',
          },
         fontFamily: {
           'sans': ['Red Hat Display', 'sans-serif'], 

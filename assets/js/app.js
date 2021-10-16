@@ -162,6 +162,9 @@ $('.image-popup').magnificPopup({
   customtimestamp = customtimestamp.getTime();
   customtimestamp = customtimestamp+1123200000+10800000+14000;
   $("#clock1").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
+  $("#clock2").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
+  $("#clock3").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
+  $("#clock4").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
   /*  Nice results */
    $(document).ready(function() {
     $('.multiple-select').niceSelect();   

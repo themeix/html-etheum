@@ -93,17 +93,6 @@ body::-webkit-scrollbar-thumb {
   
 }
 /* SECTION TITLE STYLES */
-.section-title .label-before-2::before{ 
-    content: "";
-    background-color: var(--teal-500); 
-    border-radius: 10px; 
-    width: 32px;
-    height: 2px;
-    display: block;
-    left: 0;  
-    top: 8px; 
-    position: absolute;
-}
 .section-title .label-before::before{
     content: "";
     background-color: var(--teal-200); 
@@ -114,6 +103,17 @@ body::-webkit-scrollbar-thumb {
     top:9px;
     position: absolute;
 
+}
+.section-title .label-before-2::before{ 
+  content: "";
+  background-color: var(--teal-500); 
+  border-radius: 10px; 
+  width: 32px;
+  height: 2px;
+  display: block;
+  left: 0;  
+  top: 8px; 
+  position: absolute;
 }
 .section-title .label-after::after{
     content: "";
