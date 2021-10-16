@@ -37,7 +37,8 @@
 		"magnific-popup": "^1.1.0",
 		"prismjs": "^1.24.0",
 		"slick-carousel": "^1.8.1",
-		"typography-fix": "^1.1.11"
+		"typography-fix": "^1.1.11",
+		"tailwindcss": "^2.2.17"
 	},
 	"devDependencies": {
 		"@fullhuman/postcss-purgecss": "^4.0.3",
@@ -69,8 +70,7 @@
 		"postcss": "^8.3.6",
 		"postcss-import": "^14.0.2",
 		"run-sequence": "^2.2.1",
-		"sass": "^1.37.5",
-		"tailwindcss": "^2.2.7"
+		"sass": "^1.37.5"
 	},
 	"homepage": "https://github.com/themeix/gulp-quickstart-pack#readme",
 	"main": "gulpfile.js"

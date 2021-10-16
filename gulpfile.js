@@ -18,9 +18,7 @@
         './node_modules/prismjs/themes/prism.css',
         './node_modules/magnific-popup/dist/magnific-popup.css',
         './node_modules/jquery-nice-select/css/nice-select.css',
-        './node_modules/tailwindcss/tailwind.css', 
-        './node_modules/typography-fix/typofix.css',
-        './assets/css/customize.css'
+        './node_modules/typography-fix/typofix.css'
     ]; 
     var JS_Files = [
         './node_modules/jquery/dist/jquery.min.js',
@@ -42,9 +40,10 @@
         './dist/production/assets/css/prism.css',
         './dist/production/assets/css/magnific-popup.css',
         './dist/production/assets/css/nice-select.css',
-        './dist/production/assets/css/tailwind.css', 
         './dist/production/assets/css/typofix.css',
-        './dist/production/assets/css/customize.css'
+
+        './dist/production/assets/css/tailwind.min.css',  
+        './dist/production/assets/css/custom.css',  
     ]; 
     var Production_JS_Files = [ 
         './dist/production/assets/js/jquery.min.js',
@@ -60,7 +59,7 @@
         './dist/production/assets/js/clipboard.min.js', 
         './dist/production/assets/js/app.js'
     ];
-    /*
+     /*
     =============================
     	Include Gulp & Plugins
     =============================
@@ -90,8 +89,8 @@
         inject = require('gulp-inject'),
         postcss = require("gulp-postcss");
 
-    gulp.task('clean-production', function() {
-        return del('dist/**/**', {
+    gulp.task('clean', function() {
+        return del('dist', {
             force: true
         });
     });
@@ -99,9 +98,9 @@
         return gulp.src(CSS_Files)
             .pipe(gulp.dest('./dist/production/assets/css'))
             .pipe(size())
-
         done();
     });
+    
     gulp.task('copy_js_files', function(done) {
         return gulp.src(JS_Files)
             .pipe(gulp.dest('./dist/production/assets/js'))
@@ -168,20 +167,50 @@
         done();
     });
 
-
-
-
-    gulp.task('vendor_css', function(done) {
+    gulp.task('vendor', function(done) {
         return gulp.src(CSS_Files)
             .pipe(concat('vendors.css'))
-
-            // NEED TO ADD TAILWIND PRE PROSS TO OPTIMIZE FILE SIZE
             .pipe(postcss())
+            .pipe(gulp.dest('./assets/css'))
+            .pipe(size())
+        done();
+    });
+
+    gulp.task('tw', function(done) {
+        return gulp.src('./node_modules/tailwindcss/tailwind.css')
+         //   .pipe(concat('vendors.css'))
+            .pipe(postcss())
+            .pipe(concat('tailwind.css'))
+            .pipe(gulp.dest('./assets/css'))
+         
+
             .pipe(rename({
                 suffix: '.min'
             }))
 
             .pipe(cleanCSS())
+            .pipe(autoprefixer({
+                cascade: false
+            }))
+            .pipe(gulp.dest('./assets/css'))
+            .pipe(size())
+        done();
+    });
+
+    gulp.task('vendor_minified', function(done) {
+        return gulp.src(CSS_Files)
+           .pipe(concat('vendors.css'))
+
+         // NEED TO ADD TAILWIND PRE PROSS TO OPTIMIZE FILE SIZE
+         //   .pipe(postcss())
+            .pipe(rename({
+                suffix: '.min'
+            }))
+
+            .pipe(cleanCSS())
+            .pipe(autoprefixer({
+                cascade: false
+            }))
             .pipe(gulp.dest('./assets/css'))
             .pipe(size())
         done();
@@ -200,8 +229,11 @@
         done();
     });
     gulp.task('app_css', function(done) {
-        return gulp.src(['./assets/css/vendors.min.css', './assets/css/style.min.css'])
+        return gulp.src(['./assets/css/vendors.min.css', './assets/css/tailwind.min.css', './assets/css/custom.css'])
             .pipe(concat('app.css'))
+            .pipe(autoprefixer({
+                cascade: false
+            }))
             .pipe(cleanCSS())
             .pipe(rename({
                 suffix: '.min'
@@ -236,7 +268,7 @@
     });
     gulp.task(
         'build_css',
-        gulp.series('vendor_css', 'app_css')
+        gulp.series('tw', 'vendor_minified', 'app_css')
     );
     gulp.task(
         'build',
@@ -244,7 +276,7 @@
     );
     gulp.task(
         'production',
-        gulp.series('clean-production', 'copy_all_files', 'copy_css_files', 'copy_js_files', 'inject_code_html', 'inject_code_html_2', 'remove_extra_code', 'production-zip', 'zip', )
+        gulp.series('clean', 'copy_all_files', 'copy_css_files', 'copy_js_files', 'inject_code_html', 'inject_code_html_2', 'remove_extra_code', 'production-zip', 'zip', )
     );
     gulp.task(
         'default',
