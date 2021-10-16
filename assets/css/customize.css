@@ -169,7 +169,7 @@ body::-webkit-scrollbar-thumb {
 .card-product-style:hover .btn-gradient img,
 .card-creator-style:hover .btn-gradient img{ 
     filter:none; 
-}
+} 
 .card-product-style:hover .btn-gradient, 
 .card-creator-style:hover .btn-gradient{ 
     color: var(--white);   
