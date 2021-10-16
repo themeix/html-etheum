@@ -166,6 +166,9 @@ body::-webkit-scrollbar-thumb {
   height: 16px;
 } 
 /* START HOVER STYLES */
+.social-share a:hover img { 
+  filter: brightness(0) invert(1); 
+} 
 .card-product-style:hover .btn-gradient img,
 .card-creator-style:hover .btn-gradient img{ 
     filter:none; 
@@ -189,9 +192,6 @@ body::-webkit-scrollbar-thumb {
 .btn-gradient:hover img {
   filter:none; 
 }
-.social-share a:hover img { 
-  filter: brightness(0) invert(1); 
-} 
 /* START ANIMATION STYLES */ 
 @keyframes animate_1 {
   0% {
