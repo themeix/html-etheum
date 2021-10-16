@@ -62,6 +62,9 @@ module.exports = {
         padding: {
           28: '7.5rem', 
          },
+         zIndex: {
+          '-10': -10,
+         }, 
         borderWidth: { 
          '8': '16px',
         },
