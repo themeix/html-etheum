@@ -8,7 +8,7 @@
    /*  Mobile Menu */
    $(".mobile-toggle").on("click", function () {
     $(this).toggleClass("open");
-    $(".mobile-menu").slideToggle();     
+    $(".toggle-menu-class").slideToggle();     
   }); 
   $(".toggle").on("click", function () { 
     if ($(this).text().includes("-")) { 

@@ -56,24 +56,24 @@ body::-webkit-scrollbar-thumb {
   transform: rotate(45deg);
 } 
 @media only screen and (min-width: 976px) { 
-  .mobile-menu .dropdown .submenu, 
-  .mobile-menu .dropdown .author-submenu{ 
+  .dropdown-menu .dropdown .submenu, 
+  .dropdown-menu .dropdown .author-submenu{ 
     opacity: 0;
     visibility: hidden;
     transform: translateY(-3%); 
     transition: .4s ease-in;
   } 
-  .mobile-menu .dropdown:hover > .submenu{
+  .dropdown-menu .dropdown:hover > .submenu{
     opacity: 1;
     visibility: visible;   
     transform: translateY(0%);
   }  
-  .mobile-menu .dropdown:hover > .author-submenu{
+  .dropdown-menu .dropdown:hover > .author-submenu{
     opacity: 1;
     visibility: visible;   
     transform: translateY(5%);  
   }  
-  .mobile-menu .dropdown .arrow:after {
+  .dropdown-menu .dropdown .arrow:after {
     content: "";
     background-image: url(../images/down-arrow.svg);
     background-repeat: no-repeat;
@@ -82,13 +82,13 @@ body::-webkit-scrollbar-thumb {
     display: block;
     position: absolute; 
     top: 1px; 
-    bottom: 0;
-    right: 0; 
+    bottom: 0; 
+    right: 0;      
     margin: auto;
   }
-  .mobile-menu .dropdown .dropdown .arrow:after {
+  .dropdown-menu .dropdown .dropdown .arrow:after {
      transform: rotate(-90deg); 
-     right: 10px; 
+     right: 0;   
   }
   
 }
@@ -101,7 +101,7 @@ body::-webkit-scrollbar-thumb {
     height: 2px;
     display: block;
     left: 0;  
-    top: 8px;
+    top: 8px; 
     position: absolute;
 }
 .section-title .label-before::before{
@@ -169,27 +169,27 @@ body::-webkit-scrollbar-thumb {
 .social-share a:hover img { 
   filter: brightness(0) invert(1); 
 } 
-.card-product-style:hover .btn-gradient img,
-.card-creator-style:hover .btn-gradient img{ 
+.card-product-style:hover .btn-style-1 img,
+.card-creator-style:hover .btn-style-1 img{ 
     filter:none; 
 } 
-.card-product-style:hover .btn-gradient, 
-.card-creator-style:hover .btn-gradient{ 
+.card-product-style:hover .btn-style-1, 
+.card-creator-style:hover .btn-style-1{ 
     color: var(--white);   
     background: linear-gradient(90deg,var(--teal-400) 0,var(--teal-400) 33%,var(--teal-100) 66%,var(--teal-100) 100%) 100%/200%;
 }
 /* START BORDER GRADIENT STYLES */
-.btn-gradient {
+.btn-style-1 { 
   background: linear-gradient(90deg,var(--white) 0,var(--white) 33%,var(--white) 66%,var(--white) 100%) 0/200%; 
  }
- .btn-gradient:hover { 
+ .btn-style-1:hover { 
   background: linear-gradient(90deg,var(--teal-400) 0,var(--teal-400) 33%,var(--teal-100) 66%,var(--teal-100) 100%) 100%/200%;
 } 
-.btn-gradient img {
+.btn-style-1 img {
   -webkit-filter: brightness(51%) contrast(103%) grayscale(100%) saturate(200%); 
   filter: brightness(51%) contrast(103%) grayscale(100%) saturate(200%);
 }
-.btn-gradient:hover img {
+.btn-style-1:hover img {
   filter:none; 
 }
 /* START ANIMATION STYLES */ 
@@ -204,7 +204,7 @@ body::-webkit-scrollbar-thumb {
  }
   100% {
     -webkit-transform: scale(1) translateX(0);
-    transform: scale(1) translateX(0);
+    transform: scale(1) translateX(0); 
  }
 }
 @keyframes animate_2 {

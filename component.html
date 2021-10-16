@@ -15,42 +15,49 @@
       <!-- endgulp -->
    </head>
    <body>
-      <main class="main-area">
+      <main class="main-area"> 
+          <!--  ====================== Header Area =============================  -->
          <header class="header-area w-full py-6">
             <div class="header-area-inner relative px-4 2xl:px-28 z-20">
                <nav class="header-nav flex items-center justify-between relative">
                  <div class="header-logo"> <a href="index.html" class="flex items-center flex-shrink-0 mr-6">
-                  <img class="h-10" src="assets/images/header-logo.svg" alt="title">
+                  <img class="h-7" src="assets/images/header-logo.svg" alt="title">
                   </a></div>
                   <div class="w-full flex-grow lg:flex lg:items-center lg:w-auto">
-                     <ul class="mobile-menu bg-white lg:bg-transparent shadow lg:shadow-none absolute lg:relative inset-x-0 hidden lg:flex lg:flex-grow items-center mt-8 lg:mt-0 mobile-hover">
+                     <ul class="toggle-menu-class dropdown-menu bg-white lg:bg-transparent shadow lg:shadow-none absolute lg:relative inset-x-0 hidden lg:flex lg:flex-grow items-center mt-8 lg:mt-0 mobile-hover">
                         <li class="relative dropdown lg:mr-4">
-                           <a class="p-4 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Explore <span class="leading-6 text-2xl text-center bg-teal-300 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
-                           <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-44 submenu">
-                              <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="index.html"> Home v1</a></li>
+                           <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Explore <span class="leading-6 text-2xl text-center bg-teal-300 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
+                           <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-48 px-5 submenu">
+                              <li><a class="py-2 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="index.html"> Explore Artwork v1</a></li>
+                              <li><a class="py-2 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="index.html"> Explore Artwork v2</a></li>
+                              <li><a class="py-2 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="index.html">  Item Details v1</a></li>
+                              <li><a class="py-2 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="index.html"> Item Details v2</a></li>
                            </ul>
                         </li>
                         <li class="relative dropdown lg:mr-4">
-                           <a class="p-4 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Pages  <span class="leading-6 text-2xl text-center bg-teal-300 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
-                           <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-44 submenu">
-                              <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="create-item.html"> Create Item </a></li>
+                           <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Pages <span class="leading-6 text-2xl text-center bg-teal-300 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
+                           <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-48 px-5 submenu">
+                              <li><a class="py-2 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="index.html"> Creator</a></li>
+                              <li><a class="py-2 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="index.html"> Collection</a></li>
                               <li class="relative dropdown">
-                                 <a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 arrow" href="#"> Authors <span class="leading-6 text-2xl text-center bg-teal-300 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
-                                 <ul class="hidden lg:block bg-white lg:absolute top-0 left-full lg:shadow lg:w-44 submenu">
-                                    <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="creator-published.html">Authors</a></li>
+                                 <a class="py-2 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 arrow" href="#"> Blog <span class="leading-6 text-2xl text-center bg-teal-300 w-6 h-6 absolute right-0 top-2 block lg:hidden toggle">+</span></a>
+                                 <ul class="hidden lg:block bg-white lg:absolute top-0 left-full lg:shadow lg:w-48 px-5 submenu">
+                                    <li><a class="py-2 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="creator-published.html">Single</a></li>
+                                    <li><a class="py-2 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="creator-published.html">Blog</a></li>
+                                    <li><a class="py-2 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="creator-published.html">Author</a></li>
                                  </ul>
                               </li>
-                              <li><a class="px-4 py-2 flex items-center text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="404.html"> 404 </a></li>
+                              <li><a class="py-2 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="index.html"> Contact</a></li>
                            </ul>
                         </li>
                         <li class="relative lg:mr-4">
-                           <a class="p-4 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="activity.html"> Activity</a>
+                           <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="activity.html"> Activity</a>
                         </li>
                         <li class="relative lg:mr-4">
-                           <a class="p-4 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="blog.html"> Blog</a>
+                           <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="blog.html"> Blog</a>
                         </li>
                         <li class="relative lg:mr-4">
-                           <a class="p-4 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="ranking.html"> Rankings</a>
+                           <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="ranking.html"> Rankings</a>
                         </li>
                      </ul>
                      <form class="hidden xl:flex w-full max-w-sm">
@@ -59,7 +66,7 @@
                            <input class="w-full border bg-white border-coolGray-300 placeholder-coolGray-500 rounded transition duration-500 focus:outline-none focus:shadow-lg px-10 py-2" type="text" placeholder="Type to search">
                         </div>
                      </form>
-                     <ul class="mobile-menu right-side-menu flex">
+                     <ul class="dropdown-menu right-side-menu flex">
                         <li class="etheum-search-bar flex lg:hidden relative ml-auto mr-14">
                            <a href="#popup-search" class="popup-modal w-10 h-10 flex justify-center items-center  text-white text-sm font-medium"><img class="h-4" src="assets/images/search-icon.svg" alt="title"></a>
                         </li>
@@ -121,30 +128,21 @@
                <img class="w-full md:w-72 m-auto mb-6" src="assets/images/QR-code-Transparent.png" alt="title">
                <a href="#" class="flex justify-center items-center border border-teal-400 text-white font-medium rounded px-6 py-3 transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100">Download Now</a>
             </div>
-         </header>
+          </header>
+         <!--  ====================== Component Area =============================  -->
          <div class="container">
             <div class="component-section mb-10">
                <h2 class="component-title text-coolGray-900 text-lg font-bold mb-2 ">Buttons</h2>
-               <div class="grid gap-4 ">
+               <div class="grid gap-4 ">     
                   <div class="component-btn pr-4">
-                  <a href="item-details-2.html" class="btn-style-1 btn-gradient inline-flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-1.5"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/place-bid-icon.svg" alt="link"> PLACE BID</a>
-                 </div> 
+                  <a href="item-details-2.html" class="btn-style-1 inline-flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-1.5"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/place-bid-icon.svg" alt="link"> PLACE BID</a>
+                 </div>  
                  <div class="component-btn pr-4">
-   <a href="item-details-2.html" class="btn-style-1 btn-gradient inline-flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-1.5"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/buy-now-icon.svg" alt="link"> BUY NOW</a>
+   <a href="item-details-2.html" class="btn-style-1 inline-flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-1.5"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/buy-now-icon.svg" alt="link"> BUY NOW</a>
 </div>
-<div class="component-btn pr-4"><a href="item-details-2.html" class="btn-style-2 btn-gradient inline-flex items-center justify-center border border-coolGray-400 text-coolGray-600  font-medium rounded-full transition-all duration-500 hover:text-white hover:border-teal-400 px-6 py-3"><img class="transition duration-300 w-4 h-4 mr-2" src="assets/images/loadmore-icon.svg" alt="link"> LOAD MORE</a></div>
- <div class="component-btn pr-4"> <a href="item-details-2.html" class="btn-style-4 btn-gradient inline-flex items-center justify-center border border-2 border-teal-400 text-teal-400 text-xl font-bold rounded-full transition-all duration-500 hover:text-white px-8 p-3.5"> EXPLORE ITEMS </a></div>
- <div class="component-btn pr-4"> <a href="item-details-2.html" class="btn-style-3 inline-flex items-center justify-center border border-2 border-coolGray-300 text-coolGray-600 font-medium rounded-full transition-all duration-500 hover:text-teal-400 hover:border-teal-400 px-6 py-2.5"> LOAD MORE </a></div>
- 
- 
- 
-
-                
-                 
-                 
-                 
-                
-                  
+<div class="component-btn pr-4"><a href="item-details-2.html" class="btn-style-1 inline-flex items-center justify-center border border-coolGray-400 text-coolGray-600  font-medium rounded-full transition-all duration-500 hover:text-white hover:border-teal-400 px-6 py-3"><img class="transition duration-300 w-4 h-4 mr-2" src="assets/images/loadmore-icon.svg" alt="link"> LOAD MORE</a></div>
+ <div class="component-btn pr-4"> <a href="item-details-2.html" class="btn-style-1 inline-flex items-center justify-center border border-2 border-teal-400 text-teal-400 text-xl font-bold rounded-full transition-all duration-500 hover:text-white px-8 p-3.5"> EXPLORE ITEMS </a></div>
+ <div class="component-btn pr-4"> <a href="item-details-2.html" class="btn-style-2 inline-flex items-center justify-center border border-2 border-coolGray-300 text-coolGray-600 font-medium rounded-full transition-all duration-500 hover:text-teal-400 hover:border-teal-400 px-6 py-2.5"> LOAD MORE </a></div>
                </div>
             </div>
             <div class="component-section mb-10">
@@ -178,7 +176,7 @@
                            <p class="leading-4	text-sm font-normal text-coolGray-600">Items</p>
                         </div>
                      </div>
-                     <a href="item-details-2.html" class="btn-gradient flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-2"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/plus-icon.svg" alt="link"> FOLLOW</a>
+                     <a href="item-details-2.html" class="btn-style-1 flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-2"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/plus-icon.svg" alt="link"> FOLLOW</a>
                   </div>
                   <div class="card-creator-style p-4 bg-white shadow rounded transition duration-500 hover:shadow-lg">
                      <div class="card-creator-image relative mb-6">
@@ -188,8 +186,8 @@
                      <div class="card-creator-intro relative mb-4">
                         <h4 class="text-coolGray-900 font-bold text-center transition duration-500 hover:text-teal-400"><a href="creator.html">Steven Robart</a></h4>
                         <div class="flex items-center justify-center">
-                           <p class="text-coolGray-600 font-normal" id="foo2">0xd07dc42.....243 </p>
-                           <button type="button" class="clipboard" data-clipboard-target="#foo2"><img class="ml-2 h-4" src="assets/images/copy-icon.svg" alt="title"></button>
+                           <p class="text-coolGray-600 font-normal" id="foo3">0xd07dc42.....243 </p>
+                           <button type="button" class="clipboard" data-clipboard-target="#foo3"><img class="ml-2 h-4" src="assets/images/copy-icon.svg" alt="title"></button>
                         </div>
                      </div>
                      <div class="social-share flex items-center justify-center mb-4"> 
@@ -258,7 +256,7 @@
                            <p class="text-coolGray-600 font-medium flex items-center"><img class="w-4 h-4 mr-1" src="assets/images/crypto-icon.svg" alt="title"> 0.008 ETH</p>
                            <p class="text-coolGray-600 font-normal ml-2">≈$26.69</p>
                         </div>
-                        <a href="item-details-2.html" class="btn-style-1 btn-gradient inline-flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-1.5"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/buy-now-icon.svg" alt="link"> BUY NOW</a>
+                        <a href="item-details-2.html" class="btn-style-1 inline-flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-1.5"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/buy-now-icon.svg" alt="link"> BUY NOW</a>
                      </div>
                   </div>
                   <div class="card-product-style bg-white rounded transition duration-500 hover:shadow-lg">
@@ -272,9 +270,9 @@
                         <h2 class="text-coolGray-900 text-lg font-bold transition duration-500 hover:text-teal-400 mb-2"><a href="item-details.html">The Paradox Ford</a></h2>
                         <div class="card-porduct-price text-sm flex items-center mb-6">
                            <p class="text-coolGray-600 font-medium flex items-center"><img class="w-4 h-4 mr-1" src="assets/images/crypto-icon.svg" alt="title"> 0.008 ETH</p>
-                           <p class="text-coolGray-600 ml-2">≈$26.69</p>
+                           <p class="text-coolGray-600 ml-2">≈$26.69</p> 
                         </div>
-                        <a href="item-details.html" class="btn-style-1 btn-gradient inline-flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-1.5"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/place-bid-icon.svg" alt="link"> PLACE BID</a>
+                        <a href="item-details.html" class="btn-style-1 inline-flex items-center justify-center border border-teal-400 text-coolGray-600 text-sm font-medium rounded-full transition-all duration-500 hover:text-white px-4 py-1.5"><img class="transition duration-300 w-3 h-3 mr-2" src="assets/images/place-bid-icon.svg" alt="link"> PLACE BID</a>
                      </div>
                   </div>
                </div>
@@ -501,7 +499,8 @@
                </div>
             </div>
          </div>
-         <footer class="footer-area py-28 bg-cover bg-top bg-no-repeat relative" style="background-image: url(assets/images/footer-bg.svg);">
+          <!--  ====================== Header Area =============================  -->
+         <footer class="footer-area py-20 lg:py-28 bg-cover bg-top bg-no-repeat relative" style="background-image: url(assets/images/footer-bg.svg);">
             <div class="absolute z-10 opacity-40 lg:opacity-100 top-0 bottom-0 right-0 left-0">
                <img class="animate-1 w-20 h-20 object-contain absolute left-16 top-96" src="assets/images/animation-icon/1.svg" alt="title">
                <img class="animate-2 w-5 h-5 object-contain absolute left-28 top-80" src="assets/images/animation-icon/2.svg" alt="title">
@@ -574,7 +573,7 @@
                      </ul>
                   </div>
                </div>
-               <div class="social-share flex flex-wrap border-b border-t border-coolGray-300 items-center justify-center py-3 mb-14">
+               <div class="social-share2 flex flex-wrap border-b border-t border-coolGray-300 items-center justify-center py-3 mb-14">
                   <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-3 py-px md:px-6 md:py-3 my-1 mr-2 md:mr-4" href="#"><img class="h-4 mr-4" src="assets/images/facebook-gradient-icon.svg" alt="title">Facebook</a>
                   <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-3 py-px md:px-6 md:py-3 my-1 mr-2 md:mr-4" href="#"><img class="h-4 mr-4" src="assets/images/twitter-gradient-icon.svg" alt="title">Twitter</a>
                   <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-3 py-px md:px-6 md:py-3 my-1 mr-2 md:mr-4" href="#"><img class="h-4 mr-4" src="assets/images/linkedin-gradient-icon.svg" alt="title">Linkedin</a>
