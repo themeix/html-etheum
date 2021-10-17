@@ -21,6 +21,17 @@ body::-webkit-scrollbar-thumb {
     background-color: var(--teal-400);    
     border-radius: 0;
 } 
+/* START CURSOR HOVER STYLES */
+.cursor-direction {
+  position:fixed;
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  pointer-events:none;
+  mix-blend-mode:multiply;
+  z-index:99999;
+  transition:transform 500ms;
+  }
 /* START MENU STYLES */
 .mobile-toggle {
   width: 40px; 
@@ -61,7 +72,7 @@ body::-webkit-scrollbar-thumb {
     opacity: 0;
     visibility: hidden;
     transform: translateY(-3%); 
-    transition: .4s ease-in;
+    transition: .2s ease-in;
   } 
   .dropdown-menu .dropdown:hover > .submenu{
     opacity: 1;
@@ -166,12 +177,15 @@ body::-webkit-scrollbar-thumb {
   height: 16px;
 } 
 /* START HOVER STYLES */
-.social-share a:hover img { 
-  filter: brightness(0) invert(1); 
+.social-share a svg path, 
+.card-product-style .btn-style-1 svg path,
+.card-creator-style .btn-style-1 svg path{ 
+   transition: .2s ease-in;
 } 
-.card-product-style:hover .btn-style-1 img,
-.card-creator-style:hover .btn-style-1 img{ 
-    filter:none; 
+.social-share a:hover svg path,
+.card-product-style:hover .btn-style-1 svg path,
+.card-creator-style:hover .btn-style-1 svg path{ 
+   fill: var(--white);
 } 
 .card-product-style:hover .btn-style-1, 
 .card-creator-style:hover .btn-style-1{ 
@@ -185,13 +199,12 @@ body::-webkit-scrollbar-thumb {
  .btn-style-1:hover { 
   background: linear-gradient(90deg,var(--teal-400) 0,var(--teal-400) 33%,var(--teal-100) 66%,var(--teal-100) 100%) 100%/200%;
 } 
-.btn-style-1 img {
-  -webkit-filter: brightness(51%) contrast(103%) grayscale(100%) saturate(200%); 
-  filter: brightness(51%) contrast(103%) grayscale(100%) saturate(200%);
-}
-.btn-style-1:hover img {
-  filter:none; 
-}
+.btn-style-1 svg path{  
+   transition: .2s ease-in;
+} 
+.btn-style-1:hover svg path{ 
+   fill: var(--white);
+} 
 /* START ANIMATION STYLES */ 
 @keyframes animate_1 {
   0% {
@@ -278,23 +291,12 @@ body::-webkit-scrollbar-thumb {
 /* START STICKY STYLES */
 .my-mfp-zoom-in .zoom-anim-dialog {
   opacity:0;
-  -webkit-transition:all .2s ease-in-out;
-  -moz-transition:all .2s ease-in-out;
-  -o-transition:all .2s ease-in-out;
-  transition:all .2s ease-in-out;
-  -webkit-transform:scale(0.8);
-  -moz-transform:scale(0.8);
-  -ms-transform:scale(0.8);
-  -o-transform:scale(0.8);
+  transition:all .2s ease-in;
   transform:scale(0.8);
   }
   
   .my-mfp-zoom-in.mfp-ready .zoom-anim-dialog {
   opacity:1;
-  -webkit-transform:scale(1);
-  -moz-transform:scale(1);
-  -ms-transform:scale(1);
-  -o-transform:scale(1);
   transform:scale(1);
   }
   .mfp-close-btn-in .mfp-close:active,

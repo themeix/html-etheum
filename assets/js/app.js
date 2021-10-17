@@ -141,7 +141,7 @@ $('.image-popup').magnificPopup({
     verticalFit: true
   },
   zoom: {
-    enabled: true,
+    enabled: true, 
     duration: 300 
   }
 });
@@ -149,7 +149,7 @@ $('.image-popup').magnificPopup({
   AOS.init({
     offset: 0, 
     delay: 0,  
-    duration: 1000,             
+    duration: 2000,             
     easing: 'ease', 
     once: true,
     mirror: true,
