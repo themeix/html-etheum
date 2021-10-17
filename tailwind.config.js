@@ -4,7 +4,7 @@ module.exports = {
   mode: 'jit',
   purge: ['./*.html'],
   darkMode: false,
-  corePlugins: {
+  corePlugins: { 
     container: true  
   },
   theme: {
