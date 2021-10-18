@@ -165,6 +165,10 @@ $('.image-popup').magnificPopup({
   $("#clock2").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
   $("#clock3").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
   $("#clock4").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
+  $("#clock5").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
+  $("#clock6").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
+  $("#clock7").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
+  $("#clock8").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
   /*  Nice results */
    $(document).ready(function() {
     $('.multiple-select').niceSelect();   
