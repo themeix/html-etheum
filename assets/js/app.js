@@ -76,11 +76,11 @@
           transform: "scale(1)" 
       });
   }); 
-  $("a,button,input").mouseenter(function() {
+  $("a,button,input,select,.multiple-select").mouseenter(function() {
           cursor.css({
               transform: "scale(3.2)"
-          });
-      }).mouseleave(function() {
+          });  
+      }).mouseleave(function() { 
           cursor.css({
               transform: "scale(1)"
           });
@@ -170,15 +170,14 @@ $('.image-popup').magnificPopup({
   $("#clock7").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
   $("#clock8").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
   /*  Nice results */
-   $(document).ready(function() {
-    $('.multiple-select').niceSelect();   
-  });
-  /*  Scrolltop  */
-  function scrolltop(){   
-    var wind = $(window);
-    wind.on("scroll" ,function(){ 
+  $('.multiple-select1').niceSelect();            
+  $('.multiple-select2').niceSelect();             
+  /*  Scrolltop  */    
+  function scrolltop(){          
+    var wind = $(window);      
+    wind.on("scroll" ,function(){  
         var scrollTop = wind.scrollTop();
-        if(scrollTop >=500) {
+        if(scrollTop >=500) { 
             $(".footer-back").addClass("show");
         } else {
             $(".footer-back").removeClass("show");

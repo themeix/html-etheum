@@ -4,7 +4,7 @@ module.exports = {
   mode: 'jit',
   purge: ['./*.html'],
   darkMode: false,
-  corePlugins: { 
+  corePlugins: {  
     container: true  
   },
   theme: {
@@ -16,18 +16,19 @@ module.exports = {
          screens: {
           md: '768px',
           lg: '976px',
-          xl: '1352px',
-          '2xl': '1352px', 
+          xl: '1024px',
+          '2xl': '1320px', 
+          '3xl': '1600px', 
          },
         fontFamily: {
           'sans': ['Red Hat Display', 'sans-serif'], 
           'serif': ['Red Hat Display', 'sans-serif'],
          },
          fontSize: {
-          'sm': '0.813rem', 
-          '4xl': '2.5rem',
+          'sm': '0.813rem',  
+          '4xl': '2.5rem',   
           '6xl': '4rem', 
-         }, 
+         },   
         colors: {   
           "coolGray-900": "#111827",      
           "coolGray-600": "#4B5563",      
@@ -41,11 +42,11 @@ module.exports = {
           "purple-500": "#A855F7",      
           "teal-700": "#0F766E",       
           "teal-600": "#0D9488",       
-          "teal-500": "#14B8A6",      
+          "teal-500": "#14B8A6",       
           "teal-400": "#02AAB0",      
           "teal-300": "#5EEAD4",      
           "teal-200": "#99F6E4",      
-          "teal-100": "#00CDAC",       
+          "teal-100": "#00CDAC",        
           "teal-50": "#CCFBF1",       
           "yellow-400": "#FACC15",      
           "yellow-100": "#FEF9C3",      
