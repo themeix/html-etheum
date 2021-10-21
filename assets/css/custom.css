@@ -194,6 +194,9 @@ body::-webkit-scrollbar-thumb {
     color: var(--white);   
     background: linear-gradient(90deg,var(--teal-400) 0,var(--teal-400) 33%,var(--teal-100) 66%,var(--teal-100) 100%) 100%/200%;
 }
+.card-wallet-style:hover .btn-style-3{
+  opacity: 1; 
+}
 /* START BORDER GRADIENT STYLES */
 .btn-style-1 { 
   background: linear-gradient(90deg,var(--white) 0,var(--white) 33%,var(--white) 66%,var(--white) 100%) 0/200%; 
