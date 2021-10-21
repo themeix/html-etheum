@@ -14,11 +14,10 @@ module.exports = {
           padding: '1rem',
          }, 
          screens: {
-          md: '768px',
+          md: '768px', 
           lg: '976px',
           xl: '1024px',
           '2xl': '1320px', 
-          '3xl': '1600px', 
          },
         fontFamily: {
           'sans': ['Red Hat Display', 'sans-serif'], 
@@ -27,6 +26,7 @@ module.exports = {
          fontSize: {
           'sm': '0.813rem',  
           '4xl': '2.5rem',   
+          '5xl': '3.5rem',    
           '6xl': '4rem', 
          },   
         colors: {   
@@ -37,7 +37,8 @@ module.exports = {
           "coolGray-300": "#D1D5DB",      
           "coolGray-200": "#E5E7EB",      
           "coolGray-50": "#F9FAFB",      
-          "blue-500": "#3B82F6",      
+          "blue-500": "#3B82F6",        
+          "lightBlue-900": "#0C4A6E",      
           "lightBlue-500": "#0EA5E9",      
           "purple-500": "#A855F7",      
           "teal-700": "#0F766E",       
@@ -54,7 +55,7 @@ module.exports = {
           "red-500": "#EF4444",      
           "green-600": "#16A34A",      
           "green-200": "#BBF7D0",      
-          "orange-400": "#F87171",      
+          "orange-500": "#F97316",      
           "lime-300": "#5EEAD4",      
           "lime-50": "#F7FEE7",      
           "lightBlue-500": "#0EA5E9",      

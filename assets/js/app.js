@@ -106,8 +106,8 @@
 $('#spanYear').html(new Date().getFullYear()); 
 /*  Tabs nav  */
 $('.tabs-nav a').click(function() {
-  $('.tabs-nav li').removeClass('active');
-  $(this).parent().addClass('active');
+  $('.tabs-nav li').removeClass('tabs-active');
+  $(this).parent().addClass('tabs-active');
   let currentTab = $(this).attr('href');
   $('.tabs-content > .tabs-item').hide();
   $(currentTab).show();
@@ -169,6 +169,7 @@ $('.image-popup').magnificPopup({
   $("#clock6").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
   $("#clock7").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
   $("#clock8").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
+  $("#clock9").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
   /*  Nice results */
   $('.multiple-select1').niceSelect();            
   $('.multiple-select2').niceSelect();             

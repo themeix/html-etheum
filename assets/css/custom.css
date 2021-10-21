@@ -198,6 +198,7 @@ body::-webkit-scrollbar-thumb {
 .btn-style-1 { 
   background: linear-gradient(90deg,var(--white) 0,var(--white) 33%,var(--white) 66%,var(--white) 100%) 0/200%; 
  }
+ .tabs-active a,   
  .btn-style-1:hover { 
   background: linear-gradient(90deg,var(--teal-400) 0,var(--teal-400) 33%,var(--teal-100) 66%,var(--teal-100) 100%) 100%/200%;
 } 
@@ -207,6 +208,10 @@ body::-webkit-scrollbar-thumb {
 .btn-style-1:hover svg path{ 
    fill: var(--white);
 } 
+.tabs-active a{
+  background: linear-gradient(90deg, var(--teal-400) 0%, var(--teal-100) 100%);
+  color: var(--white);
+}  
 /* START ANIMATION STYLES */ 
 @keyframes animate_1 {
   0% {
