@@ -25,13 +25,13 @@ module.exports = {
          },
          fontSize: {
           'sm': '0.813rem',  
-          '4xl': '2.5rem',    
-          '5xl': '3.5rem',    
+          '4xl': '2.5rem',       
+          '5xl': '3.5rem',      
           '6xl': '4rem',   
          },    
         colors: {   
           "coolGray-900": "#111827",      
-          "coolGray-600": "#4B5563",      
+          "coolGray-600": "#4B5563",       
           "coolGray-500": "#6B7280",      
           "coolGray-400": "#9CA3AF",      
           "coolGray-300": "#D1D5DB",       

@@ -217,6 +217,7 @@ body::-webkit-scrollbar-thumb {
 .card-product-style:hover .btn-style-1 svg path,
 .card-creator-style:hover .btn-style-1 svg path{ 
    fill: var(--white);
+   stroke: var(--white);
 } 
 .card-product-style:hover .btn-style-1, 
 .card-creator-style:hover .btn-style-1{ 
@@ -239,6 +240,7 @@ body::-webkit-scrollbar-thumb {
 } 
 .btn-style-1:hover svg path{ 
    fill: var(--white);
+   stroke: var(--white); 
 } 
 .tabs-active a{
   background: linear-gradient(90deg, var(--teal-400) 0%, var(--teal-100) 100%);
