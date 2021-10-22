@@ -15,7 +15,6 @@ Author      : Themeix  - https://themeix.com
 	--blockquote-border-width: 1px;   
 	--blockquote-border-style: solid; 
 	--blockquote-border-radius: 0; 
-	--blockquote-font-family: "Times New Roman", Times, serif;
 	--blockquote-font-color: gray;
 	--blockquote-font-style: normal;
 	--blockquote-font-weight: 700; 
@@ -33,7 +32,6 @@ Author      : Themeix  - https://themeix.com
 	--medium-max-width: 1096px;  
 	--spacing-size: 16px;  
 }  
-
 /*
   Reset .typofix element styles to avoid unwanted inheritance
 */
@@ -147,7 +145,7 @@ Author      : Themeix  - https://themeix.com
 	border-left-style: var(--blockquote-border-style);
 	border-left-color: var(--link-color);
 	border-radius: var(--blockquote-border-radius);
-	font-family: var(--blockquote-font-family);
+	font-family: var(--text-font-family);
 	color: var(--blockquote-font-color); 
 	font-style: var(--blockquote-font-style);
 	font-weight: var(--blockquote-font-weight);
@@ -179,7 +177,6 @@ Author      : Themeix  - https://themeix.com
 	background: transparent; 
 }
 .typofix a {
-	text-decoration: underline;
 	color: var(--link-color);
 }
 .typofix b {
@@ -346,7 +343,7 @@ Author      : Themeix  - https://themeix.com
 	margin-top: 0;
 }
 .typofix thead *{ 
-	border-bottom-color: gray;
+	border-bottom-color: var(--table-border-color);
 }
 .typofix thead *, 
 .typofix th{ 

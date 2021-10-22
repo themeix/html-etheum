@@ -18,7 +18,7 @@
         './node_modules/prismjs/themes/prism.css',
         './node_modules/magnific-popup/dist/magnific-popup.css',
         './node_modules/jquery-nice-select/css/nice-select.css',
-        './node_modules/typography-fix/typofix.css'
+        './assets/css/typofix.css'
     ]; 
     var JS_Files = [
         './node_modules/jquery/dist/jquery.min.js',
@@ -35,13 +35,12 @@
         './assets/js/app.js'
     ];
     var Production_CSS_Files = [ 
-        './dist/production/assets/css/aos.css',
+        './dist/production/assets/css/aos.css', 
         './dist/production/assets/css/slick.css',
         './dist/production/assets/css/prism.css',
         './dist/production/assets/css/magnific-popup.css',
         './dist/production/assets/css/nice-select.css',
         './dist/production/assets/css/typofix.css',
-
         './dist/production/assets/css/tailwind.min.css',  
         './dist/production/assets/css/custom.css',  
     ]; 

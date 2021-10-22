@@ -9,7 +9,7 @@ module.exports = {
   },
   theme: {
        extend: {   
-         container: {
+         container: { 
           center: true,
           padding: '1rem',
          }, 
@@ -25,16 +25,16 @@ module.exports = {
          },
          fontSize: {
           'sm': '0.813rem',  
-          '4xl': '2.5rem',   
+          '4xl': '2.5rem',    
           '5xl': '3.5rem',    
-          '6xl': '4rem', 
-         },   
+          '6xl': '4rem',   
+         },    
         colors: {   
           "coolGray-900": "#111827",      
           "coolGray-600": "#4B5563",      
           "coolGray-500": "#6B7280",      
           "coolGray-400": "#9CA3AF",      
-          "coolGray-300": "#D1D5DB",      
+          "coolGray-300": "#D1D5DB",       
           "coolGray-200": "#E5E7EB",      
           "coolGray-50": "#F9FAFB",       
           "blue-500": "#3B82F6",        
@@ -45,8 +45,8 @@ module.exports = {
           "teal-600": "#0D9488",       
           "teal-500": "#14B8A6",       
           "teal-400": "#02AAB0",      
-          "teal-300": "#5EEAD4",      
-          "teal-200": "#99F6E4",      
+          "teal-300": "#5EEAD4",       
+          "teal-200": "#99F6E4",         
           "teal-100": "#00CDAC",        
           "teal-50": "#CCFBF1",       
           "yellow-400": "#FACC15",      
