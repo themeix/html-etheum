@@ -131,19 +131,22 @@ $('.popup-modal').magnificPopup({
   }   
 });
 /*  Image-popup  */
-$('.image-popup').magnificPopup({
-  type: 'image',
-  gallery: {
-    enabled: true   
-  }, 
-  closeOnContentClick: true,
-  image: { 
-    verticalFit: true
-  },
-  zoom: {
-    enabled: true, 
-    duration: 300 
-  }
+$('.popup-video').magnificPopup({
+  disableOn: 700,
+  type: 'iframe',
+  mainClass: 'mfp-fade',
+  removalDelay: 160,
+  preloader: false,
+  fixedContentPos: false,
+  mainClass: 'my-mfp-zoom-in',
+  callbacks: {
+    open: function() {
+      $(".main-area").addClass('mfp-zoom-blur');  
+    },
+    close: function() {
+      $(".main-area").removeClass('mfp-zoom-blur');  
+    },
+  } 
 });
   /* Aos Js */
   AOS.init({
