@@ -41,6 +41,7 @@ module.exports = {
           "blue-500": "#3B82F6",        
           "lightBlue-900": "#0C4A6E",      
           "lightBlue-500": "#0EA5E9",      
+          "lightBlue-300": "#CBD5E1",      
           "purple-500": "#A855F7",      
           "teal-700": "#0F766E",        
           "teal-600": "#0D9488",       
