@@ -33,7 +33,7 @@
         './node_modules/jquery-clock-plugin/jqClock.min.js', 
         './node_modules/clipboard/dist/clipboard.min.js', 
         './assets/js/app.js'
-    ];
+    ]; 
     var Production_CSS_Files = [ 
         './dist/production/assets/css/aos.css', 
         './dist/production/assets/css/slick.css',

@@ -22,7 +22,7 @@ module.exports = {
         fontFamily: {
           'sans': ['Red Hat Display', 'sans-serif'], 
           'serif': ['Red Hat Display', 'sans-serif'],
-         },
+         }, 
          fontSize: {
           'sm': '0.813rem',  
           '4xl': '2.5rem',       
@@ -37,6 +37,7 @@ module.exports = {
           "coolGray-300": "#D1D5DB",       
           "coolGray-200": "#E5E7EB",      
           "coolGray-50": "#F9FAFB",       
+          "gray-50": "#FAFAFA",       
           "blue-500": "#3B82F6",        
           "lightBlue-900": "#0C4A6E",      
           "lightBlue-500": "#0EA5E9",      
@@ -49,6 +50,7 @@ module.exports = {
           "teal-200": "#99F6E4",         
           "teal-100": "#00CDAC",        
           "teal-50": "#CCFBF1",       
+          "teal-10": "#F0FDFA",       
           "yellow-400": "#FACC15",      
           "yellow-100": "#FEF9C3",      
           "yellow-50": "#FEFCE8",      
