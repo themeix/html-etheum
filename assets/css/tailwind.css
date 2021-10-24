@@ -888,6 +888,14 @@ video {
 	z-index: -10;
 }
 
+.order-1 {
+	order: 1;
+}
+
+.order-12 {
+	order: 12;
+}
+
 .col-span-1 {
 	grid-column: span 1 / span 1;
 }
@@ -1073,6 +1081,22 @@ video {
 	margin-top: 1.5rem;
 }
 
+.mt-14 {
+	margin-top: 3.5rem;
+}
+
+.mt-10 {
+	margin-top: 2.5rem;
+}
+
+.ml-10 {
+	margin-left: 2.5rem;
+}
+
+.ml-12 {
+	margin-left: 3rem;
+}
+
 .block {
 	display: block;
 }
@@ -1219,6 +1243,10 @@ video {
 
 .w-36 {
 	width: 9rem;
+}
+
+.w-1 {
+	width: 0.25rem;
 }
 
 .max-w-sm {
@@ -1787,6 +1815,11 @@ video {
 	padding-right: 5rem;
 }
 
+.py-10 {
+	padding-top: 2.5rem;
+	padding-bottom: 2.5rem;
+}
+
 .pt-9 {
 	padding-top: 2.25rem;
 }
@@ -1867,6 +1900,10 @@ video {
 	padding-bottom: 2.5rem;
 }
 
+.pt-10 {
+	padding-top: 2.5rem;
+}
+
 .text-left {
 	text-align: left;
 }
@@ -1921,6 +1958,10 @@ video {
 
 .uppercase {
 	text-transform: uppercase;
+}
+
+.italic {
+	font-style: italic;
 }
 
 .leading-6 {
@@ -2264,6 +2305,30 @@ video {
 		margin-right: 1.5rem;
 	}
 
+	.lg\:mt-20 {
+		margin-top: 5rem;
+	}
+
+	.lg\:mt-1 {
+		margin-top: 0.25rem;
+	}
+
+	.lg\:mt-16 {
+		margin-top: 4rem;
+	}
+
+	.lg\:mb-10 {
+		margin-bottom: 2.5rem;
+	}
+
+	.lg\:mb-1 {
+		margin-bottom: 0.25rem;
+	}
+
+	.lg\:ml-12 {
+		margin-left: 3rem;
+	}
+
 	.lg\:block {
 		display: block;
 	}
@@ -2399,6 +2464,26 @@ video {
 		padding-right: 3.5rem;
 	}
 
+	.lg\:py-14 {
+		padding-top: 3.5rem;
+		padding-bottom: 3.5rem;
+	}
+
+	.lg\:py-10 {
+		padding-top: 2.5rem;
+		padding-bottom: 2.5rem;
+	}
+
+	.lg\:px-6 {
+		padding-left: 1.5rem;
+		padding-right: 1.5rem;
+	}
+
+	.lg\:px-8 {
+		padding-left: 2rem;
+		padding-right: 2rem;
+	}
+
 	.lg\:pt-28 {
 		padding-top: 7.5rem;
 	}
@@ -2417,6 +2502,26 @@ video {
 
 	.lg\:pr-14 {
 		padding-right: 3.5rem;
+	}
+
+	.lg\:pl-1 {
+		padding-left: 0.25rem;
+	}
+
+	.lg\:pl-12 {
+		padding-left: 3rem;
+	}
+
+	.lg\:pt-0 {
+		padding-top: 0px;
+	}
+
+	.lg\:text-left {
+		text-align: left;
+	}
+
+	.lg\:text-center {
+		text-align: center;
 	}
 
 	.lg\:text-6xl {
