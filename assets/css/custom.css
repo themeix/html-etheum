@@ -126,6 +126,18 @@ body::-webkit-scrollbar-thumb {
   top: 20px;
   transform: rotate(45deg);
 } 
+@media only screen and (min-width: 1600px) { 
+  .header-area-inner{
+     padding-right:7.5rem;
+     padding-left:7.5rem;
+  }
+}
+@media only screen and (max-width: 976px) { 
+  .toggle-menu-class{
+    overflow-y: auto;  
+    max-height: 26rem; 
+  }
+}
 @media only screen and (min-width: 976px) { 
   .dropdown-menu .dropdown .submenu, 
   .dropdown-menu .dropdown .author-submenu{ 

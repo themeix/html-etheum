@@ -119,7 +119,7 @@
                 '!package-lock.json',
                 '!.gitattributes',
                 '!gitignore',
-                '!README.md',
+                '!README.md', 
                 '!.gitignore',
                 '!./node_modules/**',
                 '!./bower_components/**',
