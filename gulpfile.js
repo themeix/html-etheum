@@ -116,7 +116,7 @@
                 '!bower.json',
                 '!gulpfile.js',
                 '!package.json',
-                '!package-lock.json',
+                '!package-lock.json', 
                 '!.gitattributes',
                 '!gitignore',
                 '!README.md', 
@@ -128,7 +128,7 @@
             ])
             .pipe(gulp.dest('./dist/production'))
             .pipe(size())
-        done();
+        done(); 
     });
 
     gulp.task('inject_code_html', function(cb) {
