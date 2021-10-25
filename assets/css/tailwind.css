@@ -2558,6 +2558,10 @@ video {
 
 @media (min-width: 1320px) {
 
+	.\32xl\:flex {
+		display: flex;
+	}
+
 	.\32xl\:w-64 {
 		width: 16rem;
 	}

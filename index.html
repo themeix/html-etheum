@@ -19,7 +19,7 @@
       <main class="main-area overflow-hidden">
          <!--  ====================== Header Area =============================  -->
          <header class="header-area relative z-50 w-full py-9">
-            <div class="header-area-inner relative px-4 2xl:px-28 z-20">
+            <div class="header-area-inner relative px-4 z-20">
                <nav class="header-nav flex items-center justify-between relative">
                   <div class="header-logo">
                      <a href="index.html" class="flex items-center flex-shrink-0 mr-6">
@@ -35,8 +35,8 @@
                         </svg>
                      </a>
                   </div>
-                  <div class="w-full flex-grow lg:flex lg:items-center lg:w-auto">
-                     <ul class="toggle-menu-class dropdown-menu bg-white lg:bg-transparent shadow lg:shadow-none absolute lg:relative inset-x-0 hidden lg:flex lg:flex-grow items-center mt-8 lg:mt-0 mobile-hover">
+                  <div class="flex-grow lg:flex lg:items-center lg:w-auto">
+                     <ul class="toggle-menu-class dropdown-menu bg-white lg:bg-transparent shadow lg:shadow-none absolute lg:relative inset-x-0 hidden lg:flex lg:flex-grow items-center mt-10 lg:mt-0 mobile-hover">
                         <li class="relative dropdown lg:mr-4">
                            <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Home <span class="leading-6 text-2xl text-center bg-teal-300 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
                            <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-48 px-5 submenu">
@@ -86,20 +86,14 @@
                         <li class="relative lg:mr-4">
                            <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="activity.html"> Activity</a>
                         </li>
-                        <li class="relative dropdown lg:mr-4">
-                           <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Blog <span class="leading-6 text-2xl text-center bg-teal-300 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
-                           <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-48 px-5 submenu">
-                              <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="blog.html"> Blog</a></li>
-                              <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="blog-author.html"> Author</a></li>
-                              <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="blog-category.html"> Category</a></li>
-                              <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="blog-details.html">  Blog Details</a></li>
-                           </ul>
+                        <li class="relative lg:mr-4">
+                           <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="blog.html"> Blog</a>
                         </li>
                         <li class="relative lg:mr-4">
                            <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="rankings.html"> Rankings</a>
                         </li>
                      </ul>
-                     <form class="hidden xl:flex w-full max-w-sm">
+                     <form class="hidden 2xl:flex w-full max-w-sm">
                         <div class="relative w-full flex items-center">
                            <button class="absolute top-3 left-4" type="submit">
                               <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -115,7 +109,7 @@
                            <input class="w-full border bg-white border-coolGray-300 placeholder-coolGray-500 rounded transition duration-500 focus:outline-none focus:shadow-lg px-10 py-2" type="text" placeholder="Type to search">
                         </div>
                      </form>
-                     <ul class="dropdown-menu right-side-menu flex">
+                     <ul class="dropdown-menu right-side-menu flex flex-shrink-0">
                         <li class="etheum-search-bar flex lg:hidden relative ml-auto mr-14">
                            <a href="#popup-search" class="popup-modal w-10 h-10 flex justify-center items-center  text-white text-sm font-medium">
                               <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -129,14 +123,14 @@
                               </svg>
                            </a>
                         </li>
-                        <li class="wallet-popup hidden xl:flex relative ml-4">
+                        <li class="wallet-popup hidden 2xl:flex relative ml-4">
                            <a href="#popup-modal" class="popup-modal w-10 h-10 flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100">
                               <svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                                  <path d="M15.6666 4.05556H14.3333V3.16667C14.3326 2.45964 14.0514 1.78177 13.5515 1.28183C13.0515 0.781884 12.3737 0.500706 11.6666 0.5H2.33331C1.74408 0.500471 1.17912 0.734748 0.762478 1.15139C0.345832 1.56804 0.111555 2.133 0.111084 2.72222V13.8333C0.11179 14.5404 0.392968 15.2182 0.892912 15.7182C1.39286 16.2181 2.07072 16.4993 2.77775 16.5H15.6666C16.2559 16.4995 16.8208 16.2653 17.2375 15.8486C17.6541 15.432 17.8884 14.867 17.8889 14.2778V6.27778C17.8884 5.68855 17.6541 5.1236 17.2375 4.70695C16.8208 4.2903 16.2559 4.05603 15.6666 4.05556ZM2.33331 1.38889H11.6666C12.1379 1.38959 12.5897 1.57712 12.9229 1.91037C13.2562 2.24361 13.4437 2.69539 13.4444 3.16667V4.05556H2.33331C2.15821 4.05556 1.98483 4.02107 1.82306 3.95406C1.66129 3.88706 1.51431 3.78884 1.3905 3.66503C1.26669 3.54122 1.16847 3.39423 1.10147 3.23247C1.03446 3.0707 0.999973 2.89732 0.999973 2.72222C0.999973 2.54713 1.03446 2.37375 1.10147 2.21198C1.16847 2.05021 1.26669 1.90322 1.3905 1.77941C1.51431 1.6556 1.66129 1.55739 1.82306 1.49038C1.98483 1.42338 2.15821 1.38889 2.33331 1.38889ZM17 12.0556H15.2222C14.7507 12.0556 14.2985 11.8683 13.9651 11.5349C13.6317 11.2015 13.4444 10.7493 13.4444 10.2778C13.4444 9.80628 13.6317 9.3541 13.9651 9.0207C14.2985 8.6873 14.7507 8.5 15.2222 8.5H17V12.0556ZM17 7.61111H15.2222C14.872 7.61111 14.5252 7.68009 14.2017 7.8141C13.8782 7.94811 13.5842 8.14454 13.3366 8.39216C13.089 8.63978 12.8925 8.93375 12.7585 9.25729C12.6245 9.58082 12.5555 9.92759 12.5555 10.2778C12.5555 10.628 12.6245 10.9747 12.7585 11.2983C12.8925 11.6218 13.089 11.9158 13.3366 12.1634C13.5842 12.411 13.8782 12.6074 14.2017 12.7415C14.5252 12.8755 14.872 12.9444 15.2222 12.9444H17V14.2778C17 15.0138 16.4026 15.6111 15.6666 15.6111H2.77775C2.30647 15.6104 1.8547 15.4229 1.52145 15.0896C1.18821 14.7564 1.00068 14.3046 0.999973 13.8333V4.49911C1.38397 4.78889 1.85242 4.94533 2.33331 4.94444H15.6666C16.4026 4.94444 17 5.54178 17 6.27778V7.61111Z" fill="white"/>
                               </svg>
                            </a>
                         </li>
-                        <li class="notification-dropdown hidden lg:flex relative dropdown ml-4">
+                        <li class="notification-dropdown hidden xl:flex relative dropdown ml-4">
                            <a href="#" class="w-10 h-10 flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100">
                               <span class="relative">
                                  <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -253,7 +247,7 @@
          <!--  ====================== Hero Area =============================  -->
          <section class="hero-area py-20 lg:py-28 relative">
             <div class="hero-bg-left absolute -bottom-52 left-0 -z-10"><img src="assets/images/hero-bg-left.png" alt="title"></div>
-            <div class="hero-bg-right absolute -top-32 right-0 -z-10"><img src="assets/images/hero-bg-right.png" alt="title"></div>
+            <div class="hero-bg-right absolute -top-40 right-0 -z-10"><img src="assets/images/hero-bg-right.png" alt="title"></div>
             <div class="absolute z-10 opacity-10 lg:opacity-100 top-0 bottom-0 right-0 left-0">
                <img class="animate-1 w-20 h-20 object-contain absolute left-16 bottom-0" src="assets/images/animation-icon/1.svg" alt="title">
                <img class="animate-2 w-10 h-10 object-contain absolute left-28 bottom-52" src="assets/images/animation-icon/6.svg" alt="title">
