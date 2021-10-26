@@ -18,6 +18,7 @@
         './node_modules/prismjs/themes/prism.css',
         './node_modules/magnific-popup/dist/magnific-popup.css',
         './node_modules/jquery-nice-select/css/nice-select.css',
+        './node_modules/datatables/media/css/jquery.dataTables.min.css',
         './assets/css/typofix.css'
     ]; 
     var JS_Files = [
@@ -32,6 +33,7 @@
         './node_modules/jquery-nice-select/js/jquery.nice-select.min.js', 
         './node_modules/jquery-clock-plugin/jqClock.min.js', 
         './node_modules/clipboard/dist/clipboard.min.js', 
+        './node_modules/datatables/media/js/jquery.dataTables.min.js', 
         './assets/js/app.js'
     ]; 
     var Production_CSS_Files = [ 
@@ -261,7 +263,7 @@
     });
     gulp.task('watch', function() {
         gulp.watch('tailwind.config.js', gulp.series('build_css'));
-        gulp.watch('./assets/css/customize.css', gulp.series('build_css'));
+        gulp.watch('./assets/css/custom.css', gulp.series('build_css'));
         gulp.watch(['./assets/js/app.js'], gulp.series('js'));
         gulp.watch('*.html', gulp.series('build_css'));
     });

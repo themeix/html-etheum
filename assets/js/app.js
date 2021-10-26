@@ -104,7 +104,12 @@
  fitvids('.container'); 
 /*  current date show  */
 $('#spanYear').html(new Date().getFullYear()); 
-/*  Tabs nav  */
+/*  Tabs nav  */ 
+$('#table_id').DataTable( {
+  "info": false 
+} );
+$("//[text()='entries']").hide(); 
+/*  Tabs nav  */ 
 $('.tabs-nav a').click(function() {
   $('.tabs-nav li').removeClass('tabs-active');
   $(this).parent().addClass('tabs-active');
