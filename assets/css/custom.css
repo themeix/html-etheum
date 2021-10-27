@@ -90,7 +90,7 @@ body::-webkit-scrollbar-thumb {
     pointer-events:none;
     mix-blend-mode:multiply;
     z-index:99999;
-    transition:transform 500ms;
+    transition:transform .2s ease-in;
   }
 /* START MENU STYLES */
 .mobile-toggle {
@@ -457,6 +457,50 @@ body::-webkit-scrollbar-thumb {
   .nice-select.open:after { 
     transform: rotate(0);
 } 
+/* DATATABLES STYLES */
+table.dataTable tbody tr:nth-child(odd) {
+  background-color: var(--coolGray-50); 
+}
+table.dataTable thead td, table.dataTable thead th{
+  border-bottom: 0; 
+}
+.dataTables_wrapper .dataTables_length{
+  color: var(--coolGray-600);
+} 
+.dataTables_wrapper .dataTables_filter{
+  color: var(--coolGray-600); 
+  margin-bottom: 16px;
+}
+.dataTables_wrapper .dataTables_filter input{
+  border: 1px solid var(--coolGray-300);
+  border-radius: 4px; 
+  padding: 5px 10px; 
+  transition: .2s ease-in; 
+}
+.dataTables_wrapper .dataTables_filter input:focus,
+.dataTables_wrapper .dataTables_filter input:hover{
+  outline: none; 
+  border-color: var(--teal-400); 
+}
+.dataTables_wrapper .dataTables_paginate{
+  padding-top: 24px;
+}
+.dataTables_wrapper .dataTables_paginate .paginate_button{
+   background: var(--coolGray-300); 
+   border-color: var(--coolGray-300); 
+}
+.dataTables_wrapper .dataTables_paginate .paginate_button.current{
+   background: var(--teal-400);
+   border-color: var(--teal-400); 
+   color: var(--white)!important; 
+}
+.dataTables_wrapper .dataTables_paginate .paginate_button.previous,
+.dataTables_wrapper  .dataTables_paginate .paginate_button.next{
+    display: none;
+}  
+table.dataTable.no-footer{
+  border-bottom: 0;
+}
 /* START STICKY STYLES */
 @keyframes headerSlideDown {
   0% { 

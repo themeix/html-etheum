@@ -42,6 +42,7 @@
         './dist/production/assets/css/prism.css',
         './dist/production/assets/css/magnific-popup.css',
         './dist/production/assets/css/nice-select.css',
+        './dist/production/assets/css/jquery.dataTables.min.css',
         './dist/production/assets/css/typofix.css',
         './dist/production/assets/css/tailwind.min.css',  
         './dist/production/assets/css/custom.css',  
@@ -58,6 +59,7 @@
         './dist/production/assets/js/jquery.nice-select.min.js', 
         './dist/production/assets/js/jqClock.min.js', 
         './dist/production/assets/js/clipboard.min.js', 
+        './dist/production/assets/js/jquery.dataTables.min.js', 
         './dist/production/assets/js/app.js'
     ];
      /*

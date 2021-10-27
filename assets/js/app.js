@@ -106,9 +106,11 @@
 $('#spanYear').html(new Date().getFullYear()); 
 /*  Tabs nav  */ 
 $('#table_id').DataTable( {
-  "info": false 
+  "bInfo" : false, 
+   oLanguage: {
+      sLengthMenu: "Show _MENU_",
+   } 
 } );
-$("//[text()='entries']").hide(); 
 /*  Tabs nav  */ 
 $('.tabs-nav a').click(function() {
   $('.tabs-nav li').removeClass('tabs-active');
