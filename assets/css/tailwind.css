@@ -2305,6 +2305,10 @@ video {
 		margin-right: 1.5rem;
 	}
 
+	.lg\:mr-10 {
+		margin-right: 2.5rem;
+	}
+
 	.lg\:block {
 		display: block;
 	}
@@ -2464,6 +2468,10 @@ video {
 
 	.lg\:pr-14 {
 		padding-right: 3.5rem;
+	}
+
+	.lg\:pr-20 {
+		padding-right: 5rem;
 	}
 
 	.lg\:text-left {
