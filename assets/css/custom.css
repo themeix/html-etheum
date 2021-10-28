@@ -501,11 +501,15 @@ table.dataTable thead td, table.dataTable thead th{
 table.dataTable.no-footer{
   border-bottom: 0;
 }
+.footer-back.show{
+  visibility: visible;
+  opacity: 1;
+}
 /* START STICKY STYLES */
 @keyframes headerSlideDown {
   0% { 
-      -webkit-transform: translateY(-100%);
-      transform: translateY(-100%);
+      -webkit-transform: translateY(-50%);
+      transform: translateY(-50%);
   }
   100% {
       -webkit-transform: translateY(0);
@@ -520,8 +524,8 @@ table.dataTable.no-footer{
   z-index: 333;
   padding:10px 0;    
   background-color: var(--white);
-  border-bottom: 1px solid var(--coolGray-300);  
-  -webkit-animation: headerSlideDown .95s ease forwards;
-  animation: headerSlideDown .95s ease forwards; 
+  border-bottom: 1px solid var(--coolGray-50); 
+  -webkit-animation: headerSlideDown .5s ease forwards;
+  animation: headerSlideDown .5s ease forwards;   
 }
-
+  

@@ -1,10 +1,15 @@
 (function($) {
     "use strict";
-    /*  Preloader */
-  $(window).on('load',function(){
-    var preLoder = $(".preloader");         
-    preLoder.fadeOut(1500);
-  });    
+    /*  Header Sticky */
+    $(window).on('scroll', function(){
+      var scroll = $(window).scrollTop();
+      if (scroll >= 50) {
+        $(".header-area").addClass("header-sticky");
+      } else {
+        $(".header-area").removeClass("header-sticky");
+      }
+    });
+       
    /*  Mobile Menu */
    $(".mobile-toggle").on("click", function () {
     $(this).toggleClass("open");
