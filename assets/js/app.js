@@ -1,5 +1,10 @@
 (function($) {
     "use strict";
+     /*  Preloader */
+    $(window).on('load',function(){
+      var preLoder = $(".preloader");       
+      preLoder.fadeOut(800);
+    });  
     /*  Header Sticky */
     $(window).on('scroll', function(){
       var scroll = $(window).scrollTop();
@@ -173,20 +178,26 @@ $('.popup-video').magnificPopup({
   /*  clipboard.js  */
   var clipboard = new ClipboardJS('.clipboard');  
   /*  Clock timer */
-  var customtimestamp = new Date();
-  customtimestamp = customtimestamp.getTime();
-  customtimestamp = customtimestamp+1123200000+10800000+14000;
-  $("#clock1").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
-  $("#clock2").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
-  $("#clock3").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
-  $("#clock4").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
-  $("#clock5").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
-  $("#clock6").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
-  $("#clock7").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
-  $("#clock8").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
-  $("#clock9").clock({"calendar":false,"timestamp":customtimestamp,"langSet":"ru"});
+  var curenttimestamp = new Date().getTime() + 1123200000+10800000+14000;  
+  var curenttimestamp1 = new Date().getTime() + 223200000+10800000+14000;  
+  var curenttimestamp2 = new Date().getTime() + 323200000+10800000+14000;  
+  var curenttimestamp3 = new Date().getTime() + 423200000+10800000+14000;  
+  var curenttimestamp4 = new Date().getTime() + 523200000+10800000+14000;  
+  var curenttimestamp5 = new Date().getTime() + 623200000+10800000+14000;  
+  var curenttimestamp6 = new Date().getTime() + 723200000+10800000+14000;  
+  var curenttimestamp7 = new Date().getTime() + 823200000+10800000+14000;  
+  var curenttimestamp8 = new Date().getTime() + 923200000+10800000+14000;   
+  $("#clock1").clock({"calendar":false,"timestamp":curenttimestamp,"langSet":"ru"});
+  $("#clock2").clock({"calendar":false,"timestamp":curenttimestamp1,"langSet":"ru"});
+  $("#clock3").clock({"calendar":false,"timestamp":curenttimestamp2,"langSet":"ru"});
+  $("#clock4").clock({"calendar":false,"timestamp":curenttimestamp3,"langSet":"ru"});
+  $("#clock5").clock({"calendar":false,"timestamp":curenttimestamp4,"langSet":"ru"});
+  $("#clock6").clock({"calendar":false,"timestamp":curenttimestamp5,"langSet":"ru"});
+  $("#clock7").clock({"calendar":false,"timestamp":curenttimestamp6,"langSet":"ru"});
+  $("#clock8").clock({"calendar":false,"timestamp":curenttimestamp7,"langSet":"ru"});
+  $("#clock9").clock({"calendar":false,"timestamp":curenttimestamp8,"langSet":"ru"});
   /*  Nice results */
-  $('.multiple-select1').niceSelect();            
+  $('.multiple-select1').niceSelect();             
   $('.multiple-select2').niceSelect();             
   /*  Scrolltop  */    
   function scrolltop(){          
