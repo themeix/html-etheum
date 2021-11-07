@@ -99,6 +99,23 @@
  fitvids('.container'); 
 /*  current date show  */
 $('#spanYear').html(new Date().getFullYear()); 
+/*  Modal-popup  */
+$('.popup-modal').magnificPopup({
+  type: 'inline',
+  closeBtnInside: true,
+  preloader: false,
+  midClick: true,
+  removalDelay: 300,
+  mainClass: 'my-mfp-zoom-in',
+  callbacks: {
+    open: function() {
+      $(".main-area").addClass('mfp-zoom-blur');  
+    },
+    close: function() {
+      $(".main-area").removeClass('mfp-zoom-blur');  
+    },
+  }   
+});
 /*  Image-popup  */
 $('.popup-video').magnificPopup({
   disableOn: 700,

@@ -9,7 +9,7 @@
       <link rel="shortcut icon" href="assets/images/favicon.png" type="images/x-icon" />
       <link rel="preconnect" href="https://fonts.googleapis.com">
       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-      <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&family=Red+Hat+Display:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
       <!-- gulp:css -->
       <link rel="stylesheet" href="assets/css/app.min.css">
       <!-- endgulp -->
@@ -18,10 +18,67 @@
       <div class="preloader">
          <div class="preloader-lds"><img src="assets/images/preloader-img.gif" alt="title"></div>
       </div>
-      <div class="cursor-direction bg-teal-50"></div>
-      <main class="main-area overflow-hidden">
+      <div class="cursor-direction bg-blue-50"></div>
          <!--  ====================== Header Area =============================  -->
-
+         <header class="header-area relative z-50 w-full py-9">
+            <div class="container">
+               <nav class="header-nav flex items-center justify-between relative">
+                  <div class="header-logo">
+                     <a href="index.html" class="flex items-center flex-shrink-0 mr-6">
+                        <svg width="156" height="41" viewBox="0 0 156 41" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19.3609 35.9739L15.3763 31.9893L13.2071 34.1586L19.3609 40.3124L31.6686 28.0047L29.4994 25.8355L19.3609 35.9739Z" fill="#0EA5E9"/>
+                            <path d="M3.97634 37.2355V9.54318H22.4379V23.3893H25.5148V3.38933C25.514 2.57353 25.1895 1.79138 24.6127 1.21452C24.0358 0.63766 23.2537 0.313223 22.4379 0.312408H3.97634C3.16054 0.313223 2.37838 0.63766 1.80152 1.21452C1.22467 1.79138 0.900229 2.57353 0.899414 3.38933V37.2355C0.900229 38.0513 1.22467 38.8334 1.80152 39.4103C2.37838 39.9872 3.16054 40.3116 3.97634 40.3124H10.1302V37.2355H3.97634ZM3.97634 3.38933H22.4379V6.46625H3.97634V3.38933Z" fill="#0EA5E9"/>
+                            <path d="M53.7167 28.7124L45.9727 13.8324V30.3124H41.6847V7.91241H47.6367L53.7807 19.9444L59.9247 7.91241H65.8767V30.3124H61.4927V13.8644L53.7167 28.7124ZM68.8475 21.9924C68.8475 20.7764 69.0715 19.6457 69.5195 18.6004C69.9888 17.5337 70.6181 16.6164 71.4075 15.8484C72.2181 15.0591 73.1675 14.4404 74.2555 13.9924C75.3435 13.5444 76.5061 13.3204 77.7435 13.3204C78.9808 13.3204 80.1435 13.5444 81.2315 13.9924C82.3195 14.4404 83.2581 15.0591 84.0475 15.8484C84.8581 16.6164 85.4875 17.5337 85.9355 18.6004C86.4048 19.6457 86.6395 20.7764 86.6395 21.9924C86.6395 23.2084 86.4048 24.3497 85.9355 25.4164C85.4875 26.4617 84.8581 27.3684 84.0475 28.1364C83.2581 28.9044 82.3195 29.5124 81.2315 29.9604C80.1435 30.4084 78.9808 30.6324 77.7435 30.6324C76.5061 30.6324 75.3435 30.4084 74.2555 29.9604C73.1675 29.5124 72.2181 28.9044 71.4075 28.1364C70.6181 27.3684 69.9888 26.4617 69.5195 25.4164C69.0715 24.3497 68.8475 23.2084 68.8475 21.9924ZM77.7435 26.8244C79.0235 26.8244 80.1115 26.3551 81.0075 25.4164C81.9035 24.4777 82.3515 23.3364 82.3515 21.9924C82.3515 20.6271 81.9035 19.4751 81.0075 18.5364C80.1115 17.5977 79.0235 17.1284 77.7435 17.1284C76.4635 17.1284 75.3755 17.5977 74.4795 18.5364C73.5835 19.4751 73.1355 20.6271 73.1355 21.9924C73.1355 23.3364 73.5835 24.4777 74.4795 25.4164C75.3755 26.3551 76.4635 26.8244 77.7435 26.8244ZM106.87 21.9924C106.87 23.1871 106.646 24.3071 106.198 25.3524C105.75 26.3977 105.142 27.3044 104.374 28.0724C103.606 28.8404 102.689 29.4484 101.622 29.8964C100.577 30.3231 99.4569 30.5364 98.2622 30.5364C97.4302 30.5364 96.6195 30.4191 95.8302 30.1844C95.0409 29.9497 94.3155 29.6191 93.6542 29.1924V30.3124H89.3342V7.91241L93.7182 6.95241V14.9524C94.3795 14.4617 95.1049 14.0884 95.8942 13.8324C96.7049 13.5551 97.5369 13.4164 98.3902 13.4164C99.5635 13.4164 100.662 13.6404 101.686 14.0884C102.732 14.5364 103.638 15.1444 104.406 15.9124C105.174 16.6804 105.772 17.5871 106.198 18.6324C106.646 19.6777 106.87 20.7977 106.87 21.9924ZM97.6862 17.1604C96.8969 17.1604 96.1609 17.2991 95.4782 17.5764C94.7955 17.8324 94.2089 18.2164 93.7182 18.7284V25.2884C94.1875 25.7577 94.7635 26.1311 95.4462 26.4084C96.1502 26.6857 96.8969 26.8244 97.6862 26.8244C99.0515 26.8244 100.204 26.3657 101.142 25.4484C102.081 24.5097 102.55 23.3577 102.55 21.9924C102.55 20.6271 102.07 19.4857 101.11 18.5684C100.172 17.6297 99.0302 17.1604 97.6862 17.1604ZM111.729 11.6564C111.046 11.6564 110.46 11.4111 109.969 10.9204C109.478 10.4297 109.233 9.84307 109.233 9.16041C109.233 8.47774 109.478 7.89107 109.969 7.40041C110.46 6.90974 111.046 6.66441 111.729 6.66441C112.412 6.66441 112.998 6.90974 113.489 7.40041C113.98 7.89107 114.225 8.47774 114.225 9.16041C114.225 9.84307 113.98 10.4297 113.489 10.9204C112.998 11.4111 112.412 11.6564 111.729 11.6564ZM113.937 13.6404V30.3124H109.553V13.6404H113.937ZM116.213 13.6404H119.925V12.0404C119.925 10.1844 120.469 8.75507 121.557 7.75241C122.645 6.74974 124.213 6.24841 126.261 6.24841C126.709 6.24841 127.168 6.28041 127.637 6.34441C128.107 6.38707 128.512 6.45107 128.853 6.53641V10.2164C128.448 10.1311 128.085 10.0671 127.765 10.0244C127.467 9.98174 127.147 9.96041 126.805 9.96041C125.973 9.96041 125.344 10.1417 124.917 10.5044C124.512 10.8671 124.309 11.4111 124.309 12.1364V13.6404H128.853V17.3204H124.309V30.3124H119.925V17.3204H116.213V13.6404ZM133.323 11.6564C132.64 11.6564 132.053 11.4111 131.563 10.9204C131.072 10.4297 130.827 9.84307 130.827 9.16041C130.827 8.47774 131.072 7.89107 131.563 7.40041C132.053 6.90974 132.64 6.66441 133.323 6.66441C134.005 6.66441 134.592 6.90974 135.083 7.40041C135.573 7.89107 135.819 8.47774 135.819 9.16041C135.819 9.84307 135.573 10.4297 135.083 10.9204C134.592 11.4111 134.005 11.6564 133.323 11.6564ZM135.531 13.6404V30.3124H131.147V13.6404H135.531ZM137.167 30.3124L143.567 21.8324L137.327 13.6404H142.415L146.095 18.6004L149.743 13.6404H154.671L148.527 21.7684L155.055 30.3124H149.935L145.999 25.0004L142.063 30.3124H137.167Z" fill="#111827"/>
+                            </svg>
+                            
+                     </a>
+                  </div>
+                  <div class="flex lg:items-center">
+                     <ul class="toggle-menu-class dropdown-menu bg-white lg:bg-transparent shadow lg:shadow-none absolute lg:relative inset-x-0 hidden lg:flex lg:flex-grow items-center mt-10 lg:mt-0 mobile-hover">
+                        <li class="relative dropdown lg:mr-4">
+                           <a class="p-4 flex items-center text-coolGray-900 font-normal transition duration-500 hover:text-blue-500 arrow" href="#"> Home <span class="leading-6 text-2xl text-center bg-blue-300 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
+                           <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-44 py-1 submenu">
+                              <li><a class="p-2 flex items-center whitespace-nowrap text-coolGray-900 font-normal transition duration-500 hover:text-blue-500" href="index.html"> Home v1</a></li>
+                              <li><a class="p-2 flex items-center whitespace-nowrap text-coolGray-900 font-normal transition duration-500 hover:text-blue-500" href="index-v2.html">Home v2</a></li>
+                           </ul>
+                        </li>
+                        <li class="relative">
+                           <a class="p-4 flex items-center text-coolGray-900 font-normal transition duration-500 hover:text-blue-500 arrow" href="rankings.html"> Rankings</a>
+                        </li>
+                        <li class="relative">
+                           <a class="popup-modal pl-4 flex items-center text-coolGray-900 font-normal transition duration-500 hover:text-blue-500 arrow" href="#popup-search"> <svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12.6758 10.9068C13.6921 9.58547 14.1473 7.94727 13.9503 6.31993C13.7533 4.69259 12.9187 3.19612 11.6133 2.12991C10.3079 1.0637 8.62813 0.506387 6.90999 0.56946C5.19184 0.632533 3.56204 1.31135 2.34666 2.47009C1.13128 3.62884 0.419949 5.18206 0.354975 6.81902C0.290001 8.45597 0.876178 10.0559 1.99623 11.2988C3.11629 12.5417 4.68762 13.3359 6.39586 13.5224C8.1041 13.7089 9.82327 13.274 11.2094 12.3048H11.2084C11.2399 12.3448 11.2735 12.3828 11.3112 12.4198L15.3523 16.2698C15.5491 16.4574 15.8161 16.5629 16.0946 16.563C16.373 16.5631 16.6401 16.4578 16.837 16.2703C17.034 16.0828 17.1447 15.8284 17.1448 15.5631C17.1449 15.2979 17.0343 15.0434 16.8375 14.8558L12.7965 11.0058C12.7589 10.9696 12.7186 10.9372 12.6758 10.9068ZM12.9466 7.06278C12.9466 7.78505 12.7972 8.50025 12.5071 9.16754C12.217 9.83483 11.7918 10.4411 11.2557 10.9519C10.7196 11.4626 10.0832 11.8677 9.38283 12.1441C8.68242 12.4205 7.93173 12.5628 7.17362 12.5628C6.4155 12.5628 5.66481 12.4205 4.9644 12.1441C4.264 11.8677 3.62759 11.4626 3.09152 10.9519C2.55546 10.4411 2.13022 9.83483 1.84011 9.16754C1.54999 8.50025 1.40067 7.78505 1.40067 7.06278C1.40067 5.60409 2.00889 4.20515 3.09152 3.1737C4.17416 2.14225 5.64253 1.56278 7.17362 1.56278C8.7047 1.56278 10.1731 2.14225 11.2557 3.1737C12.3383 4.20515 12.9466 5.60409 12.9466 7.06278Z" fill="#111827"/>
+                            </svg>
+                            </a>
+                        </li>
+                     </ul>
+                  </div>
+                  <button class="bg-coolGray-50 mobile-toggle block lg:hidden">
+                  <span class="bg-coolGray-600"></span>
+                  <span class="bg-coolGray-600"></span>
+                  <span class="bg-coolGray-600"></span>  
+                  </button> 
+               </nav>
+            </div>
+            <div id="popup-search" class="max-w-lg m-auto bg-white rounded shadow-lg zoom-anim-dialog mfp-hide p-10">
+               <form class="flex w-full max-w-sm mt-8">
+                  <div class="relative w-full flex items-center">
+                     <button class="absolute top-5 left-4" type="submit">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path d="M17 17L12.0962 12.0962M12.0962 12.0962C13.2725 10.9199 14 9.29493 14 7.5C14 3.91015 11.0899 1 7.5 1C3.91015 1 1 3.91015 1 7.5C1 11.0899 3.91015 14 7.5 14C9.29493 14 10.9199 13.2725 12.0962 12.0962Z" stroke="url(#paint3_linear)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                           <defs>
+                              <linearGradient id="paint3_linear" x1="1" y1="9" x2="17" y2="9" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                              </linearGradient>
+                           </defs>
+                        </svg>
+                     </button>
+                     <input class="w-full border bg-white border-coolGray-300 placeholder-coolGray-300 rounded transition duration-500 focus:outline-none focus:shadow-lg px-10 py-4" type="text" placeholder="Type to search">
+                  </div>
+               </form>
+            </div>
+         </header>
       <!-- gulp:js -->
       <script src="assets/js/build.min.js"></script>
       <!-- endgulp -->
