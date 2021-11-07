@@ -95,64 +95,16 @@
               transform: "scale(1)"
           });
   });
-  /*  Append Shop  */
-  $('.product-infinite').infiniteScroll({
-    path: function() {
-      if ( this.loadCount < 4 ) { 
-        let nextIndex = this.loadCount + 2;
-        return `product/product-${nextIndex}.html`;
-      }
-    }, 
-    append: '.product-box',
-    button: '.load-more-btn',  
-    checkLastPage: false, 
-    scrollThreshold: false,
-    status: '.page-load-status',  
-    history: false,
-  }); 
  /* Fitvids Js */
  fitvids('.container'); 
 /*  current date show  */
 $('#spanYear').html(new Date().getFullYear()); 
-/*  Tabs nav  */ 
-$('#table_id').DataTable( {
-  "bInfo" : false, 
-   oLanguage: {
-      sLengthMenu: "Show _MENU_",
-   } 
-} );
-/*  Tabs nav  */ 
-$('.tabs-nav a').click(function() {
-  $('.tabs-nav li').removeClass('tabs-active');
-  $(this).parent().addClass('tabs-active');
-  let currentTab = $(this).attr('href');
-  $('.tabs-content > .tabs-item').hide();
-  $(currentTab).show();
-  return false; 
-});
-/*  Modal-popup  */
-$('.popup-modal').magnificPopup({
-  type: 'inline',
-  closeBtnInside: true,
-  preloader: false,
-  midClick: true,
-  removalDelay: 300,
-  mainClass: 'my-mfp-zoom-in',
-  callbacks: {
-    open: function() {
-      $(".main-area").addClass('mfp-zoom-blur');  
-    },
-    close: function() {
-      $(".main-area").removeClass('mfp-zoom-blur');  
-    },
-  }   
-});
 /*  Image-popup  */
 $('.popup-video').magnificPopup({
   disableOn: 700,
   type: 'iframe',
   mainClass: 'mfp-fade',
-  removalDelay: 160,
+  removalDelay: 160, 
   preloader: false,
   fixedContentPos: false,
   mainClass: 'my-mfp-zoom-in',
@@ -165,8 +117,8 @@ $('.popup-video').magnificPopup({
     },
   } 
 });
-  /* Aos Js */
-  AOS.init({
+/* Aos Js */
+ AOS.init({
     offset: 0, 
     delay: 0,  
     duration: 2000,             
@@ -174,31 +126,7 @@ $('.popup-video').magnificPopup({
     once: true,
     mirror: true,
     anchorPlacement: 'top-center',
-}); 
-  /*  clipboard.js  */
-  var clipboard = new ClipboardJS('.clipboard');  
-  /*  Clock timer */
-  var curenttimestamp = new Date().getTime() + 1123200000+10800000+14000;  
-  var curenttimestamp1 = new Date().getTime() + 223200000+10800000+14000;  
-  var curenttimestamp2 = new Date().getTime() + 323200000+10800000+14000;  
-  var curenttimestamp3 = new Date().getTime() + 423200000+10800000+14000;  
-  var curenttimestamp4 = new Date().getTime() + 523200000+10800000+14000;  
-  var curenttimestamp5 = new Date().getTime() + 623200000+10800000+14000;  
-  var curenttimestamp6 = new Date().getTime() + 723200000+10800000+14000;  
-  var curenttimestamp7 = new Date().getTime() + 823200000+10800000+14000;  
-  var curenttimestamp8 = new Date().getTime() + 923200000+10800000+14000;   
-  $("#clock1").clock({"calendar":false,"timestamp":curenttimestamp,"langSet":"ru"});
-  $("#clock2").clock({"calendar":false,"timestamp":curenttimestamp1,"langSet":"ru"});
-  $("#clock3").clock({"calendar":false,"timestamp":curenttimestamp2,"langSet":"ru"});
-  $("#clock4").clock({"calendar":false,"timestamp":curenttimestamp3,"langSet":"ru"});
-  $("#clock5").clock({"calendar":false,"timestamp":curenttimestamp4,"langSet":"ru"});
-  $("#clock6").clock({"calendar":false,"timestamp":curenttimestamp5,"langSet":"ru"});
-  $("#clock7").clock({"calendar":false,"timestamp":curenttimestamp6,"langSet":"ru"});
-  $("#clock8").clock({"calendar":false,"timestamp":curenttimestamp7,"langSet":"ru"});
-  $("#clock9").clock({"calendar":false,"timestamp":curenttimestamp8,"langSet":"ru"});
-  /*  Nice results */
-  $('.multiple-select1').niceSelect();             
-  $('.multiple-select2').niceSelect();             
+});          
   /*  Scrolltop  */    
   function scrolltop(){          
     var wind = $(window);      
