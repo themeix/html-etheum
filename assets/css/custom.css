@@ -1,4 +1,45 @@
 /* START MENU STYLES */
+:root{
+  --white:#ffffff; 
+  --teal-700:#0F766E;
+  --teal-500:#14B8A6;
+  --teal-400:#02AAB0;
+  --teal-300:#5EEAD4;  
+  --teal-200:#99F6E4; 
+  --teal-100:#00CDAC;
+  --teal-50:#CCFBF1;
+  --coolGray-900:#111827;
+  --coolGray-600:#4B5563;
+  --coolGray-300:#D1D5DB;
+  --coolGray-50:#F9FAFB; 
+}
+.typofix {
+	--link-color:var(--teal-400);  
+	--figcaption-align: center; 
+	--figcaption-color: var(--coolGray-300); 
+	--table-border-color: var(--coolGray-300);   
+	--blockquote-bg: var(--teal-50); 
+	--blockquote-border-width: 5px;   
+	--blockquote-border-style: solid; 
+	--blockquote-border-radius: 0; 
+	--blockquote-font-color: var(--teal-700);
+	--blockquote-font-style: normal;
+	--blockquote-font-weight: 700; 
+	--blockquote-px: 24px;
+	--blockquote-py: 15px;
+	--base-font-size: 16px;
+	--text-font-family: 'Red Hat Display', 'sans-serif';
+	--text-font-color: var(--coolGray-600);
+	--text-font-weight: 400;
+	--text-line-height: 1.7;
+	--heading-font-family: 'Red Hat Display', 'sans-serif';
+	--heading-font-color: var(--coolGray-900); 
+	--heading-font-weight: 500; 
+	--heading-line-height: 1.3;
+	--medium-max-width: 1096px;  
+	--spacing-size: 16px;  
+  --list-dot-color: var(--coolGray-900);
+} 
 html {
   scroll-behavior: smooth;
 } 
@@ -12,6 +53,34 @@ body::-webkit-scrollbar-thumb {
     background-color: var(--teal-400);    
     border-radius: 0;
 }
+/* START CHECKBOX STYLES */
+.checkbox[type="checkbox"] {
+    position:relative;
+    appearance:none;
+    cursor:pointer;
+    width:24px;
+    height:24px;
+  }
+  .checkbox[type="checkbox"]::before,.checkbox[type="checkbox"]::after {
+    content:"";
+    width:100%;
+    height:100%;
+    display:block;
+    border:1px solid #D9D9D9;
+    position:absolute;
+    border-radius:4px;
+  }
+  .checkbox[type="checkbox"]::before {
+    background-image:url(../images/check-icon.svg);
+    background-position:center;
+    background-repeat:no-repeat;
+    z-index:1;
+    display:none;
+  }
+  
+  .checkbox[type="checkbox"]:checked::before {
+  display:block;
+  } 
 /* START CURSOR HOVER STYLES */
 .cursor-direction {
     position:fixed;
@@ -57,6 +126,12 @@ body::-webkit-scrollbar-thumb {
   top: 20px;
   transform: rotate(45deg);
 } 
+@media only screen and (min-width: 1600px) { 
+  .header-area-inner{
+     padding-right:7.5rem;
+     padding-left:7.5rem;
+  }
+}
 @media only screen and (max-width: 976px) { 
   .toggle-menu-class{
     overflow-y: auto;  
@@ -84,11 +159,10 @@ body::-webkit-scrollbar-thumb {
   .dropdown-menu .dropdown .arrow:after {
     content: "";
     background-image: url(../images/down-arrow.svg);
-    background-size: contain; 
     background-repeat: no-repeat;
     width: 13px;
     height: 8px; 
-    display: block; 
+    display: block;
     position: absolute; 
     top: 1px; 
     bottom: 0; 
@@ -101,6 +175,116 @@ body::-webkit-scrollbar-thumb {
   }
   
 }
+/* SECTION TITLE STYLES */
+.section-title .label-before::before{
+    content: "";
+    background-color: var(--teal-200); 
+    width: 40px;
+    height: 1px;
+    display: block;
+    left: 0;  
+    top:9px;
+    position: absolute;
+
+}
+.section-title .label-before-2::before{ 
+  content: "";
+  background-color: var(--teal-500); 
+  border-radius: 10px; 
+  width: 32px;
+  height: 2px;
+  display: block;
+  left: 0;  
+  top: 8px; 
+  position: absolute;
+}
+.section-title .label-after::after{
+    content: "";
+    background-color: var(--teal-200); 
+    width: 40px;
+    height: 1px;
+    display: block;
+    right: 0;  
+    top:9px;
+    position: absolute;
+
+}
+.section-title .section-breadcrumb a{
+  background-image: url(../images/breadcrumb-line-icon.svg);
+  background-position: right;
+  background-repeat: no-repeat; 
+}
+.section-title .section-breadcrumb a:last-child{
+  background-image: none;
+}
+/* READMORE BTN STYLES */
+.readmore-btn span{
+  position: relative; 
+  z-index: 3;
+}
+.readmore-btn::before{
+  content: "";
+  background-image: url(../images/section-arrow-icon.svg);
+  display: block;
+  width: 12px;
+  height: 12px;
+  right: 0;
+  top: 5px;
+  position: absolute;
+  z-index: 2;
+}
+.readmore-btn::after{
+  content: "";
+  background-color: var(--teal-300);
+  display: block;
+  width: 100%; 
+  height: 8px;
+  right: 0;
+  bottom: 2px;
+  position: absolute; 
+  z-index: 1;
+  transition: .2s ease-in; 
+}
+.readmore-btn:hover:after{
+  height: 16px;
+} 
+/* START HOVER STYLES */
+.social-share a svg path, 
+.card-product-style .btn-style-1 svg path,
+.card-creator-style .btn-style-1 svg path{ 
+   transition: .2s ease-in;
+} 
+.social-share a:hover svg path,
+.card-product-style:hover .btn-style-1 svg path,
+.card-creator-style:hover .btn-style-1 svg path{ 
+  filter: brightness(0) invert(1);
+} 
+.card-product-style:hover .btn-style-1, 
+.card-creator-style:hover .btn-style-1{ 
+    color: var(--white);   
+    background: linear-gradient(90deg,var(--teal-400) 0,var(--teal-400) 33%,var(--teal-100) 66%,var(--teal-100) 100%) 100%/200%;
+}
+.card-wallet-style:hover .btn-style-3{
+  opacity: 1; 
+}
+/* START BORDER GRADIENT STYLES */
+.btn-style-1 { 
+  background: linear-gradient(90deg,var(--white) 0,var(--white) 33%,var(--white) 66%,var(--white) 100%) 0/200%; 
+ }
+ .tabs-active a,   
+ .btn-style-1:hover { 
+  background: linear-gradient(90deg,var(--teal-400) 0,var(--teal-400) 33%,var(--teal-100) 66%,var(--teal-100) 100%) 100%/200%;
+} 
+.btn-style-1 svg path{   
+   transition: .2s ease-in;
+} 
+.btn-style-1:hover svg path{ 
+  filter: brightness(0) invert(1); 
+} 
+.tabs-active a{
+  background: linear-gradient(90deg, var(--teal-400) 0%, var(--teal-100) 100%);
+  color: var(--white);
+}  
 /* START ANIMATION STYLES */ 
 @keyframes animate_1 {
   0% {
@@ -190,6 +374,7 @@ body::-webkit-scrollbar-thumb {
   transition:all .2s ease-in;
   transform:scale(0.8);
   }
+  
   .my-mfp-zoom-in.mfp-ready .zoom-anim-dialog {
   opacity:1;
   transform:scale(1);
@@ -225,6 +410,97 @@ body::-webkit-scrollbar-thumb {
     -ms-filter: blur(10px);
     filter: blur(10px);
   }
+/* START NICESELECT STYLES */ 
+.nice-select {
+    font-size: 16px; 
+    padding-left: 14px; 
+    color: var(--coolGray-600);
+    font-family: 'Red Hat Display', 'sans-serif'; 
+    border-radius: 0; 
+    border-color: var(--coolGray-300);
+    height: 46px; 
+    line-height: 44px; 
+ }
+  .nice-select .list {
+    border:0; 
+    box-shadow:none;
+    border-radius:4px; 
+  }
+  .multiple-select1 .list {
+    left:0;
+    right:auto;
+    width:200px; 
+  }
+  .multiple-select2 .list {
+    left:auto;
+    right:0;
+    width:200px; 
+  }
+  .nice-select .list li {
+     color:var(--coolGray-600);
+  }
+  .nice-select .option.focus,.nice-select .option.selected.focus,.nice-select .option:hover {
+    background-color:var(--coolGray-50);
+  }
+  .nice-select::after { 
+    content: "";
+    background-image: url(../images/multiselect-icon.svg);  
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 10px;
+    height: 10px;
+    border: 0;     
+    transform: rotate(0);  
+    transition: none;  
+    margin-top: -5px;
+  }
+  .nice-select.open:after { 
+    transform: rotate(0);
+} 
+/* DATATABLES STYLES */
+table.dataTable tbody tr:nth-child(odd) {
+  background-color: var(--coolGray-50); 
+}
+table.dataTable thead td, table.dataTable thead th{
+  border-bottom: 0; 
+}
+.dataTables_wrapper .dataTables_length{
+  color: var(--coolGray-600);
+} 
+.dataTables_wrapper .dataTables_filter{
+  color: var(--coolGray-600); 
+  margin-bottom: 16px;
+}
+.dataTables_wrapper .dataTables_filter input{
+  border: 1px solid var(--coolGray-300);
+  border-radius: 4px; 
+  padding: 5px 10px; 
+  transition: .2s ease-in; 
+}
+.dataTables_wrapper .dataTables_filter input:focus,
+.dataTables_wrapper .dataTables_filter input:hover{
+  outline: none; 
+  border-color: var(--teal-400); 
+}
+.dataTables_wrapper .dataTables_paginate{
+  padding-top: 24px;
+}
+.dataTables_wrapper .dataTables_paginate .paginate_button{
+   background: var(--coolGray-300); 
+   border-color: var(--coolGray-300); 
+}
+.dataTables_wrapper .dataTables_paginate .paginate_button.current{
+   background: var(--teal-400);
+   border-color: var(--teal-400); 
+   color: var(--white)!important; 
+}
+.dataTables_wrapper .dataTables_paginate .paginate_button.previous,
+.dataTables_wrapper  .dataTables_paginate .paginate_button.next{
+    display: none;
+}  
+table.dataTable.no-footer{
+  border-bottom: 0;
+}
 .footer-back.show{
   visibility: visible;
   opacity: 1;

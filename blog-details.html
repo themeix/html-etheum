@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en" data-color="light">
+   <head>
+      <meta charset="utf-8">
+      <meta http-equiv="x-ua-compatible" content="ie=edge">
+      <title>Etheum - NFT Market Website Template</title>
+      <meta name="description" content="Etheum - NFT Market Website Template">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <link rel="shortcut icon" href="assets/images/favicon.png" type="images/x-icon" />
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+      <!-- gulp:css -->
+      <link rel="stylesheet" href="assets/css/app.min.css">
+      <!-- endgulp -->
+   </head>
+   <body>
+      <div class="preloader">
+         <div class="preloader-lds"><img src="assets/images/preloader-img.gif" alt="title"></div>
+      </div>
+      <div class="cursor-direction bg-teal-50"></div>
+      <main class="main-area overflow-hidden">
+         <!--  ====================== Header Area =============================  -->
+         <header class="header-area relative z-50 w-full pt-9">
+            <div class="header-area-inner relative px-4 z-20">
+               <nav class="header-nav flex items-center justify-between relative">
+                  <div class="header-logo">
+                     <a href="index.html" class="flex items-center flex-shrink-0 mr-6">
+                        <svg width="128" height="27" viewBox="0 0 128 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path d="M10.176 1.5V7.956L11.976 10.428L13.776 7.956V1.5H10.176ZM13.776 7.956V11.028L16.68 10.068L20.496 4.86L17.568 2.724L13.776 7.956ZM16.68 10.068L14.88 12.564L17.808 13.5L23.952 11.508L22.824 8.076L16.68 10.068ZM17.808 13.5L14.88 14.436L16.68 16.932L22.824 18.924L23.952 15.492L17.808 13.5ZM16.68 16.932L13.776 15.972V19.044L17.568 24.276L20.496 22.14L16.68 16.932ZM13.776 19.044L11.976 16.572L10.176 19.044V25.5H13.776V19.044ZM10.176 19.044V15.972L7.272 16.932L3.456 22.14L6.384 24.276L10.176 19.044ZM7.272 16.932L9.072 14.436L6.144 13.5L0 15.492L1.128 18.924L7.272 16.932ZM6.144 13.5L9.072 12.564L7.272 10.068L1.128 8.076L0 11.508L6.144 13.5ZM7.272 10.068L10.176 11.028V7.956L6.384 2.724L3.456 4.86L7.272 10.068Z" fill="url(#paint33_linear)"/>
+                           <path d="M45.4979 20.81C44.6659 21.486 43.8079 21.98 42.9239 22.292C42.0572 22.604 41.0866 22.76 40.0119 22.76C38.9892 22.76 38.0272 22.578 37.1259 22.214C36.2419 21.85 35.4706 21.356 34.8119 20.732C34.1706 20.108 33.6592 19.3713 33.2779 18.522C32.9139 17.6553 32.7319 16.728 32.7319 15.74C32.7319 14.7693 32.9052 13.8593 33.2519 13.01C33.6159 12.1433 34.1099 11.398 34.7339 10.774C35.3579 10.1327 36.0946 9.63 36.9439 9.266C37.8106 8.902 38.7292 8.72 39.6999 8.72C40.6532 8.72 41.5372 8.91067 42.3519 9.292C43.1839 9.656 43.8946 10.1587 44.4839 10.8C45.0906 11.4413 45.5586 12.2127 45.8879 13.114C46.2346 13.998 46.4079 14.96 46.4079 16V16.936H36.3199C36.5626 17.7853 37.0306 18.47 37.7239 18.99C38.4172 19.51 39.2319 19.77 40.1679 19.77C40.7572 19.77 41.3119 19.6747 41.8319 19.484C42.3519 19.2933 42.7939 19.0247 43.1579 18.678L45.4979 20.81ZM39.6219 11.658C38.8072 11.658 38.1052 11.9093 37.5159 12.412C36.9266 12.8973 36.5192 13.556 36.2939 14.388H42.9239C42.6986 13.5907 42.2826 12.9407 41.6759 12.438C41.0866 11.918 40.4019 11.658 39.6219 11.658ZM49.9285 18.678V11.944H47.1465V8.954H49.9285V5.496L53.4905 4.69V8.954H57.3385V11.944H53.4905V17.95C53.4905 18.5913 53.6291 19.042 53.9065 19.302C54.1838 19.562 54.6691 19.692 55.3625 19.692C55.6918 19.692 56.0038 19.6747 56.2985 19.64C56.5931 19.588 56.9138 19.5013 57.2605 19.38V22.292C56.8791 22.4133 56.4198 22.5087 55.8825 22.578C55.3451 22.6647 54.8858 22.708 54.5045 22.708C52.9965 22.708 51.8525 22.37 51.0725 21.694C50.3098 21.0007 49.9285 19.9953 49.9285 18.678ZM59.102 22.5V4.3L62.664 3.52V10.02C63.184 9.58667 63.756 9.25733 64.38 9.032C65.0213 8.80667 65.7147 8.694 66.46 8.694C68.02 8.694 69.3027 9.19667 70.308 10.202C71.3133 11.2073 71.816 12.4987 71.816 14.076V22.5H68.254V14.596C68.254 13.7467 67.994 13.062 67.474 12.542C66.9713 12.022 66.2953 11.762 65.446 11.762C64.8567 11.762 64.3193 11.8833 63.834 12.126C63.366 12.3513 62.976 12.6807 62.664 13.114V22.5H59.102ZM86.6561 20.81C85.8241 21.486 84.9661 21.98 84.0821 22.292C83.2154 22.604 82.2448 22.76 81.1701 22.76C80.1474 22.76 79.1854 22.578 78.2841 22.214C77.4001 21.85 76.6288 21.356 75.9701 20.732C75.3288 20.108 74.8174 19.3713 74.4361 18.522C74.0721 17.6553 73.8901 16.728 73.8901 15.74C73.8901 14.7693 74.0634 13.8593 74.4101 13.01C74.7741 12.1433 75.2681 11.398 75.8921 10.774C76.5161 10.1327 77.2528 9.63 78.1021 9.266C78.9688 8.902 79.8874 8.72 80.8581 8.72C81.8114 8.72 82.6954 8.91067 83.5101 9.292C84.3421 9.656 85.0528 10.1587 85.6421 10.8C86.2488 11.4413 86.7168 12.2127 87.0461 13.114C87.3928 13.998 87.5661 14.96 87.5661 16V16.936H77.4781C77.7208 17.7853 78.1888 18.47 78.8821 18.99C79.5754 19.51 80.3901 19.77 81.3261 19.77C81.9154 19.77 82.4701 19.6747 82.9901 19.484C83.5101 19.2933 83.9521 19.0247 84.3161 18.678L86.6561 20.81ZM80.7801 11.658C79.9654 11.658 79.2634 11.9093 78.6741 12.412C78.0848 12.8973 77.6774 13.556 77.4521 14.388H84.0821C83.8568 13.5907 83.4408 12.9407 82.8341 12.438C82.2448 11.918 81.5601 11.658 80.7801 11.658ZM93.2065 8.954V16.832C93.2065 17.6987 93.4578 18.392 93.9605 18.912C94.4805 19.432 95.1651 19.692 96.0145 19.692C96.6211 19.692 97.1585 19.5793 97.6265 19.354C98.1118 19.1113 98.5105 18.7733 98.8225 18.34V8.954H102.384V22.5H98.8225V21.408C98.3025 21.8413 97.7218 22.1793 97.0805 22.422C96.4391 22.6473 95.7458 22.76 95.0005 22.76C93.4405 22.76 92.1578 22.2573 91.1525 21.252C90.1471 20.2293 89.6445 18.9293 89.6445 17.352V8.954H93.2065ZM105.161 22.5V8.954H108.723V9.968C109.208 9.552 109.745 9.24 110.335 9.032C110.924 8.80667 111.565 8.694 112.259 8.694C113.125 8.694 113.905 8.876 114.599 9.24C115.309 9.58667 115.89 10.0807 116.341 10.722C116.878 10.0633 117.528 9.56067 118.291 9.214C119.053 8.86733 119.894 8.694 120.813 8.694C122.321 8.694 123.56 9.19667 124.531 10.202C125.501 11.2073 125.987 12.4987 125.987 14.076V22.5H122.425V14.596C122.425 13.7467 122.191 13.062 121.723 12.542C121.272 12.022 120.657 11.762 119.877 11.762C119.339 11.762 118.845 11.8833 118.395 12.126C117.961 12.3513 117.589 12.6807 117.277 13.114C117.294 13.27 117.311 13.426 117.329 13.582C117.346 13.738 117.355 13.9027 117.355 14.076V22.5H113.793V14.596C113.793 13.7467 113.559 13.062 113.091 12.542C112.64 12.022 112.025 11.762 111.245 11.762C110.707 11.762 110.231 11.866 109.815 12.074C109.399 12.282 109.035 12.5853 108.723 12.984V22.5H105.161Z" fill="#111827"/>
+                           <defs>
+                              <linearGradient id="paint33_linear" x1="0" y1="13.5" x2="23.952" y2="13.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                              </linearGradient>
+                           </defs>
+                        </svg>
+                     </a>
+                  </div>
+                  <div class="flex-grow lg:flex lg:items-center lg:w-auto">
+                     <ul class="toggle-menu-class dropdown-menu bg-white lg:bg-transparent shadow lg:shadow-none absolute lg:relative inset-x-0 hidden lg:flex lg:flex-grow items-center mt-10 lg:mt-0 mobile-hover">
+                        <li class="relative dropdown lg:mr-4">
+                           <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Home <span class="leading-6 text-2xl text-center bg-teal-300 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
+                           <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-48 px-5 submenu">
+                              <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="index.html"> Home v1</a></li>
+                              <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="index-v2.html">Home v2</a></li>
+                           </ul>
+                        </li>
+                        <li class="relative dropdown lg:mr-4">
+                           <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Explore <span class="leading-6 text-2xl text-center bg-teal-300 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
+                           <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-48 px-5 submenu">
+                              <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="explore-artwork.html"> Explore Artwork v1</a></li>
+                              <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="explore-artwork2.html"> Explore Artwork v2</a></li>
+                              <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="item-details.html">  Item Details v1</a></li>
+                              <li><a class="py-3 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="item-details-2.html"> Item Details v2</a></li>
+                           </ul>
+                        </li>
+                        <li class="relative dropdown lg:mr-4">
+                           <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="#"> Pages <span class="leading-6 text-2xl text-center bg-teal-300 w-6 h-6 absolute right-2 top-4 block lg:hidden toggle">+</span></a>
+                           <ul class="hidden lg:block bg-white lg:absolute top-full lg:shadow lg:w-48 px-5 submenu">
+                              <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="item-collection.html"> Collection</a></li>
+                              <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="wallet.html"> Wallet</a></li>
+                              <li class="relative dropdown">
+                                 <a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 arrow" href="#"> Creator <span class="leading-6 text-2xl text-center bg-teal-300 w-6 h-6 absolute right-0 top-2 block lg:hidden toggle">+</span></a>
+                                 <ul class="hidden lg:block bg-white lg:absolute top-0 left-full lg:shadow lg:w-48 px-5 submenu">
+                                    <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="create.html">Create New</a></li>
+                                    <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="creator-published.html">Creator Published</a></li>
+                                    <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="creator.html">Creator Activity</a></li>
+                                    <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="creator-followers.html">Creator Followers</a></li>
+                                    <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="creator-edit-profile.html">Edit Profile</a></li>
+                                 </ul>
+                              </li>
+                              <li class="relative dropdown">
+                                 <a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 arrow" href="#"> User <span class="leading-6 text-2xl text-center bg-teal-300 w-6 h-6 absolute right-0 top-2 block lg:hidden toggle">+</span></a>
+                                 <ul class="hidden lg:block bg-white lg:absolute top-0 left-full lg:shadow lg:w-48 px-5 submenu">
+                                    <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="register.html">Register</a></li>
+                                    <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="login.html">Login</a></li>
+                                    <li><a class="py-3 border-b border-coolGray-300 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="forget-password.html">Forget Passwrd</a></li>
+                                 </ul>
+                              </li>
+                              <li><a class="py-3 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="privacy-policy.html"> Privacy Policy</a></li>
+                              <li><a class="py-3 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="terms-condition.html"> Terms & Condition</a></li>
+                              <li><a class="py-3 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="component.html"> Component </a></li>
+                              <li><a class="py-3 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="contact.html"> Contact</a></li>
+                              <li><a class="py-3 flex items-center whitespace-nowrap text-coolGray-600 font-normal transition duration-500 hover:text-teal-400" href="404.html"> 404</a></li>
+                           </ul>
+                        </li>
+                        <li class="relative lg:mr-4">
+                           <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="activity.html"> Activity</a>
+                        </li>
+                        <li class="relative lg:mr-4">
+                           <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="blog.html"> Blog</a>
+                        </li>
+                        <li class="relative lg:mr-4">
+                           <a class="p-5 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 arrow" href="rankings.html"> Rankings</a>
+                        </li>
+                     </ul>
+                     <form class="hidden 2xl:flex w-full max-w-sm">
+                        <div class="relative w-full flex items-center">
+                           <button class="absolute top-3 left-4" type="submit">
+                              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M17 17L12.0962 12.0962M12.0962 12.0962C13.2725 10.9199 14 9.29493 14 7.5C14 3.91015 11.0899 1 7.5 1C3.91015 1 1 3.91015 1 7.5C1 11.0899 3.91015 14 7.5 14C9.29493 14 10.9199 13.2725 12.0962 12.0962Z" stroke="url(#paint1_linear)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                 <defs>
+                                    <linearGradient id="paint1_linear" x1="1" y1="9" x2="17" y2="9" gradientUnits="userSpaceOnUse">
+                                       <stop offset="100%" stop-color="#02AAB0"/>
+                                       <stop offset="1" stop-color="#00CDAC"/>
+                                    </linearGradient>
+                                 </defs>
+                              </svg>
+                           </button>
+                           <input class="w-full border bg-white border-coolGray-300 placeholder-coolGray-500 rounded transition duration-500 focus:outline-none focus:shadow-lg px-10 py-2" type="text" placeholder="Type to search">
+                        </div>
+                     </form>
+                     <ul class="dropdown-menu right-side-menu flex flex-shrink-0">
+                        <li class="etheum-search-bar flex lg:hidden relative ml-auto mr-14">
+                           <a href="#popup-search" class="popup-modal w-10 h-10 flex justify-center items-center  text-white text-sm font-medium">
+                              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M17 17L12.0962 12.0962M12.0962 12.0962C13.2725 10.9199 14 9.29493 14 7.5C14 3.91015 11.0899 1 7.5 1C3.91015 1 1 3.91015 1 7.5C1 11.0899 3.91015 14 7.5 14C9.29493 14 10.9199 13.2725 12.0962 12.0962Z" stroke="url(#paint2_linear)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                 <defs>
+                                    <linearGradient id="paint2_linear" x1="1" y1="9" x2="17" y2="9" gradientUnits="userSpaceOnUse">
+                                       <stop offset="100%" stop-color="#02AAB0"/>
+                                       <stop offset="1" stop-color="#00CDAC"/>
+                                    </linearGradient>
+                                 </defs>
+                              </svg>
+                           </a>
+                        </li>
+                        <li class="wallet-popup hidden 2xl:flex relative ml-4">
+                           <a href="#popup-modal" class="popup-modal w-10 h-10 flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100">
+                              <svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M15.6666 4.05556H14.3333V3.16667C14.3326 2.45964 14.0514 1.78177 13.5515 1.28183C13.0515 0.781884 12.3737 0.500706 11.6666 0.5H2.33331C1.74408 0.500471 1.17912 0.734748 0.762478 1.15139C0.345832 1.56804 0.111555 2.133 0.111084 2.72222V13.8333C0.11179 14.5404 0.392968 15.2182 0.892912 15.7182C1.39286 16.2181 2.07072 16.4993 2.77775 16.5H15.6666C16.2559 16.4995 16.8208 16.2653 17.2375 15.8486C17.6541 15.432 17.8884 14.867 17.8889 14.2778V6.27778C17.8884 5.68855 17.6541 5.1236 17.2375 4.70695C16.8208 4.2903 16.2559 4.05603 15.6666 4.05556ZM2.33331 1.38889H11.6666C12.1379 1.38959 12.5897 1.57712 12.9229 1.91037C13.2562 2.24361 13.4437 2.69539 13.4444 3.16667V4.05556H2.33331C2.15821 4.05556 1.98483 4.02107 1.82306 3.95406C1.66129 3.88706 1.51431 3.78884 1.3905 3.66503C1.26669 3.54122 1.16847 3.39423 1.10147 3.23247C1.03446 3.0707 0.999973 2.89732 0.999973 2.72222C0.999973 2.54713 1.03446 2.37375 1.10147 2.21198C1.16847 2.05021 1.26669 1.90322 1.3905 1.77941C1.51431 1.6556 1.66129 1.55739 1.82306 1.49038C1.98483 1.42338 2.15821 1.38889 2.33331 1.38889ZM17 12.0556H15.2222C14.7507 12.0556 14.2985 11.8683 13.9651 11.5349C13.6317 11.2015 13.4444 10.7493 13.4444 10.2778C13.4444 9.80628 13.6317 9.3541 13.9651 9.0207C14.2985 8.6873 14.7507 8.5 15.2222 8.5H17V12.0556ZM17 7.61111H15.2222C14.872 7.61111 14.5252 7.68009 14.2017 7.8141C13.8782 7.94811 13.5842 8.14454 13.3366 8.39216C13.089 8.63978 12.8925 8.93375 12.7585 9.25729C12.6245 9.58082 12.5555 9.92759 12.5555 10.2778C12.5555 10.628 12.6245 10.9747 12.7585 11.2983C12.8925 11.6218 13.089 11.9158 13.3366 12.1634C13.5842 12.411 13.8782 12.6074 14.2017 12.7415C14.5252 12.8755 14.872 12.9444 15.2222 12.9444H17V14.2778C17 15.0138 16.4026 15.6111 15.6666 15.6111H2.77775C2.30647 15.6104 1.8547 15.4229 1.52145 15.0896C1.18821 14.7564 1.00068 14.3046 0.999973 13.8333V4.49911C1.38397 4.78889 1.85242 4.94533 2.33331 4.94444H15.6666C16.4026 4.94444 17 5.54178 17 6.27778V7.61111Z" fill="white"/>
+                              </svg>
+                           </a>
+                        </li>
+                        <li class="notification-dropdown hidden xl:flex relative dropdown ml-4">
+                           <a href="#" class="w-10 h-10 flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100">
+                              <span class="relative">
+                                 <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M14.9883 11.806L13.4287 8.92661V5.92857C13.4287 2.93525 10.9934 0.5 8.0001 0.5C5.00678 0.5 2.57153 2.93525 2.57153 5.92857V8.92661L1.01181 11.806C0.941081 11.9366 0.905482 12.0833 0.908503 12.2317C0.911524 12.3802 0.953061 12.5253 1.02905 12.6529C1.10503 12.7805 1.21285 12.8861 1.34195 12.9595C1.47105 13.0329 1.617 13.0714 1.76549 13.0714H4.87031C4.86165 13.1664 4.85728 13.2618 4.85721 13.3571C4.85721 14.1907 5.18833 14.9901 5.77773 15.5795C6.36713 16.1689 7.16652 16.5 8.00006 16.5C8.8336 16.5 9.633 16.1689 10.2224 15.5795C10.8118 14.9901 11.1429 14.1907 11.1429 13.3571C11.1429 13.2607 11.1383 13.1656 11.1298 13.0714H14.2346C14.3831 13.0714 14.529 13.0328 14.6581 12.9594C14.7872 12.8861 14.895 12.7804 14.971 12.6529C15.0469 12.5253 15.0885 12.3802 15.0915 12.2317C15.0945 12.0833 15.0589 11.9366 14.9882 11.806H14.9883ZM10.0001 13.3571C10.0003 13.632 9.94389 13.9039 9.83433 14.156C9.72478 14.4081 9.56444 14.6349 9.36333 14.8222C9.16222 15.0095 8.92465 15.1534 8.66546 15.2449C8.40627 15.3363 8.13101 15.3733 7.85686 15.3536C7.58272 15.334 7.31558 15.258 7.07211 15.1304C6.82864 15.0029 6.61406 14.8266 6.44178 14.6124C6.2695 14.3983 6.1432 14.1509 6.07078 13.8858C5.99836 13.6206 5.98136 13.3434 6.02085 13.0714H9.97931C9.99304 13.166 9.99999 13.2615 10.0001 13.3571ZM2.24517 11.9286L3.71438 9.21625V5.92857C3.71438 4.79193 4.16591 3.70184 4.96964 2.89811C5.77337 2.09439 6.86346 1.64286 8.0001 1.64286C9.13674 1.64286 10.2268 2.09439 11.0306 2.89811C11.8343 3.70184 12.2858 4.79193 12.2858 5.92857V9.21625L13.755 11.9286H2.24517Z" fill="white"/>
+                                 </svg>
+                                 <span class="absolute top-0 right-0">
+                                    <svg width="7" height="7" viewBox="0 0 7 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                       <circle cx="3.90833" cy="3.5" r="3" fill="#EF4444"/>
+                                    </svg>
+                                 </span>
+                              </span>
+                           </a>
+                           <ul class="hidden lg:block bg-white lg:absolute rounded top-full right-0 shadow-lg lg:w-72 px-6 py-2 submenu">
+                              <li class="py-2 border-b border-coolGray-300">
+                                 <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="item-details.html">Visa Kitties Crypto Punk</a></h4>
+                                 <p class="text-coolGray-600 text-sm font-normal mb-1">Item listed for 1.4 ETH by @<a href="creator.html" class="font-medium transition duration-500 hover:text-teal-400">Nikky_Smith</a>  </p>
+                                 <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal">
+                                    <span class="mr-1">
+                                       <svg width="11" height="10" viewBox="0 0 11 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M9.79316 0.556956C9.4725 0.239999 9.05093 0.0454109 8.6017 0.00701016C8.15247 -0.0313906 7.70399 0.0888233 7.33419 0.34676C8.5229 0.841677 9.49396 1.7476 10.0701 2.89914C10.2925 2.53399 10.386 2.10484 10.3358 1.68026C10.2856 1.25568 10.0946 0.860176 9.79316 0.556956Z" fill="#4B5563"></path>
+                                          <path d="M3.10358 0.420161C2.73531 0.127681 2.27272 -0.0198839 1.80312 0.00531738C1.33351 0.0305187 0.889377 0.226743 0.554529 0.556956C0.222445 0.891238 0.0257654 1.33655 0.00235797 1.80717C-0.0210495 2.27778 0.13047 2.74042 0.427744 3.106C0.963088 1.9149 1.91448 0.959948 3.10358 0.420161Z" fill="#4B5563"></path>
+                                          <path d="M4.76513 0.640367C3.89402 0.742128 3.06916 1.08708 2.38495 1.63574C1.70073 2.1844 1.1848 2.91461 0.896208 3.7428C0.607613 4.57099 0.55801 5.46369 0.753075 6.31876C0.948141 7.17382 1.37999 7.95669 1.99921 8.57778L1.14842 9.42857C1.11753 9.46012 1.09315 9.49744 1.07669 9.53841C1.06022 9.57937 1.05199 9.62318 1.05245 9.66733C1.05292 9.71148 1.06207 9.7551 1.0794 9.79571C1.09672 9.83632 1.12187 9.87313 1.15342 9.90401C1.18497 9.9349 1.22229 9.95928 1.26326 9.97574C1.30422 9.99221 1.34803 10.0004 1.39218 9.99998C1.43633 9.99952 1.47995 9.99036 1.52056 9.97303C1.56118 9.95571 1.59798 9.93056 1.62887 9.89901L2.51636 9.01152C3.32796 9.62568 4.31906 9.9558 5.33684 9.95098C6.35462 9.94615 7.34254 9.60665 8.14829 8.98482L9.06247 9.89901C9.1263 9.95367 9.2084 9.98223 9.29237 9.97899C9.37634 9.97575 9.456 9.94094 9.51542 9.88152C9.57484 9.82209 9.60965 9.74244 9.61289 9.65847C9.61613 9.5745 9.58757 9.4924 9.53291 9.42857L8.63541 8.54441C9.30891 7.85451 9.75243 6.97309 9.9051 6.0211C10.0578 5.06912 9.9121 4.09322 9.4881 3.2273C9.0641 2.36139 8.38253 1.6479 7.53693 1.18473C6.69132 0.721562 5.7231 0.53141 4.76513 0.640367ZM5.82612 9.25174C4.99687 9.36035 4.15444 9.20655 3.41706 8.81194C2.67968 8.41733 2.08439 7.80172 1.71474 7.05152C1.34509 6.30132 1.21965 5.45419 1.35602 4.62906C1.49239 3.80392 1.88373 3.04221 2.4751 2.45084C3.06647 1.85946 3.82819 1.46813 4.65332 1.33175C5.47846 1.19538 6.32558 1.32083 7.07578 1.69047C7.82599 2.06012 8.4416 2.65541 8.83621 3.39279C9.23082 4.13017 9.38462 4.97261 9.27601 5.80185C9.16143 6.67665 8.76111 7.48911 8.13724 8.11298C7.51338 8.73684 6.70092 9.13716 5.82612 9.25174Z" fill="#4B5563"></path>
+                                          <path d="M7.60778 6.0621L5.58589 5.06116V2.44539C5.58589 2.36575 5.55426 2.28937 5.49794 2.23306C5.44163 2.17674 5.36525 2.14511 5.28561 2.14511C5.20597 2.14511 5.1296 2.17674 5.07328 2.23306C5.01697 2.28937 4.98533 2.36575 4.98533 2.44539V5.44819L7.34087 6.61595C7.41254 6.6509 7.49517 6.65595 7.57056 6.62998C7.64596 6.60401 7.70796 6.54916 7.74291 6.47748C7.77786 6.40581 7.78291 6.32318 7.75694 6.24779C7.73098 6.17239 7.67612 6.11039 7.60445 6.07544L7.60778 6.0621Z" fill="#4B5563"></path>
+                                       </svg>
+                                    </span>
+                                    1 mins ago
+                                 </p>
+                              </li>
+                              <li class="py-2 border-b border-coolGray-300">
+                                 <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="item-details.html">Visa Kitties Crypto Punk</a></h4>
+                                 <p class="text-coolGray-600 text-sm font-normal mb-1">Purchased by @<a href="creator.html" class="font-medium transition duration-500 hover:text-teal-400">Philip_Hobs</a> for 0.16 ETH from  @<a href="creator.html" class="font-medium transition duration-500 hover:text-teal-400">Alex</a> </p>
+                                 <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal">
+                                    <span class="mr-1">
+                                       <svg width="11" height="10" viewBox="0 0 11 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M9.79316 0.556956C9.4725 0.239999 9.05093 0.0454109 8.6017 0.00701016C8.15247 -0.0313906 7.70399 0.0888233 7.33419 0.34676C8.5229 0.841677 9.49396 1.7476 10.0701 2.89914C10.2925 2.53399 10.386 2.10484 10.3358 1.68026C10.2856 1.25568 10.0946 0.860176 9.79316 0.556956Z" fill="#4B5563"></path>
+                                          <path d="M3.10358 0.420161C2.73531 0.127681 2.27272 -0.0198839 1.80312 0.00531738C1.33351 0.0305187 0.889377 0.226743 0.554529 0.556956C0.222445 0.891238 0.0257654 1.33655 0.00235797 1.80717C-0.0210495 2.27778 0.13047 2.74042 0.427744 3.106C0.963088 1.9149 1.91448 0.959948 3.10358 0.420161Z" fill="#4B5563"></path>
+                                          <path d="M4.76513 0.640367C3.89402 0.742128 3.06916 1.08708 2.38495 1.63574C1.70073 2.1844 1.1848 2.91461 0.896208 3.7428C0.607613 4.57099 0.55801 5.46369 0.753075 6.31876C0.948141 7.17382 1.37999 7.95669 1.99921 8.57778L1.14842 9.42857C1.11753 9.46012 1.09315 9.49744 1.07669 9.53841C1.06022 9.57937 1.05199 9.62318 1.05245 9.66733C1.05292 9.71148 1.06207 9.7551 1.0794 9.79571C1.09672 9.83632 1.12187 9.87313 1.15342 9.90401C1.18497 9.9349 1.22229 9.95928 1.26326 9.97574C1.30422 9.99221 1.34803 10.0004 1.39218 9.99998C1.43633 9.99952 1.47995 9.99036 1.52056 9.97303C1.56118 9.95571 1.59798 9.93056 1.62887 9.89901L2.51636 9.01152C3.32796 9.62568 4.31906 9.9558 5.33684 9.95098C6.35462 9.94615 7.34254 9.60665 8.14829 8.98482L9.06247 9.89901C9.1263 9.95367 9.2084 9.98223 9.29237 9.97899C9.37634 9.97575 9.456 9.94094 9.51542 9.88152C9.57484 9.82209 9.60965 9.74244 9.61289 9.65847C9.61613 9.5745 9.58757 9.4924 9.53291 9.42857L8.63541 8.54441C9.30891 7.85451 9.75243 6.97309 9.9051 6.0211C10.0578 5.06912 9.9121 4.09322 9.4881 3.2273C9.0641 2.36139 8.38253 1.6479 7.53693 1.18473C6.69132 0.721562 5.7231 0.53141 4.76513 0.640367ZM5.82612 9.25174C4.99687 9.36035 4.15444 9.20655 3.41706 8.81194C2.67968 8.41733 2.08439 7.80172 1.71474 7.05152C1.34509 6.30132 1.21965 5.45419 1.35602 4.62906C1.49239 3.80392 1.88373 3.04221 2.4751 2.45084C3.06647 1.85946 3.82819 1.46813 4.65332 1.33175C5.47846 1.19538 6.32558 1.32083 7.07578 1.69047C7.82599 2.06012 8.4416 2.65541 8.83621 3.39279C9.23082 4.13017 9.38462 4.97261 9.27601 5.80185C9.16143 6.67665 8.76111 7.48911 8.13724 8.11298C7.51338 8.73684 6.70092 9.13716 5.82612 9.25174Z" fill="#4B5563"></path>
+                                          <path d="M7.60778 6.0621L5.58589 5.06116V2.44539C5.58589 2.36575 5.55426 2.28937 5.49794 2.23306C5.44163 2.17674 5.36525 2.14511 5.28561 2.14511C5.20597 2.14511 5.1296 2.17674 5.07328 2.23306C5.01697 2.28937 4.98533 2.36575 4.98533 2.44539V5.44819L7.34087 6.61595C7.41254 6.6509 7.49517 6.65595 7.57056 6.62998C7.64596 6.60401 7.70796 6.54916 7.74291 6.47748C7.77786 6.40581 7.78291 6.32318 7.75694 6.24779C7.73098 6.17239 7.67612 6.11039 7.60445 6.07544L7.60778 6.0621Z" fill="#4B5563"></path>
+                                       </svg>
+                                    </span>
+                                    1 mins ago
+                                 </p>
+                              </li>
+                              <li class="pt-2">
+                                 <h4 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="item-details.html">Jhon Doe</a></h4>
+                                 <p class="text-coolGray-600 text-sm font-normal mb-1">Purchased by @<a href="creator.html" class="font-medium transition duration-500 hover:text-teal-400">Philip_Hobs</a> </p>
+                                 <p class="inline-flex items-center justify-center text-coolGray-600 text-sm font-normal">
+                                    <span class="mr-1">
+                                       <svg width="11" height="10" viewBox="0 0 11 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M9.79316 0.556956C9.4725 0.239999 9.05093 0.0454109 8.6017 0.00701016C8.15247 -0.0313906 7.70399 0.0888233 7.33419 0.34676C8.5229 0.841677 9.49396 1.7476 10.0701 2.89914C10.2925 2.53399 10.386 2.10484 10.3358 1.68026C10.2856 1.25568 10.0946 0.860176 9.79316 0.556956Z" fill="#4B5563"></path>
+                                          <path d="M3.10358 0.420161C2.73531 0.127681 2.27272 -0.0198839 1.80312 0.00531738C1.33351 0.0305187 0.889377 0.226743 0.554529 0.556956C0.222445 0.891238 0.0257654 1.33655 0.00235797 1.80717C-0.0210495 2.27778 0.13047 2.74042 0.427744 3.106C0.963088 1.9149 1.91448 0.959948 3.10358 0.420161Z" fill="#4B5563"></path>
+                                          <path d="M4.76513 0.640367C3.89402 0.742128 3.06916 1.08708 2.38495 1.63574C1.70073 2.1844 1.1848 2.91461 0.896208 3.7428C0.607613 4.57099 0.55801 5.46369 0.753075 6.31876C0.948141 7.17382 1.37999 7.95669 1.99921 8.57778L1.14842 9.42857C1.11753 9.46012 1.09315 9.49744 1.07669 9.53841C1.06022 9.57937 1.05199 9.62318 1.05245 9.66733C1.05292 9.71148 1.06207 9.7551 1.0794 9.79571C1.09672 9.83632 1.12187 9.87313 1.15342 9.90401C1.18497 9.9349 1.22229 9.95928 1.26326 9.97574C1.30422 9.99221 1.34803 10.0004 1.39218 9.99998C1.43633 9.99952 1.47995 9.99036 1.52056 9.97303C1.56118 9.95571 1.59798 9.93056 1.62887 9.89901L2.51636 9.01152C3.32796 9.62568 4.31906 9.9558 5.33684 9.95098C6.35462 9.94615 7.34254 9.60665 8.14829 8.98482L9.06247 9.89901C9.1263 9.95367 9.2084 9.98223 9.29237 9.97899C9.37634 9.97575 9.456 9.94094 9.51542 9.88152C9.57484 9.82209 9.60965 9.74244 9.61289 9.65847C9.61613 9.5745 9.58757 9.4924 9.53291 9.42857L8.63541 8.54441C9.30891 7.85451 9.75243 6.97309 9.9051 6.0211C10.0578 5.06912 9.9121 4.09322 9.4881 3.2273C9.0641 2.36139 8.38253 1.6479 7.53693 1.18473C6.69132 0.721562 5.7231 0.53141 4.76513 0.640367ZM5.82612 9.25174C4.99687 9.36035 4.15444 9.20655 3.41706 8.81194C2.67968 8.41733 2.08439 7.80172 1.71474 7.05152C1.34509 6.30132 1.21965 5.45419 1.35602 4.62906C1.49239 3.80392 1.88373 3.04221 2.4751 2.45084C3.06647 1.85946 3.82819 1.46813 4.65332 1.33175C5.47846 1.19538 6.32558 1.32083 7.07578 1.69047C7.82599 2.06012 8.4416 2.65541 8.83621 3.39279C9.23082 4.13017 9.38462 4.97261 9.27601 5.80185C9.16143 6.67665 8.76111 7.48911 8.13724 8.11298C7.51338 8.73684 6.70092 9.13716 5.82612 9.25174Z" fill="#4B5563"></path>
+                                          <path d="M7.60778 6.0621L5.58589 5.06116V2.44539C5.58589 2.36575 5.55426 2.28937 5.49794 2.23306C5.44163 2.17674 5.36525 2.14511 5.28561 2.14511C5.20597 2.14511 5.1296 2.17674 5.07328 2.23306C5.01697 2.28937 4.98533 2.36575 4.98533 2.44539V5.44819L7.34087 6.61595C7.41254 6.6509 7.49517 6.65595 7.57056 6.62998C7.64596 6.60401 7.70796 6.54916 7.74291 6.47748C7.77786 6.40581 7.78291 6.32318 7.75694 6.24779C7.73098 6.17239 7.67612 6.11039 7.60445 6.07544L7.60778 6.0621Z" fill="#4B5563"></path>
+                                       </svg>
+                                    </span>
+                                    1 mins ago
+                                 </p>
+                              </li>
+                           </ul>
+                        </li>
+                        <li class="hidden lg:flex relative dropdown ml-4">
+                           <a href="#" class="flex items-center border border-teal-400 text-white text-sm font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100 pr-4"><img class="w-10 h-10 border border-2 border-teal-100 object-cover rounded-full flex-shrink-0 mr-3" src="assets/images/author/3.jpg" title="ittle">5.42 ETH</a>
+                           <ul class="hidden lg:block bg-white lg:absolute rounded top-full right-0 shadow-lg lg:w-60 px-6 py-2 submenu">
+                              <li>
+                                 <p class="pt-4 flex items-center text-teal-400 font-bold transition duration-500 hover:text-teal-400">S. Robert</p>
+                                 <span class="pb-2 flex justify-between items-center break-all text-sm text-coolGray-600 font-normal transition duration-500 hover:text-teal-400">
+                                    <span id="profile2">1xd071cd262bcd34</span> 
+                                    <span class="clipboard ml-4" data-clipboard-target="#profile2">
+                                       <svg width="12" height="14" viewBox="0 0 12 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M8.39998 10.9V12.2C8.39998 12.5448 8.26301 12.8754 8.01921 13.1192C7.77542 13.363 7.44476 13.5 7.09998 13.5H1.89998C1.55519 13.5 1.22453 13.363 0.980737 13.1192C0.736939 12.8754 0.599976 12.5448 0.599976 12.2V5.05C0.599976 4.70522 0.736939 4.37456 0.980737 4.13076C1.22453 3.88696 1.55519 3.75 1.89998 3.75H3.19998M3.19998 1.8V9.6C3.19998 9.94478 3.33694 10.2754 3.58074 10.5192C3.82453 10.763 4.15519 10.9 4.49998 10.9H9.69998C10.0448 10.9 10.3754 10.763 10.6192 10.5192C10.863 10.2754 11 9.94478 11 9.6V3.9073C11 3.73411 10.9653 3.56268 10.8981 3.40306C10.8309 3.24344 10.7325 3.09886 10.6087 2.9778L8.45393 0.8705C8.21106 0.633027 7.8849 0.500042 7.54523 0.5H4.49998C4.15519 0.5 3.82453 0.636964 3.58074 0.880761C3.33694 1.12456 3.19998 1.45522 3.19998 1.8Z" stroke="#9CA3AF" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </span>
+                                 </span>
+                              </li>
+                              <li><a class="py-2 border-b border-coolGray-300 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400" href="creator-published.html">My Profile</a></li>
+                              <li><a class="py-2 border-b border-coolGray-300 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400" href="create.html">Create Item</a></li>
+                              <li><a class="py-2 flex items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400" href="login.html">Logout</a></li>
+                           </ul>
+                        </li>
+                     </ul>
+                  </div>
+                  <button class="bg-coolGray-50 mobile-toggle block lg:hidden">
+                  <span class="bg-coolGray-600"></span>
+                  <span class="bg-coolGray-600"></span>
+                  <span class="bg-coolGray-600"></span>  
+                  </button> 
+               </nav>
+            </div>
+            <div id="popup-search" class="max-w-lg m-auto bg-white rounded shadow-lg zoom-anim-dialog mfp-hide p-10">
+               <form class="flex w-full max-w-sm mt-8">
+                  <div class="relative w-full flex items-center">
+                     <button class="absolute top-5 left-4" type="submit">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path d="M17 17L12.0962 12.0962M12.0962 12.0962C13.2725 10.9199 14 9.29493 14 7.5C14 3.91015 11.0899 1 7.5 1C3.91015 1 1 3.91015 1 7.5C1 11.0899 3.91015 14 7.5 14C9.29493 14 10.9199 13.2725 12.0962 12.0962Z" stroke="url(#paint3_linear)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                           <defs>
+                              <linearGradient id="paint3_linear" x1="1" y1="9" x2="17" y2="9" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                              </linearGradient>
+                           </defs>
+                        </svg>
+                     </button>
+                     <input class="w-full border bg-white border-coolGray-300 placeholder-coolGray-300 rounded transition duration-500 focus:outline-none focus:shadow-lg px-10 py-4" type="text" placeholder="Type to search">
+                  </div>
+               </form>
+            </div>
+            <div id="popup-modal" class="max-w-lg m-auto bg-white rounded shadow-lg zoom-anim-dialog mfp-hide p-10">
+               <h3 class="text-coolGray-900 font-bold text-center text-2xl my-6">Connect Wallet</h3>
+               <p class="text-coolGray-900 font-medium text-center mb-6">Scan OR code</p>
+               <img class="w-full md:w-72 m-auto mb-6" src="assets/images/QR-code-Transparent.png" alt="title">
+               <a href="#" class="flex justify-center items-center border border-teal-400 text-white font-medium rounded px-6 py-3 transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100">Download Now</a>
+            </div>
+         </header>
+         <!--  ====================== Hero Area =============================  -->
+         <section class="hero-area py-10 lg:py-28 relative">
+            <div class="hero-bg-right absolute -top-40 left-0 right-0 -z-10"><img class="w-full" src="assets/images/hero-bg-page.png" alt="title"></div>
+            <div class="absolute z-10 opacity-10 lg:opacity-100 top-0 bottom-0 right-0 left-0">
+               <span class="animate-1 absolute left-20 bottom-40">
+                  <svg width="101" height="75" viewBox="0 0 101 75" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 2.2146 0)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 21.4348 0)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 40.6553 0)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 59.8757 0)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 79.0962 0)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 98.3164 0)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 2.2146 17.5488)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 2.2146 35.0986)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 2.2146 52.6475)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 2.2146 70.1963)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 21.4348 17.5488)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 21.4348 35.0986)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 21.4348 52.6475)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 21.4348 70.1963)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 40.6553 17.5488)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 40.6553 35.0986)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 40.6553 52.6475)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 40.6553 70.1963)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 59.8757 17.5488)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 59.8757 35.0986)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 59.8757 52.6475)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 59.8757 70.1963)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 79.0962 17.5488)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 79.0962 35.0986)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 79.0962 52.6475)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 79.0962 70.1963)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 98.3164 17.5488)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 98.3164 35.0986)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 98.3164 52.6475)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 98.3164 70.1963)" fill="#14B8A6"/>
+                  </svg>
+               </span>
+               <span class="animate-2 absolute left-20 top-20">
+                  <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <ellipse cx="18.706" cy="18.5808" rx="18.706" ry="18.5808" fill="#CCFBF1"/>
+                  </svg>
+               </span>
+               <span class="animate-3 absolute left-52 top-16">
+                  <svg width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <ellipse cx="10.0674" cy="10" rx="10.0674" ry="10" fill="#FEF9C3"/>
+                  </svg>
+               </span>
+               <span class="animate-4 absolute right-1/3 top-10">
+                  <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <ellipse cx="18.706" cy="18.5808" rx="18.706" ry="18.5808" fill="#FEF9C3"/>
+                  </svg>
+               </span>
+               <span class="animate-5 absolute right-96 top-20">
+                  <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path fill-rule="evenodd" clip-rule="evenodd" d="M0.651129 19.1367C10.928 19.0878 19.2461 10.8072 19.2657 0.592236C19.2849 10.6462 27.3431 18.8262 37.3956 19.1283L37.3951 19.1451C27.5222 19.442 19.5732 27.3379 19.2744 37.1447C19.2686 37.1449 19.2628 37.1451 19.257 37.1453C18.9536 27.1781 10.7477 19.1847 0.651129 19.1367ZM0.46822 19.1367C0.311684 19.1359 0.155604 19.1333 0 19.1288C0.000156532 19.134 0.00031529 19.1393 0.000476273 19.1446C0.155922 19.1401 0.311844 19.1374 0.46822 19.1367ZM19.2738 0.000481984C19.2687 0.172956 19.266 0.34602 19.2657 0.519642C19.2653 0.345857 19.2626 0.172632 19.2575 0L19.2738 0.000481984Z" fill="#14B8A6"/>
+                  </svg>
+               </span>
+               <span class="animate-1 absolute left-96 top-40">
+                  <svg width="93" height="75" viewBox="0 0 93 75" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 2.03162 0)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 19.6641 0)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 37.2966 0)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 54.9293 0)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 72.5621 0)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 90.1945 0)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 2.03162 17.5488)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 2.03162 35.0986)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 2.03162 52.6475)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 2.03162 70.1963)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 19.6641 17.5488)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 19.6641 35.0986)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 19.6641 52.6475)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 19.6641 70.1963)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 37.2966 17.5488)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 37.2966 35.0986)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 37.2966 52.6475)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 37.2966 70.1963)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 54.9293 17.5488)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 54.9293 35.0986)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 54.9293 52.6475)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 54.9293 70.1963)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 72.5621 17.5488)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 72.5621 35.0986)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 72.5621 52.6475)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 72.5621 70.1963)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 90.1945 17.5488)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 90.1945 35.0986)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 90.1945 52.6475)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 90.1945 70.1963)" fill="#FACC15"/>
+                  </svg>
+               </span>
+               <span class="animate-2 absolute right-32 top-32">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <rect width="18" height="18" fill="#CCFBF1"/>
+                  </svg>
+               </span>
+            </div>
+            <div class="container relative z-20">
+               <div class="section-title">
+                  <h2 class="text-coolGray-900 leading-tight text-4xl lg:text-5xl font-bold mb-4">NFT Market – Big Benefits in Selling Tokly market</h2>
+               </div> 
+               <a href="#" class="inline-flex items-center text-lg text-teal-400 font-medium transition duration-500 hover:text-teal-300 mr-10 mb-4"><span class="mr-2"> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M14.062 13.2518L14.0623 13.2523C14.3663 13.9698 14.5464 14.724 14.6002 15.5H14.071C13.9531 13.9447 13.2903 12.4968 12.1767 11.3831C10.9433 10.1497 9.30254 9.46985 7.55784 9.46985C5.81314 9.46985 4.17241 10.1497 2.93896 11.3831C1.82533 12.4968 1.16254 13.9447 1.04463 15.5H0.51517C0.568427 14.7277 0.75002 13.9688 1.05324 13.2547L1.05348 13.2542C1.40823 12.4159 1.92196 11.6542 2.5663 11.0112L2.56718 11.0103C3.21503 10.3606 3.96887 9.8525 4.80948 9.49787L4.81295 9.4964L4.82141 9.49307C4.83157 9.48894 4.84605 9.48275 4.86287 9.47434L5.60029 9.10559L4.93244 8.62212C3.80446 7.80556 3.07291 6.48007 3.07291 4.98492C3.07291 2.5073 5.08021 0.5 7.55784 0.5C10.0355 0.5 12.0428 2.5073 12.0428 4.98492C12.0428 6.48016 11.3112 7.80539 10.1837 8.6198L9.51448 9.10316L10.2528 9.47234C10.2696 9.48075 10.2841 9.48693 10.2943 9.49106L10.3029 9.49446L10.3057 9.49564C11.144 9.85039 11.9057 10.3641 12.5486 11.0085L12.5497 11.0095C13.1944 11.6518 13.7081 12.4133 14.062 13.2518ZM14.0879 15.8319L14.0878 15.8303L14.0879 15.8319ZM0.499902 15.8477L0.499957 15.8448L0.499902 15.8477ZM10.3129 9.49832C10.3142 9.49879 10.3136 9.49857 10.3128 9.49825L10.3129 9.49832ZM4.76006 7.7827C5.507 8.52963 6.50248 8.94221 7.55784 8.94221C8.6132 8.94221 9.60868 8.52963 10.3556 7.7827C11.1025 7.03576 11.5151 6.04029 11.5151 4.98492C11.5151 3.92956 11.1025 2.93409 10.3556 2.18715C9.60868 1.44021 8.6132 1.02764 7.55784 1.02764C6.50248 1.02764 5.507 1.44021 4.76006 2.18715C4.01313 2.93409 3.60055 3.92956 3.60055 4.98492C3.60055 6.04029 4.01313 7.03576 4.76006 7.7827Z" fill="#6B7280" stroke="#6B7280"/>
+                     </svg></span> Jhon Doe                    
+                  </a> 
+               <p class="inline-flex items-center text-lg text-coolGray-600 font-medium transition duration-500 hover:text-teal-300 mb-4">
+                   <span class="mr-2"><svg width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M1.11719 8.11111H17.7098M4.08015 1V4.55556M7.63571 1V4.55556M11.1913 1V4.55556M14.7468 1V4.55556M1.11719 2.77778V17H17.7098V2.77778H1.11719Z" stroke="#6B7280" stroke-linecap="round" stroke-linejoin="round"/>
+                     </svg></span> September 13, 2021                    
+                  </p> 
+               <div class="social-share flex items-center">
+                    <span class="text-coolGray-900 font-bold text-sm mr-2">SHARE</span>
+                    <a class="flex items-center justify-center w-8 h-8 bg-orange-500 rounded-lg transition-all duration-500 hover:bg-teal-400 mr-2" href="https://www.themeix.com">
+                      <svg width="14" height="14" viewBox="0 0 6 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5.74819 0.752873C5.74819 0.686591 5.72186 0.623023 5.67499 0.576155C5.62813 0.529286 5.56456 0.502955 5.49828 0.502955H4.24869C3.61945 0.471611 3.00339 0.69059 2.53511 1.11205C2.06683 1.5335 1.78439 2.12317 1.74951 2.75222V4.10177H0.499918C0.433636 4.10177 0.370068 4.1281 0.323199 4.17497C0.276331 4.22184 0.25 4.28541 0.25 4.35169V5.65126C0.25 5.71755 0.276331 5.78111 0.323199 5.82798C0.370068 5.87485 0.433636 5.90118 0.499918 5.90118H1.74951V9.25008C1.74951 9.31636 1.77584 9.37993 1.82271 9.4268C1.86958 9.47367 1.93314 9.5 1.99943 9.5H3.49893C3.56521 9.5 3.62878 9.47367 3.67565 9.4268C3.72252 9.37993 3.74885 9.31636 3.74885 9.25008V5.90118H5.05842C5.114 5.90198 5.16825 5.88423 5.21261 5.85073C5.25697 5.81724 5.28889 5.76992 5.30334 5.71624L5.66322 4.41667C5.67317 4.37974 5.6745 4.34103 5.66713 4.3035C5.65976 4.26598 5.64387 4.23065 5.62069 4.20023C5.59752 4.16981 5.56767 4.14511 5.53345 4.12804C5.49922 4.11098 5.46154 4.10199 5.4233 4.10177H3.74885V2.75222C3.76128 2.6285 3.81938 2.51385 3.91181 2.43067C4.00423 2.34749 4.12434 2.30174 4.24869 2.30236H5.49828C5.56456 2.30236 5.62813 2.27603 5.67499 2.22916C5.72186 2.1823 5.74819 2.11873 5.74819 2.05245V0.752873Z" fill="white"/>
+                        </svg>                        
+                    </a>
+                    <a class="flex items-center justify-center w-8 h-8 bg-blue-500 rounded-lg transition-all duration-500 hover:bg-teal-400 mr-2" href="https://www.themeix.com">
+                      <svg width="14" height="14" viewBox="0 0 8 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3.37824 6.45222C3.14155 7.69149 2.8531 8.87946 1.99767 9.5C1.73398 7.62714 2.38511 6.22092 2.68796 4.72785C2.17182 3.85937 2.75005 2.11251 3.83768 2.54315C5.1764 3.07234 2.67851 5.77048 4.35517 6.10797C6.10608 6.45942 6.82067 3.07054 5.73484 1.96851C4.16662 0.376445 1.16924 1.93116 1.53823 4.21036C1.62778 4.76745 2.20332 4.9362 1.76818 5.70523C0.764248 5.48294 0.464555 4.69095 0.503254 3.63528C0.565353 1.90731 2.05527 0.698188 3.55014 0.530342C5.44055 0.318396 7.21486 1.22468 7.4601 3.00259C7.73595 5.01 6.60692 7.18435 4.58511 7.02775C4.03703 6.985 3.80753 6.71321 3.37824 6.45222Z" fill="white"/>
+                        </svg>                                               
+                    </a>
+                    <a class="flex items-center justify-center w-8 h-8 bg-lightBlue-900 rounded-lg transition-all duration-500 hover:bg-teal-400 mr-2" href="https://www.themeix.com">
+                      <svg width="14" height="14" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2.51472 9.5H0.648822V3.49121H2.51472V9.5ZM1.58064 2.67157C0.984072 2.67157 0.5 2.17721 0.5 1.58064C0.5 1.29404 0.613853 1.01917 0.816513 0.816513C1.01917 0.613853 1.29404 0.5 1.58064 0.5C1.86725 0.5 2.14211 0.613853 2.34477 0.816513C2.54743 1.01917 2.66129 1.29404 2.66129 1.58064C2.66129 2.17721 2.17722 2.67157 1.58064 2.67157ZM7.63636 9.5V6.575C7.63636 5.87782 7.62222 4.98393 6.66629 4.98393C5.69622 4.98393 5.5474 5.74121 5.5474 6.52486V9.5H3.68343V3.49121H5.47282V4.31086H5.49886C5.74797 3.83868 6.35643 3.34046 7.26415 3.34046C9.15254 3.34046 9.49968 4.58407 9.49968 6.19925V9.5H7.63636Z" fill="white"/>
+                        </svg>                                             
+                    </a>
+                    <a class="flex items-center justify-center w-8 h-8 bg-lightBlue-500 rounded-lg transition-all duration-500 hover:bg-teal-400 mr-2" href="https://www.themeix.com">
+                      <svg width="14" height="14" viewBox="0 0 12 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M11.5358 1.56756C11.1287 1.74797 10.6913 1.86986 10.2316 1.92496C10.706 1.64109 11.0609 1.19431 11.2301 0.66798C10.7844 0.932731 10.2966 1.11909 9.78785 1.21895C9.44576 0.853682 8.99264 0.61158 8.49885 0.530226C8.00506 0.448873 7.49823 0.532819 7.05704 0.769032C6.61585 1.00525 6.26498 1.38051 6.05892 1.83656C5.85286 2.29262 5.80313 2.80394 5.91745 3.29116C5.0143 3.24581 4.13077 3.01107 3.32422 2.60216C2.51766 2.19326 1.8061 1.61933 1.23571 0.917621C1.04068 1.25405 0.928532 1.64411 0.928532 2.05953C0.928314 2.4335 1.02041 2.80175 1.19664 3.13159C1.37288 3.46143 1.6278 3.74268 1.9388 3.95037C1.57812 3.93889 1.22541 3.84143 0.910004 3.66611V3.69536C0.909968 4.21987 1.0914 4.72824 1.42351 5.13421C1.75563 5.54017 2.21797 5.81874 2.73209 5.92263C2.3975 6.01318 2.04672 6.02651 1.70622 5.96163C1.85128 6.41294 2.13383 6.8076 2.51432 7.09034C2.89481 7.37309 3.3542 7.52978 3.82817 7.53846C3.02358 8.17008 2.02992 8.51269 1.00703 8.51118C0.825838 8.51123 0.644798 8.50065 0.464844 8.47949C1.50313 9.14707 2.71178 9.50137 3.94616 9.5C8.12472 9.5 10.409 6.03916 10.409 3.03762C10.409 2.9401 10.4066 2.84161 10.4022 2.74409C10.8465 2.42277 11.2301 2.02486 11.5349 1.56903L11.5358 1.56756Z" fill="white"/>
+                        </svg>                                              
+                    </a>
+               </div> 
+            </div> 
+         </section> 
+         <!--  ====================== Product Area =============================  -->
+         <section class="product-area relative">
+            <div class="container">
+               <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                   <div class="lg:col-span-7 xl:col-span-8">
+                        <img class="w-full rounded mb-14" src="assets/images/blog/12.jpg" alt="title">
+                        <div class="entry-content typofix">
+                           <p>And its distance, scale was and I of mellower great. Recently the contracting those what in however, chair. For to is except notice to he first were to a its wonder progress voices my day she were positives that the operations or way and her that them. Good you interesting.Then service, <a href="#">gleaning many repeat because of mars as his he'd you business versus it the have move quarter cold a than ess</a> ential check up in at meticulous be the we day odd them merit around it's get harmonics. Pink the have such to picture his of king's bright the funds various his in concept sides and the seal to the bulk; To else. Travelling, approached his understanding hologram a king's coast by slogging to the transformed room. May help family as a there to human employed a produce me. The follow that considerations, a really have researches how gone.</p>
+                           <blockquote>The medium of podcasting and the personal nature of it, the relationship you build with your listen and the relationship they have with you—they could be just sitting there, chuckling and listening…there’s nothing like that.</blockquote>
+                           <p>Case he a may of the found for the it sinking a is self-interest. They the necessary to of been the there to by he though, attribute instead, posts, of price strained of create to embarrassed trade, lift calculus to have let room sofas was belly, at and title make music. Literature sentences my behind goodness. Initial thousand personalities nearby best select because can before could it the enormity</p>
+                           <h3>NFT Market – A Compact Trike with the Big Benefits</h3>
+                           <p>Assets named receive make continued would appearance, this he there understand were the passion her by in our such, yourself big didn't best pointing necessary it he bed throughout. It why than raised as of for and founding not on bad the first me refinement is it day of go. Duck the seal to lively. Publication at the of accustomed. Self-interest, duck thousand canvassing are them. </p>
+                           <h3>Watch the video to know how it’s working</h3>
+                           <p>Was not by expected hearing. Events were his little the in company even they the tend thousands our that have clarinet were dedicated side this into one have determined from solitary had better the concept phase gradually packed you his not, more employed or the if different and furnished subjective tones the candidates, a field customary remedies. As sad. Volumes if up secure heard it surprise endeavours, however friends of road, with right play. Wild have near of groundtem, of appearance, ever arrives for all but we though page to was vanished to schemes himself are officers its phase negatives.</p> 
+                           <div class="relative mb-4"><img class="w-full rounded" src="assets/images/blog/13.jpg" alt="title">
+                              <a href="http://www.youtube.com/watch?v=0O2aH4XLbto" class="popup-video absolute w-16 h-16 top-0 left-0 right-0 bottom-0 m-auto z-20"><svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <circle cx="30" cy="30" r="29.5" stroke="white"/>
+                                 <path d="M23.5 23.9339L23.5 23.9343L23.5 36.0657V36.0661C23.4998 36.3137 23.567 36.558 23.6961 36.7748C23.8254 36.9918 24.0127 37.1743 24.2411 37.3024C24.4696 37.4305 24.7302 37.4991 24.9968 37.5C25.2633 37.5009 25.5245 37.4342 25.754 37.3076L36.7503 31.2401C36.7503 31.2401 36.7504 31.2401 36.7504 31.2401C36.981 31.1127 37.1704 30.93 37.3012 30.7123C37.4319 30.4947 37.5 30.249 37.5 30C37.5 29.751 37.4319 29.5053 37.3012 29.2877C37.1704 29.07 36.981 28.8873 36.7504 28.7599L23.5 23.9339ZM23.5 23.9339C23.4998 23.6863 23.567 23.442 23.6961 23.2252C23.8254 23.0082 24.0127 22.8257 24.2411 22.6976C24.4696 22.5695 24.7302 22.5009 24.9968 22.5C25.2633 22.4991 25.5244 22.5658 25.7539 22.6923C25.7539 22.6923 25.7539 22.6924 25.754 22.6924L36.7503 28.7599L23.5 23.9339Z" fill="white" stroke="white"/>
+                                 </svg>
+                                 </a>
+                           </div>
+                           <h3>Here following the list of studio podcast checklist :</h3>
+                           <p>Designer; Could in which only versus in, officers are was appeared the collection fresh table its around big countries geared to nice equally but free in without. Any it's her from poverty being because curiously, tone was appeared the both to gm dragged in up can and on their know.</p>
+                        </div>
+                        <div class="entry-footer flex flex-wrap lg:flex-nowrap items-center justify-between border-b border-t border-gray pt-4 pb-2 mb-8 lg:mb-14">
+                           <div class="flex flex-wrap items-center">
+                              <h4 class="font-heebo text-black font-bold mr-2 mb-2">Tags:</h4>
+                              <a href="item-details.html" class="btn-style-1 inline-flex items-center justify-center border border-teal-400 text-teal-400 text-sm font-medium rounded transition-all duration-500 hover:text-white px-4 py-2 mb-2 mr-2">Auction</a>
+                              <a href="item-details.html" class="btn-style-1 inline-flex items-center justify-center border border-teal-400 text-teal-400 text-sm font-medium rounded transition-all duration-500 hover:text-white px-4 py-2 mb-2 mr-2">Creator</a>
+                              <a href="item-details.html" class="btn-style-1 inline-flex items-center justify-center border border-teal-400 text-teal-400 text-sm font-medium rounded transition-all duration-500 hover:text-white px-4 py-2 mb-2 mr-2">Marketplace</a>
+                           </div>
+                           <div class="social-share flex items-center"> 
+                              <a class="btn-style-1 w-8 h-8 inline-flex items-center justify-center border border-teal-400 text-teal-400 text-sm font-medium rounded-full transition-all duration-500 hover:text-white p-2 mb-2 mr-2" href="https://www.facebook.com/" target="_blank"><svg width="14" height="14" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M4.93142 6.03514H4.43142V6.53514V11.5H3.22307V6.53114V6.03114H2.72307H1.38745V4.89147H2.71907H3.21907V4.39147V2.82122C3.21907 2.01189 3.46458 1.44562 3.83338 1.08172C4.20383 0.71618 4.75416 0.500113 5.4675 0.500117L5.46945 0.500109C5.8509 0.498624 6.23219 0.512304 6.61243 0.541103V1.49243H5.98959C5.47933 1.49243 5.03611 1.61362 4.74552 1.95917C4.47127 2.2853 4.43142 2.70216 4.43142 3.03259V4.39547V4.89547H4.93142H6.48096L6.335 6.03514H4.93142Z" fill="#02AAB0" stroke="#02AAB0"></path>
+                              </svg></a>
+                              <a class="btn-style-1 w-8 h-8 inline-flex items-center justify-center border border-teal-400 text-teal-400 text-sm font-medium rounded-full transition-all duration-500 hover:text-white p-2 mb-2 mr-2" href="https://www.facebook.com/" target="_blank"><svg width="14" height="14" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M3.64238 7.23017C3.28166 7.15728 2.94006 7.01989 2.63281 6.82721C2.92752 6.85187 3.22498 6.82514 3.51176 6.74753L3.64238 7.23017ZM3.64238 7.23017C3.37584 7.3023 3.10158 7.33769 2.82715 7.33604C2.8554 7.40319 2.88649 7.46897 2.92029 7.5332M3.64238 7.23017L3.54334 7.72026C3.32908 7.67697 3.12061 7.61414 2.92029 7.5332M2.92029 7.5332C2.76494 7.47044 2.61448 7.39678 2.47002 7.31289C2.40465 7.30478 2.33946 7.29454 2.27456 7.28218C2.33475 7.46948 2.41272 7.64946 2.50685 7.8199C2.70469 7.83886 2.90357 7.84115 3.1014 7.82686C3.03449 7.73332 2.97396 7.63521 2.92029 7.5332ZM1.82208 4.99571C2.06566 5.05697 2.31595 5.09219 2.56875 5.10024L4.31657 5.15585L2.86234 4.18468C2.51611 3.95347 2.23231 3.64037 2.03612 3.27316C1.83992 2.90596 1.73739 2.496 1.73764 2.07967V2.07938C1.73764 1.87564 1.76181 1.67748 1.80742 1.48748C2.50352 2.20088 3.31345 2.79645 4.20579 3.24884C5.34372 3.82575 6.59024 4.15694 7.86445 4.22092L8.52809 4.25424L8.3763 3.60733C8.24903 3.06492 8.3044 2.49568 8.5338 1.98796C8.7632 1.48025 9.15381 1.06248 9.64498 0.799508C10.1361 0.536537 10.7004 0.443082 11.2501 0.533651C11.7998 0.62422 12.3043 0.893746 12.6851 1.30038L12.8745 1.5026L13.1464 1.44923C13.2869 1.42164 13.4264 1.38947 13.5645 1.35281C13.5066 1.39455 13.4467 1.43396 13.3849 1.47089L13.7012 2.3964C13.7505 2.39048 13.7996 2.38404 13.8486 2.37706C13.7601 2.4497 13.6692 2.5197 13.5762 2.58697L13.3576 2.74507L13.3697 3.0146C13.3753 3.13792 13.3783 3.2617 13.3783 3.38349C13.3783 7.17054 10.499 11.5 5.26114 11.5H5.26059C4.35709 11.501 3.46459 11.3502 2.61903 11.0583C3.63236 10.8592 4.5908 10.423 5.41256 9.77791L1.82208 4.99571Z" fill="#02AAB0" stroke="#02AAB0"></path>
+                              </svg></a>
+                              <a class="btn-style-1 w-8 h-8 inline-flex items-center justify-center border border-teal-400 text-teal-400 text-sm font-medium rounded-full transition-all duration-500 hover:text-white p-2 mb-2 mr-2" href="https://www.facebook.com/" target="_blank"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M9.75002 0.781019L9.75003 0.781004C9.42416 0.654845 9.04184 0.562231 8.4505 0.535489C7.82246 0.507088 7.62724 0.5 6 0.5C4.37242 0.5 4.17752 0.506553 3.54942 0.535468L9.75002 0.781019ZM9.75002 0.781019L9.7538 0.782444M9.75002 0.781019L9.7538 0.782444M9.7538 0.782444C10.086 0.907981 10.3873 1.10418 10.6364 1.35781L10.6363 1.35787M9.7538 0.782444L10.6363 1.35787M10.6363 1.35787L10.6431 1.3645M10.6363 1.35787L10.6431 1.3645M10.6431 1.3645C10.8963 1.61275 11.0917 1.91308 11.2167 2.24544L11.2167 2.24545M10.6431 1.3645L11.2167 2.24545M11.2167 2.24545L11.2187 2.25055M11.2167 2.24545L11.2187 2.25055M11.2187 2.25055C11.3451 2.5758 11.4372 2.95793 11.4645 3.54877L11.2187 2.25055ZM11.2186 9.74889L11.2187 9.74891C11.3452 9.42336 11.4378 9.04128 11.4645 8.45107C11.4645 8.45105 11.4645 8.45103 11.4645 8.45101L11.964 8.47364C11.9929 7.83382 12 7.62982 12 6L11.2186 9.74889ZM11.2186 9.74889L11.2167 9.75403M11.2186 9.74889L11.2167 9.75403M11.2167 9.75403C11.0917 10.0864 10.8958 10.3876 10.6426 10.6365L10.6425 10.6365M11.2167 9.75403L10.6425 10.6365M10.6425 10.6365L10.6364 10.6427M10.6425 10.6365L10.6364 10.6427M10.6364 10.6427C10.3875 10.8961 10.0865 11.0917 9.75435 11.2168L9.75434 11.2168M10.6364 10.6427L9.75434 11.2168M9.75434 11.2168L9.74945 11.2187M9.75434 11.2168L9.74945 11.2187M9.74945 11.2187C9.42419 11.3451 9.04206 11.4373 8.45121 11.4645L9.74945 11.2187ZM2.25111 11.2186L2.2511 11.2187C2.57664 11.3452 2.95872 11.4378 3.54893 11.4645C3.54895 11.4645 3.54897 11.4645 3.54899 11.4645L3.52636 11.964C4.16618 11.9929 4.37018 12 6 12L2.25111 11.2186ZM2.25111 11.2186L2.24598 11.2167M2.25111 11.2186L2.24598 11.2167M2.24598 11.2167C1.91359 11.0917 1.61242 10.8958 1.36346 10.6426L1.36351 10.6425M2.24598 11.2167L1.36351 10.6425M1.36351 10.6425L1.35717 10.6363M1.36351 10.6425L1.35717 10.6363M1.35717 10.6363C1.10381 10.3876 0.907754 10.0866 0.782659 9.75436L0.782679 9.75436M1.35717 10.6363L0.782679 9.75436M0.782679 9.75436L0.781004 9.75003M0.782679 9.75436L0.781004 9.75003M0.781004 9.75003C0.65494 9.4244 0.562749 9.04203 0.535473 8.45123L0.781004 9.75003ZM0.781022 2.24998L0.781004 2.24997C0.654845 2.57584 0.562231 2.95816 0.535489 3.5495C0.507088 4.17754 0.5 4.37276 0.5 6C0.5 7.62698 0.506552 7.82193 0.535468 8.45113L0.781022 2.24998ZM0.781022 2.24998L0.782576 2.24586M0.781022 2.24998L0.782576 2.24586M0.782576 2.24586C0.907874 1.91354 1.10411 1.61254 1.35762 1.36381L1.35769 1.36388M0.782576 2.24586L1.35769 1.36388M1.35769 1.36388L1.36433 1.35711M1.35769 1.36388L1.36433 1.35711M1.36433 1.35711C1.61289 1.10381 1.9137 0.907757 2.24578 0.782604L2.24579 0.782623M1.36433 1.35711L2.24579 0.782623M2.24579 0.782623L2.24997 0.781004M2.24579 0.782623L2.24997 0.781004M2.24997 0.781004C2.57554 0.654963 2.95845 0.562748 3.54936 0.535471L2.24997 0.781004ZM2.27947 0.856879L2.27975 0.85677C2.54138 0.754949 2.91234 0.645761 3.55265 0.616521C4.19701 0.58708 4.39593 0.581091 6 0.581091C7.60407 0.581091 7.80301 0.58708 8.44735 0.616521C9.08437 0.645611 9.4548 0.75383 9.71621 0.8552C10.044 0.976823 10.3407 1.16971 10.5848 1.41993C10.8438 1.67947 11.01 1.93813 11.1431 2.27947L11.1432 2.27975C11.2451 2.54138 11.3542 2.91234 11.3835 3.55263C11.4129 4.197 11.4189 4.39593 11.4189 6C11.4189 7.60407 11.4129 7.803 11.3835 8.44736C11.3544 9.08441 11.2462 9.45485 11.1448 9.71627C11.0233 10.0435 10.8305 10.3406 10.5801 10.5849C10.3205 10.8438 10.0619 11.01 9.72053 11.1431L9.72025 11.1432C9.45862 11.2451 9.08766 11.3542 8.44737 11.3835C7.80301 11.4129 7.60462 11.4189 6 11.4189C4.39538 11.4189 4.19699 11.4129 3.55264 11.3835C2.91564 11.3544 2.54521 11.2462 2.2838 11.1448C1.95764 11.0238 1.66135 10.8317 1.41752 10.5825C1.1683 10.3387 0.976262 10.0424 0.855209 9.71623C0.753836 9.45482 0.645612 9.08439 0.616521 8.44735C0.58708 7.80301 0.581091 7.60407 0.581091 6C0.581091 4.39594 0.58708 4.197 0.616521 3.55265L2.27947 0.856879ZM2.27947 0.856879C1.93814 0.989953 1.67947 1.15617 1.41993 1.41515M2.27947 0.856879L1.41993 1.41515M9.93507 3.13853L9.47743 2.93713C9.48978 2.90906 9.49638 2.8788 9.49683 2.84812C9.49727 2.81746 9.49156 2.78701 9.48003 2.75859C9.4685 2.73017 9.45139 2.70435 9.4297 2.68266M9.93507 3.13853L9.4297 2.68266M9.93507 3.13853L9.47743 2.93714C9.46507 2.96521 9.44721 2.99052 9.4249 3.01156M9.93507 3.13853L9.4249 3.01156M9.4297 2.68266C9.40801 2.66098 9.38219 2.64386 9.35377 2.63233L9.54174 2.16901M9.4297 2.68266L9.54174 2.16901M9.54174 2.16901L9.35377 2.63233M9.54174 2.16901L9.35377 2.63233M1.41993 1.41515C1.16969 1.65932 0.976801 1.95602 0.855193 2.28381C0.753825 2.54522 0.645611 2.91564 0.616521 3.55263L1.41993 1.41515ZM6.72668 8.39627C6.17219 8.56393 5.5767 8.53393 5.04187 8.3114C4.70032 8.16973 4.39442 7.95412 4.14618 7.68007C3.89788 7.40595 3.71345 7.08019 3.60616 6.72624C3.49887 6.37228 3.47139 5.99895 3.5257 5.6331C3.58001 5.26725 3.71477 4.918 3.92026 4.61048C4.12575 4.30297 4.39687 4.04484 4.71409 3.85468C5.03132 3.66451 5.38676 3.54705 5.75483 3.51075C6.1229 3.47445 6.49444 3.5202 6.8427 3.64472C7.19095 3.76924 7.50726 3.96942 7.76886 4.23084L6.72668 8.39627ZM6.72668 8.39627C7.2813 8.22856 7.7605 7.87351 8.08242 7.39175M6.72668 8.39627L8.08242 7.39175M8.08242 7.39175C8.40435 6.90999 8.54903 6.3314 8.49176 5.75482M8.08242 7.39175L8.49176 5.75482M8.49176 5.75482C8.43451 5.17846 8.17902 4.63984 7.7689 4.23088L8.49176 5.75482ZM9.4249 3.01156C9.38151 3.05249 9.32388 3.0749 9.26424 3.07403C9.20459 3.07316 9.14764 3.04909 9.10546 3.00691C9.06328 2.96473 9.0392 2.90777 9.03833 2.84813C9.03746 2.78848 9.05987 2.73085 9.1008 2.68746L8.73709 2.34436M9.4249 3.01156L8.73709 2.34436M8.73709 2.34436L9.1008 2.68746C9.12185 2.66515 9.14715 2.64729 9.17523 2.63494L8.97383 2.17729L9.17523 2.63493C9.2033 2.62258 9.23357 2.61598 9.26424 2.61554C9.2949 2.61509 9.32535 2.6208 9.35377 2.63233M8.73709 2.34436L9.35377 2.63233M4.17283 4.17283C4.41277 3.93288 4.69763 3.74254 5.01114 3.61268C5.32465 3.48282 5.66066 3.41599 6 3.41599C6.33934 3.41599 6.67535 3.48282 6.98886 3.61268C7.30237 3.74254 7.58723 3.93288 7.82717 4.17283C8.06712 4.41277 8.25746 4.69763 8.38732 5.01114C8.51718 5.32465 8.58401 5.66066 8.58401 6C8.58401 6.33934 8.51718 6.67535 8.38732 6.98886C8.25746 7.30237 8.06712 7.58723 7.82717 7.82717C7.34258 8.31177 6.68532 8.58401 6 8.58401C5.31468 8.58401 4.65742 8.31177 4.17283 7.82717C3.68823 7.34258 3.41599 6.68532 3.41599 6C3.41599 5.31468 3.68823 4.65742 4.17283 4.17283Z" fill="none" stroke="#02AAB0"></path>
+                              </svg></a>
+                              <a class="btn-style-1 w-8 h-8 inline-flex items-center justify-center border border-teal-400 text-teal-400 text-sm font-medium rounded-full transition-all duration-500 hover:text-white p-2 mb-2" href="https://www.facebook.com/" target="_blank"><svg width="14" height="14" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M2.51472 9.5H0.648822V3.49121H2.51472V9.5ZM1.58064 2.67157C0.984072 2.67157 0.5 2.17721 0.5 1.58064C0.5 1.29404 0.613853 1.01917 0.816513 0.816513C1.01917 0.613853 1.29404 0.5 1.58064 0.5C1.86725 0.5 2.14211 0.613853 2.34477 0.816513C2.54743 1.01917 2.66129 1.29404 2.66129 1.58064C2.66129 2.17721 2.17722 2.67157 1.58064 2.67157ZM7.63636 9.5V6.575C7.63636 5.87782 7.62222 4.98393 6.66629 4.98393C5.69622 4.98393 5.5474 5.74121 5.5474 6.52486V9.5H3.68343V3.49121H5.47282V4.31086H5.49886C5.74797 3.83868 6.35643 3.34046 7.26415 3.34046C9.15254 3.34046 9.49968 4.58407 9.49968 6.19925V9.5H7.63636Z" fill="#02AAB0"/>
+                                 </svg>
+                                 </a> 
+                           </div>
+                        </div>
+                        <div class="entry-author bg-white rounded shadow-sm border border-coolGray-300 transition duration-500 hover:shadow-lg lg:flex justify-between p-6 lg:px-8 lg:py-10 mb-8 lg:mb-14">
+                           <div class="author-image flex-shrink-0">
+                              <img class="w-full w-16 h-16 m-auto lg:w-28 lg:h-28 object-cover rounded-full mb-4" src="assets/images/author/3.jpg" alt="title">
+                              <div class="flex items-center justify-center">
+                                 <a href="https://www.facebook.com/" class="btn-style-3 w-6 h-6 inline-flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-sm transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100 mr-2"><svg width="12" height="12" viewBox="0 0 12 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11.5358 1.56756C11.1287 1.74797 10.6913 1.86986 10.2316 1.92496C10.706 1.64109 11.0609 1.19431 11.2301 0.66798C10.7844 0.932731 10.2966 1.11909 9.78785 1.21895C9.44576 0.853682 8.99264 0.61158 8.49885 0.530226C8.00506 0.448873 7.49823 0.532819 7.05704 0.769032C6.61585 1.00525 6.26498 1.38051 6.05892 1.83656C5.85286 2.29262 5.80313 2.80394 5.91745 3.29116C5.0143 3.24581 4.13077 3.01107 3.32422 2.60216C2.51766 2.19326 1.8061 1.61933 1.23571 0.917621C1.04068 1.25405 0.928532 1.64411 0.928532 2.05953C0.928314 2.4335 1.02041 2.80175 1.19664 3.13159C1.37288 3.46143 1.6278 3.74268 1.9388 3.95037C1.57812 3.93889 1.22541 3.84143 0.910004 3.66611V3.69536C0.909968 4.21987 1.0914 4.72824 1.42351 5.13421C1.75563 5.54017 2.21797 5.81874 2.73209 5.92263C2.3975 6.01318 2.04672 6.02651 1.70622 5.96163C1.85128 6.41294 2.13383 6.8076 2.51432 7.09034C2.89481 7.37309 3.3542 7.52978 3.82817 7.53846C3.02358 8.17008 2.02992 8.51269 1.00703 8.51118C0.825838 8.51123 0.644798 8.50065 0.464844 8.47949C1.50313 9.14707 2.71178 9.50137 3.94616 9.5C8.12472 9.5 10.409 6.03916 10.409 3.03762C10.409 2.9401 10.4066 2.84161 10.4022 2.74409C10.8465 2.42277 11.2301 2.02486 11.5349 1.56903L11.5358 1.56756Z" fill="white"/>
+                                    </svg>                                    
+                                    </a>
+                                 <a href="https://www.facebook.com/" class="btn-style-3 w-6 h-6 inline-flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-sm transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100 mr-2"><svg width="12" height="12" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M2.51472 9.5H0.648822V3.49121H2.51472V9.5ZM1.58064 2.67157C0.984072 2.67157 0.5 2.17721 0.5 1.58064C0.5 1.29404 0.613853 1.01917 0.816513 0.816513C1.01917 0.613853 1.29404 0.5 1.58064 0.5C1.86725 0.5 2.14211 0.613853 2.34477 0.816513C2.54743 1.01917 2.66129 1.29404 2.66129 1.58064C2.66129 2.17721 2.17722 2.67157 1.58064 2.67157ZM7.63636 9.5V6.575C7.63636 5.87782 7.62222 4.98393 6.66629 4.98393C5.69622 4.98393 5.5474 5.74121 5.5474 6.52486V9.5H3.68343V3.49121H5.47282V4.31086H5.49886C5.74797 3.83868 6.35643 3.34046 7.26415 3.34046C9.15254 3.34046 9.49968 4.58407 9.49968 6.19925V9.5H7.63636Z" fill="white"/>
+                                    </svg>                                    
+                                    </a>
+                                 <a href="https://www.facebook.com/" class="btn-style-3 w-6 h-6 inline-flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-sm transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100 mr-2"><svg width="12" height="12" viewBox="0 0 12 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11.2444 2.58042C11.1984 3.59386 10.4844 4.98027 9.10449 6.74167C7.67808 8.58055 6.46965 9.5 5.48071 9.5C4.86825 9.5 4.35078 8.93903 3.92781 7.8206C3.64582 6.79316 3.36434 5.76573 3.07936 4.74079C2.76588 3.62236 2.4294 3.06139 2.06692 3.06139C1.98943 3.06139 1.71344 3.22638 1.24447 3.55136L0.75 2.9189C1.26747 2.46593 1.77994 2.01645 2.28291 1.56398C2.97287 0.971516 3.49383 0.661535 3.83881 0.630036C4.65526 0.553541 5.15873 1.10551 5.34872 2.29244C5.55271 3.57036 5.6937 4.36731 5.7742 4.67729C6.01018 5.73923 6.26917 6.26869 6.55065 6.26869C6.76914 6.26869 7.10012 5.92472 7.54009 5.23576C7.98006 4.5468 8.21555 4.02333 8.24755 3.66435C8.31054 3.06939 8.07506 2.77341 7.54009 2.77341C7.2901 2.77341 7.03112 2.8304 6.76364 2.9444C7.2786 1.268 8.26455 0.453547 9.71996 0.502044C10.7984 0.530542 11.3074 1.2255 11.2444 2.58042Z" fill="white"/>
+                                    </svg>                                    
+                                    </a>
+                                 <a href="https://www.facebook.com/" class="btn-style-3 w-6 h-6 inline-flex justify-center items-center border border-teal-400 text-white text-sm font-medium rounded-sm transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100"><svg width="12" height="12" viewBox="0 0 12 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 2C0 1.60218 0.158035 1.22064 0.43934 0.93934C0.720644 0.658035 1.10218 0.5 1.5 0.5H10.5C10.8978 0.5 11.2794 0.658035 11.5607 0.93934C11.842 1.22064 12 1.60218 12 2V8C12 8.39782 11.842 8.77936 11.5607 9.06066C11.2794 9.34196 10.8978 9.5 10.5 9.5H1.5C1.10218 9.5 0.720644 9.34196 0.43934 9.06066C0.158035 8.77936 0 8.39782 0 8V2ZM1.5 1.25C1.30109 1.25 1.11032 1.32902 0.96967 1.46967C0.829018 1.61032 0.75 1.80109 0.75 2V2.16275L6 5.31275L11.25 2.16275V2C11.25 1.80109 11.171 1.61032 11.0303 1.46967C10.8897 1.32902 10.6989 1.25 10.5 1.25H1.5ZM11.25 3.03725L7.6815 5.1785L11.25 7.3355V3.03725ZM11.2245 8.19575L6.95325 5.615L6 6.18725L5.046 5.615L0.7755 8.195C0.818398 8.35432 0.912636 8.49505 1.04362 8.59538C1.1746 8.69572 1.33501 8.75006 1.5 8.75H10.5C10.6649 8.75011 10.8252 8.69587 10.9562 8.59568C11.0872 8.49549 11.1815 8.35493 11.2245 8.19575ZM0.75 7.3355L4.3185 5.1785L0.75 3.03725V7.3355Z" fill="white"/>
+                                    </svg>
+                                    </a>
+                              </div>
+                           </div>
+                           <div class="author-content text-center lg:text-left pt-4 lg:pt-0 lg:pl-10">
+                              <h4 class="author-title text-coolGray-900 text-xl text-teal-400 font-medium transition duration-500 hover:text-teal-300"><a href="creator-published.html">About Jhon Doe</a></h4>
+                              <p class="author-excerpt text-coolGray-600 leading-7 font-normal mt-2">Been as big couldn't teacher's replied affects especially evaluate best at the retired, have be circumstances. Client intended multitude
+                                 Separated both they or a into at be but improve small indication instruments, and weary the lack time trying. Phase absolutely is values, life And assumed one in for conduct, gave of and the history by frequency; Emerged. </p>
+                           </div>
+                        </div>
+                        <h3 class="text-3xl text-coolGray-900 font-bold mb-6 lg:mb-10">4 Comments</h3>
+                        <div class="mb-8 lg:mb-14">
+                        <div class="entry-comment bg-white rounded shadow-sm border border-coolGray-300 transition duration-500 hover:shadow-lg p-6 mb-6">
+                           <div class="flex items-center justify-between mb-6">
+                              <div class="flex items-center mt-2">
+                                 <img class="border-2 border-white w-8 h-8 object-cover rounded-lg" src="assets/images/author/4.jpg" alt="title">
+                                 <div class="ml-2">
+                                    <h6 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="creator-published.html">Jacob Jones</a></h6>
+                                 </div>
+                              </div>
+                              <a class="flex items-center text-coolGray-900 font-bold transition duration-500 hover:text-teal-400 mt-2" href="single.html">Reply <span class="ml-2"><svg width="15" height="9" viewBox="0 0 15 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M11.1562 0.293091L10.4491 1.00018L13.449 4.00009H0.410156V5.00012H13.4489L10.4491 7.99993L11.1562 8.70703L15.3632 4.50006L11.1562 0.293091Z" fill="#111827"/>
+                                 </svg></span>
+                                 </a>
+                           </div>
+                           <p class="entry-excerpt text-coolGray-600 leading-7 font-normal">Been as big couldn't teacher's replied affects especially evaluate best at the retired, have be circumstances. Client intended multitude
+                              Separated both they or a into at be but improve small indication instruments, and weary the lack time trying. Phase absolutely is values, life And assumed one in for conduct, gave of and the history by frequency; Emerged. 
+                           </p>
+                        </div>
+                        <div class="entry-comment bg-white rounded shadow-sm border border-coolGray-300 transition duration-500 hover:shadow-lg p-6 lg:ml-12 mb-6">
+                           <div class="flex items-center justify-between mb-6">
+                              <div class="flex items-center mt-2">
+                                 <img class="border-2 border-white w-8 h-8 object-cover rounded-lg" src="assets/images/author/4.jpg" alt="title">
+                                 <div class="ml-2">
+                                    <h6 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="creator-published.html">Jerome Bell</a></h6>
+                                 </div>
+                              </div>
+                              <a class="flex items-center text-coolGray-900 font-bold transition duration-500 hover:text-teal-400 mt-2" href="single.html">Reply <span class="ml-2"><svg width="15" height="9" viewBox="0 0 15 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M11.1562 0.293091L10.4491 1.00018L13.449 4.00009H0.410156V5.00012H13.4489L10.4491 7.99993L11.1562 8.70703L15.3632 4.50006L11.1562 0.293091Z" fill="#111827"/>
+                                 </svg></span>
+                                 </a>
+                           </div>
+                           <p class="entry-excerpt text-coolGray-600 leading-7 font-normal">Is nature, listen. Felt me. Tones it could attempt. Who like the doctor many was are to encouraged room. Feedback accordingly what entrance that fate how at represent and publication easier step and or that one hesitated italic the we lively. Fur son, schemes
+                           </p>
+                        </div>
+                        <div class="entry-comment bg-white rounded shadow-sm border border-coolGray-300 transition duration-500 hover:shadow-lg p-6 lg:ml-12 mb-6">
+                           <div class="flex items-center justify-between mb-6">
+                              <div class="flex items-center mt-2">
+                                 <img class="border-2 border-white w-8 h-8 object-cover rounded-lg" src="assets/images/author/4.jpg" alt="title">
+                                 <div class="ml-2">
+                                    <h6 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="creator-published.html">Kristin Watson</a></h6>
+                                 </div>
+                              </div>
+                              <a class="flex items-center text-coolGray-900 font-bold transition duration-500 hover:text-teal-400 mt-2" href="single.html">Reply <span class="ml-2"><svg width="15" height="9" viewBox="0 0 15 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M11.1562 0.293091L10.4491 1.00018L13.449 4.00009H0.410156V5.00012H13.4489L10.4491 7.99993L11.1562 8.70703L15.3632 4.50006L11.1562 0.293091Z" fill="#111827"/>
+                                 </svg></span>
+                                 </a>
+                           </div>
+                           <p class="entry-excerpt text-coolGray-600 leading-7 font-normal">Designer; Could in which only versus in, officers are was appeared the collection fresh table its around big countries geared to nice equally but free in without. Any it's her from poverty being because curiously, tone was appeared the both to gm dragged in up can and on their kno
+                           </p>
+                        </div>
+                        <div class="entry-comment bg-white rounded shadow-sm border border-coolGray-300 transition duration-500 hover:shadow-lg p-6">
+                           <div class="flex items-center justify-between mb-6">
+                              <div class="flex items-center mt-2">
+                                 <img class="border-2 border-white w-8 h-8 object-cover rounded-lg" src="assets/images/author/4.jpg" alt="title">
+                                 <div class="ml-2">
+                                    <h6 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="creator-published.html">Devon Lane</a></h6>
+                                 </div>
+                              </div>
+                              <a class="flex items-center text-coolGray-900 font-bold transition duration-500 hover:text-teal-400 mt-2" href="single.html">Reply <span class="ml-2"><svg width="15" height="9" viewBox="0 0 15 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M11.1562 0.293091L10.4491 1.00018L13.449 4.00009H0.410156V5.00012H13.4489L10.4491 7.99993L11.1562 8.70703L15.3632 4.50006L11.1562 0.293091Z" fill="#111827"/>
+                                 </svg></span>
+                                 </a>
+                           </div>
+                           <p class="entry-excerpt text-coolGray-600 leading-7 font-normal">Proposal. Proceeded to salesmen the implemented aged create subjective you you'd fame, in flatter maybe frequencies on
+                           </p>
+                        </div>
+                        </div>
+                        <h3 class="text-3xl text-coolGray-900 font-bold mb-6 lg:mb-10">Leave a Reply</h3>
+                        <form class="lg:grid md:grid-cols-2 gap-x-4" data-aos="fade-up">
+                           <div class="col-span-1 mb-4">
+                              <input class="border border-coolGray-300 rounded w-full text-coolGray-600 placeholder-coolGray-600 transition duration-500 shadow-sm focus:shadow-lg focus:border-teal-400 focus:outline-none px-4 py-3" type="text" placeholder="Name...">
+                           </div>
+                           <div class="col-span-1 mb-4">
+                              <input class="border border-coolGray-300 rounded w-full text-coolGray-600 placeholder-coolGray-600 transition duration-500 shadow-sm focus:shadow-lg focus:border-teal-400 focus:outline-none px-4 py-3" type="text" placeholder="Email">
+                           </div>
+                           <div class="col-span-2 mb-4">
+                              <input class="border border-coolGray-300 rounded w-full text-coolGray-600 placeholder-coolGray-600 transition duration-500 shadow-sm focus:shadow-lg focus:border-teal-400 focus:outline-none px-4 py-3" type="text" placeholder="Subject">
+                           </div>
+                           <div class="col-span-2 mb-4">
+                              <textarea rows="4" class="border border-coolGray-300 rounded w-full text-coolGray-600 placeholder-coolGray-600 transition duration-500 shadow-sm focus:shadow-lg focus:border-teal-400 focus:outline-none px-4 py-3" placeholder="Comment"></textarea>
+                           </div>
+                           <div><button type="submit" class="btn-style-3 inline-flex justify-center items-center border border-teal-400 text-white font-medium rounded-full transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100 px-8 py-3">Add Comment</button></div>
+                        </form>
+                   </div>
+                   <div class="lg:col-span-5 xl:col-span-4">
+                     <div class="bg-white rounded border border-coolGray-300 transition duration-500 hover:shadow-lg px-6 py-8 mb-14">
+                        <h3 class="text-3xl text-coolGray-900 font-bold mb-6">Search </h3>
+                        <form class="card-search-form" action="#">
+                           <div class="relative">
+                              <input class="border border-coolGray-300 rounded w-full text-coolGray-600 placeholder-coolGray-600 transition duration-500 focus:shadow-lg focus:border-teal-400 focus:outline-none px-4 py-3 pr-10" type="text" placeholder="Serch here...">
+                              <button type="submit" class="block absolute bottom-3 right-4"><svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M24.178 19.7132L20.118 15.6532L16.9951 14.363C18.0349 12.8844 18.592 11.1203 18.59 9.31258C18.59 4.4533 14.6367 0.5 9.77743 0.5C4.91814 0.5 0.964844 4.4533 0.964844 9.31258C0.964844 14.1719 4.91814 18.1252 9.77743 18.1252C11.6008 18.1272 13.3795 17.5605 14.8656 16.504L16.1525 19.6185L20.2123 23.6786C20.4727 23.939 20.7818 24.1456 21.122 24.2865C21.4622 24.4274 21.8268 24.5 22.1951 24.5C22.5633 24.5 22.9279 24.4275 23.2681 24.2866C23.6084 24.1457 23.9175 23.9391 24.1779 23.6788C24.4383 23.4184 24.6448 23.1093 24.7857 22.7691C24.9267 22.4289 24.9992 22.0643 24.9992 21.696C24.9992 21.3278 24.9267 20.9632 24.7858 20.623C24.6449 20.2827 24.4384 19.9736 24.178 19.7132ZM2.56713 9.31258C2.56713 5.33691 5.80175 2.10229 9.77743 2.10229C13.7531 2.10229 16.9877 5.33691 16.9877 9.31258C16.9877 13.2883 13.7531 16.5229 9.77743 16.5229C5.80175 16.5229 2.56713 13.2883 2.56713 9.31258ZM23.0449 22.5457C22.8194 22.7707 22.5138 22.8971 22.1952 22.8971C21.8765 22.8971 21.5709 22.7707 21.3454 22.5457L17.5113 18.7116L16.3149 15.8157L19.2109 17.0121L23.045 20.8462C23.27 21.0718 23.3964 21.3774 23.3964 21.696C23.3963 22.0146 23.27 22.3201 23.0449 22.5457Z" fill="url(#paint0_linear_795:5305)"/>
+                                 <defs>
+                                 <linearGradient id="paint0_linear_795:5305" x1="0.964844" y1="12.5" x2="24.9992" y2="12.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </button>
+                           </div>
+                        </form>
+                     </div>
+                     <div class="bg-white rounded border border-coolGray-300 transition duration-500 hover:shadow-lg px-6 py-8 mb-14">
+                        <h3 class="text-3xl text-coolGray-900 font-bold mb-6">Categories </h3>
+                        <div class="card-category-list block">
+                           <a href="blog-category.html" class="btn-style-1 w-full inline-flex items-center justify-between border border-white text-coolGray-600 font-normal rounded-sm transition-all duration-500 hover:text-white px-4 py-2.5 mb-4"><span>Marketing</span> <span>16</span></a>
+                           <a href="blog-category.html" class="btn-style-3 w-full inline-flex justify-between items-center border border-teal-400 text-white font-medium rounded-sm transition-all duration-500 bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 hover:bg-pos-100 px-4 py-2.5 mb-4"><span>Tips & Tricks</span> <span>24</span></a>
+                           <a href="blog-category.html" class="btn-style-1 w-full inline-flex items-center justify-between border border-white text-coolGray-600 font-normal rounded-sm transition-all duration-500 hover:text-white px-4 py-2.5 mb-4"><span>Beauty</span> <span>28</span></a>
+                           <a href="blog-category.html" class="btn-style-1 w-full inline-flex items-center justify-between border border-white text-coolGray-600 font-normal rounded-sm transition-all duration-500 hover:text-white px-4 py-2.5 mb-4"><span>Sports</span> <span>22</span></a>
+                           <a href="blog-category.html" class="btn-style-1 w-full inline-flex items-center justify-between border border-white text-coolGray-600 font-normal rounded-sm transition-all duration-500 hover:text-white px-4 py-2.5"><span>Outing</span> <span>17</span></a>
+                        </div>
+                     </div>
+                     <div class="bg-white rounded border border-coolGray-300 transition duration-500 hover:shadow-lg px-6 py-8 mb-14">
+                        <h3 class="text-3xl text-coolGray-900 font-bold mb-3">Tags </h3>
+                        <div class="card-tags-list flex flex-wrap">
+                           <a href="blog-category.html" class="btn-style-2 inline-flex items-center justify-center border border-2 border-coolGray-300 text-coolGray-600 font-medium rounded-full transition-all duration-500 hover:text-teal-400 hover:border-teal-400 py-2.5 px-7 mr-4 mt-4"> BUSINESS</a>
+                           <a href="blog-category.html" class="btn-style-2 inline-flex items-center justify-center border border-2 border-coolGray-300 text-coolGray-600 font-medium rounded-full transition-all duration-500 hover:text-teal-400 hover:border-teal-400 py-2.5 px-7 mr-4 mt-4"> CRYPTOCURRENCY</a>
+                           <a href="blog-category.html" class="btn-style-2 inline-flex items-center justify-center border border-2 border-coolGray-300 text-coolGray-600 font-medium rounded-full transition-all duration-500 hover:text-teal-400 hover:border-teal-400 py-2.5 px-7 mr-4 mt-4"> MARKETPLACE</a>
+                           <a href="blog-category.html" class="btn-style-2 inline-flex items-center justify-center border border-2 border-coolGray-300 text-coolGray-600 font-medium rounded-full transition-all duration-500 hover:text-teal-400 hover:border-teal-400 py-2.5 px-7 mr-4 mt-4"> NFT</a>
+                           <a href="blog-category.html" class="btn-style-2 inline-flex items-center justify-center border border-2 border-coolGray-300 text-coolGray-600 font-medium rounded-full transition-all duration-500 hover:text-teal-400 hover:border-teal-400 py-2.5 px-7 mr-4 mt-4"> TIPS & TICKS</a>
+                           <a href="blog-category.html" class="btn-style-2 inline-flex items-center justify-center border border-2 border-coolGray-300 text-coolGray-600 font-medium rounded-full transition-all duration-500 hover:text-teal-400 hover:border-teal-400 py-2.5 px-7 mr-4 mt-4"> LIVE AUCTION</a>
+                        </div>
+                     </div>
+                     <div class="bg-white rounded border border-coolGray-300 transition duration-500 hover:shadow-lg px-6 py-8 mb-14">
+                        <h3 class="text-3xl text-coolGray-900 font-bold mb-6">Popular Posts </h3>
+                        <div class="card-recent-style flex items-center border-b border-coolGray-300 pb-4 mb-4">
+                           <div class="card-recent-image w-24 h-24 rounded overflow-hidden flex-shrink-0"><img class="w-full h-full object-cover" src="assets/images/blog/2.jpg" alt="title"></div>
+                           <div class="card-recent-content pl-4">
+                              <h6 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="single.html">Honoring Black History Month with Toddlers</a>
+                              </h6>
+                              <p class="text-sm text-coolGray-300 font-normal mt-1">22 July, 2021</p>
+                           </div>
+                        </div>
+                        <div class="card-recent-style flex items-center border-b border-coolGray-300 pb-4 mb-4">
+                           <div class="card-recent-image w-24 h-24 rounded overflow-hidden flex-shrink-0"><img class="w-full h-full object-cover" src="assets/images/blog/3.jpg" alt="title"></div>
+                           <div class="card-recent-content pl-4">
+                              <h6 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="single.html">Save Thousands Of Lives  com This NFT</a>
+                              </h6>
+                              <p class="text-sm text-coolGray-300 font-normal mt-1">22 July, 2021</p>
+                           </div>
+                        </div>
+                        <div class="card-recent-style flex items-center border-b border-coolGray-300 pb-4 mb-4">
+                           <div class="card-recent-image w-24 h-24 rounded overflow-hidden flex-shrink-0"><img class="w-full h-full object-cover" src="assets/images/blog/4.jpg" alt="title"></div>
+                           <div class="card-recent-content pl-4">
+                              <h6 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="single.html">NFT Market – A Compact Trike with the Big Benefits</a>
+                              </h6>
+                              <p class="text-sm text-coolGray-300 font-normal mt-1">22 July, 2021</p>
+                           </div>
+                        </div>
+                        <div class="card-recent-style flex items-center border-b border-coolGray-300 pb-4 mb-4">
+                           <div class="card-recent-image w-24 h-24 rounded overflow-hidden flex-shrink-0"><img class="w-full h-full object-cover" src="assets/images/blog/5.jpg" alt="title"></div>
+                           <div class="card-recent-content pl-4">
+                              <h6 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="single.html">Clever Ways to Purchase Extrs from NFT Market</a>
+                              </h6>
+                              <p class="text-sm text-coolGray-300 font-normal mt-1">22 July, 2021</p>
+                           </div>
+                        </div>
+                        <div class="card-recent-style flex items-center">
+                           <div class="card-recent-image w-24 h-24 rounded overflow-hidden flex-shrink-0"><img class="w-full h-full object-cover" src="assets/images/blog/6.jpg" alt="title"></div>
+                           <div class="card-recent-content pl-4">
+                              <h6 class="text-coolGray-900 font-bold transition duration-500 hover:text-teal-400"><a href="single.html">The Revolutionary Functionali Seat & Stroller</a>
+                              </h6>
+                              <p class="text-sm text-coolGray-300 font-normal mt-1">22 July, 2021</p>
+                           </div>
+                        </div>
+                     </div>
+                   </div> 
+               </div>
+            </div>
+         </section>
+         <!--  ====================== Footer Area =============================  -->
+         <footer class="footer-area py-20 lg:py-28 bg-cover bg-top bg-no-repeat relative" style="background-image: url(assets/images/footer-bg.png);">
+            <div class="absolute z-10 opacity-10 lg:opacity-100 top-0 bottom-0 right-0 left-0">
+               <span class="animate-1 absolute right-32 bottom-40">
+                  <svg width="101" height="75" viewBox="0 0 101 75" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 2.2146 0)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 21.4348 0)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 40.6553 0)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 59.8757 0)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 79.0962 0)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 98.3164 0)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 2.2146 17.5488)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 2.2146 35.0986)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 2.2146 52.6475)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 2.2146 70.1963)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 21.4348 17.5488)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 21.4348 35.0986)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 21.4348 52.6475)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 21.4348 70.1963)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 40.6553 17.5488)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 40.6553 35.0986)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 40.6553 52.6475)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 40.6553 70.1963)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 59.8757 17.5488)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 59.8757 35.0986)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 59.8757 52.6475)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 59.8757 70.1963)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 79.0962 17.5488)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 79.0962 35.0986)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 79.0962 52.6475)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 79.0962 70.1963)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 98.3164 17.5488)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 98.3164 35.0986)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 98.3164 52.6475)" fill="#14B8A6"/>
+                     <rect width="3.1317" height="3.13172" transform="matrix(0.707116 0.707097 -0.707116 0.707097 98.3164 70.1963)" fill="#14B8A6"/>
+                  </svg>
+               </span>
+               <span class="animate-5 absolute right-72 top-96">
+                  <svg width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <ellipse cx="10.0674" cy="10" rx="10.0674" ry="10" fill="#FEF9C3"/>
+                  </svg>
+               </span>
+               <span class="animate-4 absolute right-20 top-80">
+                  <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path fill-rule="evenodd" clip-rule="evenodd" d="M0.651129 19.1367C10.928 19.0878 19.2461 10.8072 19.2657 0.592236C19.2849 10.6462 27.3431 18.8262 37.3956 19.1283L37.3951 19.1451C27.5222 19.442 19.5732 27.3379 19.2744 37.1447C19.2686 37.1449 19.2628 37.1451 19.257 37.1453C18.9536 27.1781 10.7477 19.1847 0.651129 19.1367ZM0.46822 19.1367C0.311684 19.1359 0.155604 19.1333 0 19.1288C0.000156532 19.134 0.00031529 19.1393 0.000476273 19.1446C0.155922 19.1401 0.311844 19.1374 0.46822 19.1367ZM19.2738 0.000481984C19.2687 0.172956 19.266 0.34602 19.2657 0.519642C19.2653 0.345857 19.2626 0.172632 19.2575 0L19.2738 0.000481984Z" fill="#14B8A6"/>
+                  </svg>
+               </span>
+               <span class="animate-3 absolute right-16 top-52">
+                  <svg width="60" height="59" viewBox="0 0 60 59" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <ellipse cx="29.6988" cy="29.5" rx="29.6988" ry="29.5" fill="#FEFCE8"/>
+                  </svg>
+               </span>
+               <span class="animate-2 absolute right-32 top-52">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <rect width="18" height="18" fill="#CCFBF1"/>
+                  </svg>
+               </span>
+               <span class="animate-1 absolute right-80 top-40">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <circle cx="10" cy="10" r="10" fill="#14B8A6"/>
+                  </svg>
+               </span>
+               <span class="animate-5 absolute right-96 top-52">
+                  <svg width="93" height="75" viewBox="0 0 93 75" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 2.03162 0)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 19.6641 0)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 37.2966 0)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 54.9293 0)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 72.5621 0)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 90.1945 0)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 2.03162 17.5488)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 2.03162 35.0986)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 2.03162 52.6475)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 2.03162 70.1963)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 19.6641 17.5488)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 19.6641 35.0986)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 19.6641 52.6475)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 19.6641 70.1963)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 37.2966 17.5488)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 37.2966 35.0986)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 37.2966 52.6475)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 37.2966 70.1963)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 54.9293 17.5488)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 54.9293 35.0986)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 54.9293 52.6475)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 54.9293 70.1963)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 72.5621 17.5488)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 72.5621 35.0986)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 72.5621 52.6475)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 72.5621 70.1963)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 90.1945 17.5488)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 90.1945 35.0986)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 90.1945 52.6475)" fill="#FACC15"/>
+                     <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 90.1945 70.1963)" fill="#FACC15"/>
+                  </svg>
+               </span>
+               <span class="animate-4 absolute left-96 top-40">
+                  <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path fill-rule="evenodd" clip-rule="evenodd" d="M0.651129 19.1367C10.928 19.0878 19.2461 10.8072 19.2657 0.592236C19.2849 10.6462 27.3431 18.8262 37.3956 19.1283L37.3951 19.1451C27.5222 19.442 19.5732 27.3379 19.2744 37.1447C19.2686 37.1449 19.2628 37.1451 19.257 37.1453C18.9536 27.1781 10.7477 19.1847 0.651129 19.1367ZM0.46822 19.1367C0.311684 19.1359 0.155604 19.1333 0 19.1288C0.000156532 19.134 0.00031529 19.1393 0.000476273 19.1446C0.155922 19.1401 0.311844 19.1374 0.46822 19.1367ZM19.2738 0.000481984C19.2687 0.172956 19.266 0.34602 19.2657 0.519642C19.2653 0.345857 19.2626 0.172632 19.2575 0L19.2738 0.000481984Z" fill="#14B8A6"/>
+                  </svg>
+               </span>
+               <span class="animate-3 absolute left-32 top-40">
+                  <svg width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <ellipse cx="10.0674" cy="10" rx="10.0674" ry="10" fill="#99F6E4"/>
+                  </svg>
+               </span>
+               <span class="animate-2 absolute left-28 top-80">
+                  <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <ellipse cx="18.706" cy="18.5808" rx="18.706" ry="18.5808" fill="#CCFBF1"/>
+                  </svg>
+               </span>
+               <span class="animate-1 absolute left-16 top-96">
+                  <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <ellipse cx="18.706" cy="18.5808" rx="18.706" ry="18.5808" fill="#FEF9C3"/>
+                  </svg>
+               </span>
+            </div>
+            <div class="container z-20 relative">
+               <div class="relative mb-20 xl:mb-40">
+                  <div class="client-slider z-20">
+                     <div><img class="h-8 m-auto" src="assets/images/client/1.png" alt="title"></div>
+                     <div><img class="h-8 m-auto" src="assets/images/client/2.png" alt="title"></div>
+                     <div><img class="h-8 m-auto" src="assets/images/client/3.png" alt="title"></div>
+                     <div><img class="h-8 m-auto" src="assets/images/client/4.png" alt="title"></div>
+                     <div><img class="h-8 m-auto" src="assets/images/client/5.png" alt="title"></div>
+                     <div><img class="h-8 m-auto" src="assets/images/client/6.png" alt="title"></div>
+                     <div><img class="h-8 m-auto" src="assets/images/client/1.png" alt="title"></div>
+                  </div>
+                  <ul class="absolute z-10 top-0 bottom-0 right-0 left-0 flex justify-between">
+                     <li class="relative xl:-left-6"><button class="client-prev"><img class="h-8" src="assets/images/back.png" alt="title"></button></li>
+                     <li class="relative xl:-right-6"><button class="client-next"><img class="h-8" src="assets/images/next.png" alt="title"></button></li>
+                  </ul>
+               </div>
+               <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                  <div class="footer-widget">
+                     <h4 class="text-2xl text-coolGray-900 font-bold">My Account</h4>
+                     <ul class="footer-menu-list mt-2 lg:mt-5 block">
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="creator.html">Creator Dashboard</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="wallet.html">Wallet</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="create.html">Create Item</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="contact.html">My Account</a></li>
+                     </ul>
+                  </div>
+                  <div class="footer-widget">
+                     <h4 class="text-2xl text-coolGray-900 font-bold">Web Links</h4>
+                     <ul class="footer-menu-list mt-2 lg:mt-5 block">
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="item-collection.html"> Collections</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="item-details.html">Item Details</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="rankings.html"> Rankings</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="creator-edit-profile.html">User Profile </a></li>
+                     </ul>
+                  </div>
+                  <div class="footer-widget">
+                     <h4 class="text-2xl text-coolGray-900 font-bold">Community</h4>
+                     <ul class="footer-menu-list mt-2 lg:mt-5 block">
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="blog-category.html"> Blog Category</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="blog-author.html">Blog Author</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="#"> Blog</a></li>
+                        <li class="mb-4 mr-4"><a class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400 my-4" href="blog-details.html">Blog Details </a></li>
+                     </ul>
+                  </div>
+                  <div class="footer-widget">
+                     <h4 class="text-2xl text-coolGray-900 font-bold">Contact</h4>
+                     <ul class="footer-menu-list mt-2 lg:mt-5 block">
+                        <li class="mb-4 mr-4">
+                           <p class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400"> 12 New Elephant Road, P.O. 1334 NY, United States</p>
+                        </li>
+                        <li class="mb-4 mr-4">
+                           <p class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400">P. 012 345 678 90</p>
+                        </li>
+                        <li class="mb-4 mr-4">
+                           <p class="text-coolGray-600 font-normal transition duration-500 hover:text-teal-400"> E. support@themeix.com</p>
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+               <div class="block lg:grid justify-items-center border-b border-t border-coolGray-300 items-center justify-center py-3 mb-14">
+               <div class="social-share2 grid grid-cols-2 md:grid-cols-4 gap-2 md:gap-4" data-aos="fade">
+                  <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-4 py-2 md:px-6 md:py-3 my-1" href="https://www.facebook.com/">
+                     <span class="mr-2 lg:mr-4">
+                        <svg width="16" height="16" viewBox="0 0 8 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path d="M5.33333 10.146H7.2381L8 6.94604H5.33333V5.34605C5.33333 4.52204 5.33333 3.74604 6.85714 3.74604H8V1.05805C7.75162 1.02365 6.81371 0.946045 5.82324 0.946045C3.75467 0.946045 2.28571 2.27164 2.28571 4.70604V6.94604H0V10.146H2.28571V16.946H5.33333V10.146Z" fill="url(#paint26_linear)"/>
+                           <defs>
+                              <linearGradient id="paint26_linear" x1="0" y1="8.94604" x2="8" y2="8.94604" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                              </linearGradient>
+                           </defs>
+                        </svg>
+                     </span>
+                     Facebook
+                  </a>
+                  <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-4 py-2 md:px-6 md:py-3 my-1" href="https://www.twitter.com/">
+                     <span class="mr-2 lg:mr-4">
+                        <svg width="16" height="16" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path d="M20 2.84394C19.2645 3.16466 18.4744 3.38136 17.6438 3.47931C18.5008 2.97465 19.142 2.18037 19.4477 1.24468C18.6425 1.71534 17.7612 2.04664 16.8422 2.22417C16.2242 1.57481 15.4057 1.14441 14.5136 0.99978C13.6216 0.855152 12.706 1.00439 11.909 1.42432C11.1119 1.84426 10.4781 2.5114 10.1058 3.32216C9.73358 4.13292 9.64374 5.04195 9.85026 5.9081C8.2187 5.82749 6.62259 5.41017 5.16553 4.68322C3.70847 3.95628 2.42301 2.93596 1.39258 1.68848C1.04025 2.28658 0.837664 2.98003 0.837664 3.71855C0.837271 4.38338 1.00364 5.03804 1.32201 5.62443C1.64038 6.21081 2.10091 6.7108 2.66273 7.08003C2.01117 7.05963 1.37397 6.88637 0.804193 6.57468V6.62669C0.804127 7.55915 1.13189 8.46292 1.73186 9.18464C2.33184 9.90636 3.16707 10.4016 4.09583 10.5863C3.4914 10.7472 2.85769 10.771 2.24258 10.6556C2.50462 11.4579 3.01506 12.1595 3.70243 12.6622C4.3898 13.1649 5.21969 13.4434 6.07593 13.4589C4.62242 14.5817 2.82735 15.1908 0.979477 15.1882C0.652146 15.1882 0.325091 15.1694 0 15.1318C1.87569 16.3186 4.05914 16.9485 6.28909 16.946C13.8378 16.946 17.9644 10.7934 17.9644 5.45736C17.9644 5.284 17.96 5.10891 17.9521 4.93555C18.7548 4.3643 19.4476 3.65691 19.9982 2.84654L20 2.84394Z" fill="url(#paint27_linear)"/>
+                           <defs>
+                              <linearGradient id="paint27_linear" x1="0" y1="8.94604" x2="20" y2="8.94604" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                              </linearGradient>
+                           </defs>
+                        </svg>
+                     </span>
+                     Twitter
+                  </a>
+                  <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-4 py-2 md:px-6 md:py-3 my-1" href="https://www.linkedin.com/">
+                     <span class="mb-1 mr-2 lg:mr-4">
+                        <svg width="16" height="16" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path d="M1.92299 4.79858C2.98502 4.79858 3.84598 3.93616 3.84598 2.87231C3.84598 1.80846 2.98502 0.946045 1.92299 0.946045C0.860951 0.946045 0 1.80846 0 2.87231C0 3.93616 0.860951 4.79858 1.92299 4.79858Z" fill="url(#paint28_linear)"/>
+                           <path d="M5.66174 6.25825V16.9452H8.97424V11.6603C8.97424 10.2657 9.23614 8.91523 10.9623 8.91523C12.6647 8.91523 12.6857 10.5096 12.6857 11.7483V16.946H16V11.0854C16 8.20653 15.3813 5.99414 12.0222 5.99414C10.4094 5.99414 9.32843 6.88068 8.88635 7.71968H8.84153V6.25825H5.66174ZM0.263664 6.25825H3.58143V16.9452H0.263664V6.25825Z" fill="url(#paint29_linear)"/>
+                           <defs>
+                              <linearGradient id="paint28_linear" x1="0" y1="8.94604" x2="16" y2="8.94604" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                              </linearGradient>
+                              <linearGradient id="paint29_linear" x1="0" y1="8.94604" x2="16" y2="8.94604" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                              </linearGradient>
+                           </defs>
+                        </svg>
+                     </span>
+                     Linkedin
+                  </a>
+                  <a class="flex items-center justify-center bg-white rounded-lg text-coolGray-600 font-medium border border-coolGray-300 transition duration-500 hover:text-teal-400 hover:bg-teal-50 px-4 py-2 md:px-6 md:py-3 my-1" href="https://www.instagram.com/">
+                     <span class="mr-2 lg:mr-4">
+                        <svg width="16" height="16" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path d="M7.99785 4.84127C5.72636 4.84127 3.89315 6.67451 3.89315 8.94604C3.89315 11.2176 5.72636 13.0508 7.99785 13.0508C10.2693 13.0508 12.1025 11.2176 12.1025 8.94604C12.1025 6.67451 10.2693 4.84127 7.99785 4.84127ZM7.99785 11.6138C6.52888 11.6138 5.3301 10.415 5.3301 8.94604C5.3301 7.47705 6.52888 6.27824 7.99785 6.27824C9.46681 6.27824 10.6656 7.47705 10.6656 8.94604C10.6656 10.415 9.46681 11.6138 7.99785 11.6138ZM12.2707 3.71651C11.7403 3.71651 11.312 4.1448 11.312 4.67516C11.312 5.20552 11.7403 5.63381 12.2707 5.63381C12.801 5.63381 13.2293 5.20752 13.2293 4.67516C13.2294 4.54922 13.2048 4.42449 13.1566 4.30811C13.1085 4.19173 13.0379 4.08599 12.9489 3.99694C12.8598 3.90789 12.7541 3.83728 12.6377 3.78916C12.5213 3.74104 12.3966 3.71635 12.2707 3.71651ZM15.9991 8.94604C15.9991 7.8413 16.0091 6.74656 15.9471 5.64381C15.885 4.36295 15.5928 3.22618 14.6562 2.28955C13.7176 1.35091 12.5829 1.06072 11.302 0.998675C10.1973 0.936633 9.10258 0.94664 7.99985 0.94664C6.89512 0.94664 5.80041 0.936633 4.69768 0.998675C3.41684 1.06072 2.28009 1.35291 1.34348 2.28955C0.404861 3.22818 0.11467 4.36295 0.0526294 5.64381C-0.00941132 6.74856 0.00059528 7.8433 0.00059528 8.94604C0.00059528 10.0488 -0.00941132 11.1455 0.0526294 12.2483C0.11467 13.5291 0.406862 14.6659 1.34348 15.6025C2.28209 16.5412 3.41684 16.8314 4.69768 16.8934C5.80241 16.9555 6.89713 16.9454 7.99985 16.9454C9.10458 16.9454 10.1993 16.9555 11.302 16.8934C12.5829 16.8314 13.7196 16.5392 14.6562 15.6025C15.5948 14.6639 15.885 13.5291 15.9471 12.2483C16.0111 11.1455 15.9991 10.0508 15.9991 8.94604ZM14.238 13.6652C14.0919 14.0295 13.9157 14.3017 13.6336 14.5819C13.3514 14.864 13.0812 15.0402 12.717 15.1863C11.6643 15.6045 9.16462 15.5105 7.99785 15.5105C6.83108 15.5105 4.32944 15.6045 3.27675 15.1883C2.91251 15.0422 2.64033 14.866 2.36015 14.5839C2.07796 14.3017 1.90184 14.0315 1.75575 13.6672C1.33948 12.6125 1.43354 10.1128 1.43354 8.94604C1.43354 7.77926 1.33948 5.27757 1.75575 4.22486C1.90184 3.86061 2.07796 3.58843 2.36015 3.30824C2.64233 3.02805 2.91251 2.84993 3.27675 2.70383C4.32944 2.28755 6.83108 2.38161 7.99785 2.38161C9.16462 2.38161 11.6663 2.28755 12.719 2.70383C13.0832 2.84993 13.3554 3.02605 13.6356 3.30824C13.9177 3.59043 14.0939 3.86061 14.24 4.22486C14.6562 5.27757 14.5622 7.77926 14.5622 8.94604C14.5622 10.1128 14.6562 12.6125 14.238 13.6652Z" fill="url(#paint30_linear)"/>
+                           <defs>
+                              <linearGradient id="paint30_linear" x1="0" y1="8.94604" x2="16" y2="8.94604" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                              </linearGradient>
+                           </defs>
+                        </svg>
+                     </span>
+                     Instagram
+                  </a>
+               </div>
+               </div>
+               <div class="lg:flex justify-between items-center">
+                  <p class="text-center lg:text-left">&copy; Copyright - <span id="spanYear">2021</span>  etheum  - Designed by <a class="text-teal-400 hover:underline" href="https://themeix.com/">Themeix</a></p>
+                  <ul class="flex items-center justify-center">
+                     <li><a class="inline-flex leading-3 text-center items-center text-coolGray-600 font-medium border-r border-coolGray-900 transition duration-500 hover:text-teal-400 pr-2 mb-2 mr-2" href="privacy-policy.html">Privacy Policy</a></li>
+                     <li><a class="inline-flex leading-3 text-center items-center text-coolGray-600 font-medium transition duration-500 hover:text-teal-400 mb-2" href="terms-condition.html">Term of Service</a></li>
+                  </ul>
+               </div>
+            </div>
+            <a href="#" class="footer-back w-10 h-10 opacity-0 invisible fixed bottom-8 right-8 z-50 bg-coolGray-600 rounded-lg flex items-center justify-center transition duration-500">
+               <svg width="18" height="10" viewBox="0 0 18 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 9L9 1L17 9" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+               </svg>
+            </a>
+         </footer>
+      </main>
+      <!-- gulp:js -->
+      <script src="assets/js/build.min.js"></script>
+      <!-- endgulp -->
+   </body>
+</html>

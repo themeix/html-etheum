@@ -17,6 +17,8 @@
         './node_modules/slick-carousel/slick/slick.css',
         './node_modules/prismjs/themes/prism.css',
         './node_modules/magnific-popup/dist/magnific-popup.css',
+        './node_modules/jquery-nice-select/css/nice-select.css',
+        './node_modules/datatables/media/css/jquery.dataTables.min.css',
         './assets/css/typofix.css'
     ]; 
     var JS_Files = [
@@ -26,7 +28,12 @@
         './node_modules/slick-carousel/slick/slick.min.js',  	
         './node_modules/prismjs/prism.js',
         './node_modules/fitvids/dist/fitvids.min.js',
+        './node_modules/infinite-scroll/dist/infinite-scroll.pkgd.min.js',
         './node_modules/magnific-popup/dist/jquery.magnific-popup.min.js',
+        './node_modules/jquery-nice-select/js/jquery.nice-select.min.js', 
+        './node_modules/jquery-clock-plugin/jqClock.min.js', 
+        './node_modules/clipboard/dist/clipboard.min.js', 
+        './node_modules/datatables/media/js/jquery.dataTables.min.js', 
         './assets/js/app.js'
     ]; 
     var Production_CSS_Files = [ 
@@ -34,6 +41,8 @@
         './dist/production/assets/css/slick.css',
         './dist/production/assets/css/prism.css',
         './dist/production/assets/css/magnific-popup.css',
+        './dist/production/assets/css/nice-select.css',
+        './dist/production/assets/css/jquery.dataTables.min.css',
         './dist/production/assets/css/typofix.css',
         './dist/production/assets/css/tailwind.min.css',  
         './dist/production/assets/css/custom.css',  
@@ -45,7 +54,12 @@
         './dist/production/assets/js/slick.min.js',  	
         './dist/production/assets/js/prism.js',
         './dist/production/assets/js/fitvids.min.js',
+        './dist/production/assets/js/infinite-scroll.pkgd.min.js',
         './dist/production/assets/js/jquery.magnific-popup.min.js',
+        './dist/production/assets/js/jquery.nice-select.min.js', 
+        './dist/production/assets/js/jqClock.min.js', 
+        './dist/production/assets/js/clipboard.min.js', 
+        './dist/production/assets/js/jquery.dataTables.min.js', 
         './dist/production/assets/js/app.js'
     ];
      /*
