@@ -355,7 +355,7 @@
          <!--  ====================== Product Area =============================  -->
          <div class="product-area">
             <div class="container">
-               <div class="flex flex-wrap justify-center items-center mb-8">
+               <div class="table-filter flex flex-wrap justify-center items-center mb-8">
                   <select class="multiple-select1 lg:pr-20 lg:mr-10 mr-2 mb-2">
                      <option>Last 7 Days</option>
                      <option>Last 14 Days</option>
@@ -373,8 +373,546 @@
                      <option>Most View </option>
                   </select>
                </div>
-               <div class="overflow-x-auto w-full">
+               <div class="ranking-table-1 overflow-x-auto w-full">
                   <table class="table w-full">
+                     <thead class="h-12 text-left text-white font-medium rounded-full bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 border-b-8 border-white">
+                        <tr>
+                           <th></th>
+                           <th>
+                              <p>Collection</p>
+                           </th>
+                           <th class="w-48">
+                              <p>Volume</p>
+                           </th>
+                           <th class="w-48">
+                              <p>24h %</p>
+                           </th>
+                           <th class="w-48">
+                              <p>24h %</p>
+                           </th>
+                           <th class="w-24">
+                              <p>Floor Price</p>
+                           </th>
+                        </tr>
+                     </thead>
+                     <tbody>
+                        <tr class="bg-coolGray-50 border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">1</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/1.jpg" alt="title"><span class="whitespace-nowrap">Mega Boss (New)</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint1_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint1_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 7,000.00 </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+100%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+87%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint6_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint6_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 4.17</p>
+                           </td>
+                        </tr>
+                        <tr class="bg-white border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">2</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/2.jpg" alt="title"><span class="whitespace-nowrap">Cyber Boss #43</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint2_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint2_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 5800.50  </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-red-500 font-medium pr-10">+10%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-red-500 font-medium pr-10">-10%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint411_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint411_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 7.84</p>
+                           </td>
+                        </tr>
+                        <tr class="bg-coolGray-50 border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">3</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/3.jpg" alt="title"><span class="whitespace-nowrap">Commander Titan #23</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint3_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint3_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 6,000.00  </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+480%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+120%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint4_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint4_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span>6.10</p>
+                           </td>
+                        </tr>
+                        <tr class="bg-white border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">4</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/4.jpg" alt="title"><span class="whitespace-nowrap">Cyber Boss #23</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint5_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint5_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 4,300.00  </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-red-500 font-medium pr-10">+100%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+1200%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint61_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint61_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span>1.20</p>
+                           </td>
+                        </tr>
+                        <tr class="bg-coolGray-50 border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">5</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/5.jpg" alt="title"><span class="whitespace-nowrap">Commander Titan #11 </span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint7_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint7_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 1200.89 </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+1800%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-red-500 font-medium pr-10">+87%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint8_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint8_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span>0.07</p>
+                           </td>
+                        </tr>
+                        <tr class="bg-white border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">6</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/6.jpg" alt="title"><span class="whitespace-nowrap">Mega City Artwork</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint9_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint9_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 159.81 </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-red-500 font-medium pr-10">+100%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-red-500 font-medium pr-10">+1200%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint10_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint10_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span>1.20</p>
+                           </td>
+                        </tr>
+                        <tr class="bg-coolGray-50 border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">7</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/7.jpg" alt="title"><span class="whitespace-nowrap">Creative  Artwork #04</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint11_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint11_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 2,501.00 </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-red-500 font-medium pr-10">-78%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-red-500 font-medium pr-10">-87%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint12_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint12_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span>0.07</p>
+                           </td>
+                        </tr>
+                        <tr class="bg-white border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">8</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/8.jpg" alt="title"><span class="whitespace-nowrap">Creative Oilpaint</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint13_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint13_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 1,000.00 </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+12%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-red-500 font-medium pr-10">-21%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint14_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint14_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span>0.09</p>
+                           </td>
+                        </tr>
+                        <tr class="bg-coolGray-50 border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">9</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/10.jpg" alt="title"><span class="whitespace-nowrap">Total Color Solution Dream Art</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint15_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint15_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 9,000.00  </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+81%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+44%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint16_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint16_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 0.79</p>
+                           </td>
+                        </tr>
+                        <tr class="bg-white border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">10</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/11.jpg" alt="title"><span class="whitespace-nowrap">Collectible Art For Your</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint17_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint17_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 4,000.00  </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+123%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+87%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint18_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint18_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 2.24</p>
+                           </td>
+                        </tr>
+                        <tr class="bg-coolGray-50 border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">11</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/12.jpg" alt="title"><span class="whitespace-nowrap">Flower Artwork #02</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint19_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint19_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 701.00  </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+185%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+19%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint20_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint20_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span>1.19</p>
+                           </td>
+                        </tr>
+                        <tr class="bg-white border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">12</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/13.jpg" alt="title"><span class="whitespace-nowrap">Best Flower Collection</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint21_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint21_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 1,000.00  </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+94%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+13%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint22_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint22_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 4.50</p>
+                           </td>
+                        </tr>
+                        <tr class="bg-coolGray-50 border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">13</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/14.jpg" alt="title"><span class="whitespace-nowrap">Top Token Icon Gallery</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint25_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint25_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 800.00  </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+2%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+14%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint26_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint26_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span>1.20</p>
+                           </td>
+                        </tr>
+                        <tr class="bg-white border-b-8 border-white">
+                           <td>
+                              <p class="text-coolGray-600 font-normal pr-2">14</p>
+                           </td>
+                           <td><a href="item-details.html" class="flex items-center text-coolGray-900 font-medium transition duration-500 hover:text-teal-400 pr-20"><img class="w-14 h-14 object-cover rounded-sm mr-4" src="assets/images/product/15.jpg" alt="title"><span class="whitespace-nowrap">Hidden Token</span></a></td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint27_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint27_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span>3.38 </p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+14%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-teal-400 font-medium pr-10">+100%</p>
+                           </td>
+                           <td>
+                              <p class="flex items-center text-coolGray-900 font-normal pr-10"><span class="mr-2"><svg width="13" height="21" viewBox="0 0 13 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M6.25 0.25L0 10.75L6.25 14.5L12.5 10.75L6.25 0.25ZM0 12L6.25 20.75L12.5 12L6.25 15.75L0 12Z" fill="url(#paint28_linear)"/>
+                                 <defs>
+                                 <linearGradient id="paint28_linear" x1="0" y1="10.5" x2="12.5" y2="10.5" gradientUnits="userSpaceOnUse">
+                                 <stop offset="100%" stop-color="#02AAB0"/>
+                                 <stop offset="1" stop-color="#00CDAC"/>
+                                 </linearGradient>
+                                 </defs>
+                                 </svg>
+                                 </span> 9.45</p>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+               </div>
+
+
+               <div class="ranking-table-2">
+
+                  <div class="section-title mb-10 mt-10">
+                     <span class="label-before-2 inline-block relative pl-10 text-teal-400 text-sm font-medium mb-2">RANKING TABLE</span>
+                     <h2 class="text-coolGray-900 leading-10 text-4xl font-bold">Ranking Table ( Datatable )</h2>
+                  </div>
+
+                  <table id="table_id" class="table w-full">
                      <thead class="h-12 text-left text-white font-medium rounded-full bg-gradient-to-r from-teal-400 via-teal-100 to-teal-400 bg-size-200 bg-pos-0 border-b-8 border-white">
                         <tr>
                            <th></th>
@@ -1001,7 +1539,7 @@
                      <rect width="3.00513" height="3.00514" transform="matrix(0.676024 0.736879 -0.676024 0.736879 90.1945 70.1963)" fill="#FACC15"/>
                   </svg>
                </span>
-               <span class="animate-4 absolute left-96 top-40">
+               <span class="animate-2 absolute left-96 top-40">
                   <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
                      <path fill-rule="evenodd" clip-rule="evenodd" d="M0.651129 19.1367C10.928 19.0878 19.2461 10.8072 19.2657 0.592236C19.2849 10.6462 27.3431 18.8262 37.3956 19.1283L37.3951 19.1451C27.5222 19.442 19.5732 27.3379 19.2744 37.1447C19.2686 37.1449 19.2628 37.1451 19.257 37.1453C18.9536 27.1781 10.7477 19.1847 0.651129 19.1367ZM0.46822 19.1367C0.311684 19.1359 0.155604 19.1333 0 19.1288C0.000156532 19.134 0.00031529 19.1393 0.000476273 19.1446C0.155922 19.1401 0.311844 19.1374 0.46822 19.1367ZM19.2738 0.000481984C19.2687 0.172956 19.266 0.34602 19.2657 0.519642C19.2653 0.345857 19.2626 0.172632 19.2575 0L19.2738 0.000481984Z" fill="#14B8A6"/>
                   </svg>
