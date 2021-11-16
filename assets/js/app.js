@@ -103,7 +103,7 @@
         return `product/product-${nextIndex}.html`;
       }
     }, 
-    append: '.product-box',
+    append: '.card-product-style',
     button: '.load-more-btn',  
     checkLastPage: false, 
     scrollThreshold: false,
