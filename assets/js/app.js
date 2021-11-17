@@ -133,6 +133,76 @@
       status: '.page-load-status',
       history: false,
   });
+  $('.activity-infinite').infiniteScroll({
+      path: function() {
+          if (this.loadCount < 4) {
+              let nextIndex = this.loadCount + 2;
+              return `activity/activity-${nextIndex}.html`;
+          }
+      },
+      append: '.card-activity-style',
+      button: '.load-more-btn',
+      checkLastPage: false,
+      scrollThreshold: false,
+      status: '.page-load-status',
+      history: false,
+  });
+  $('.blog-infinite').infiniteScroll({
+      path: function() {
+          if (this.loadCount < 4) {
+              let nextIndex = this.loadCount + 2;
+              return `blog/blog-${nextIndex}.html`;
+          }
+      },
+      append: '.card-blog-style-1',
+      button: '.load-more-btn',
+      checkLastPage: false,
+      scrollThreshold: false,
+      status: '.page-load-status',
+      history: false,
+  });
+  $('.creator-infinite').infiniteScroll({
+      path: function() {
+          if (this.loadCount < 4) {
+              let nextIndex = this.loadCount + 2;
+              return `creator/creator-${nextIndex}.html`;
+          }
+      },
+      append: '.card-creator-style',
+      button: '.load-more-btn',
+      checkLastPage: false,
+      scrollThreshold: false,
+      status: '.page-load-status',
+      history: false,
+  });
+  $('.wallet-infinite').infiniteScroll({
+      path: function() {
+          if (this.loadCount < 4) {
+              let nextIndex = this.loadCount + 2;
+              return `wallet/wallet-${nextIndex}.html`;
+          }
+      },
+      append: '.card-wallet-style',
+      button: '.load-more-btn',
+      checkLastPage: false,
+      scrollThreshold: false,
+      status: '.page-load-status',
+      history: false,
+  });
+  $('.collection-infinite').infiniteScroll({
+      path: function() {
+          if (this.loadCount < 4) {
+              let nextIndex = this.loadCount + 2;
+              return `collection/collection-${nextIndex}.html`;
+          }
+      },
+      append: '.card-collection-style',
+      button: '.load-more-btn',
+      checkLastPage: false,
+      scrollThreshold: false,
+      status: '.page-load-status',
+      history: false,
+  });
   /*
   ------------------------  
   Fitvids Js
