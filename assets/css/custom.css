@@ -71,7 +71,7 @@ body::-webkit-scrollbar-thumb {
     border-radius:4px;
   }
   .checkbox[type="checkbox"]::before {
-    background-image:url(../images/check-icon.svg);
+    background-image:url(../images/check-icon.png);
     background-position:center;
     background-repeat:no-repeat;
     z-index:1;
@@ -158,7 +158,7 @@ body::-webkit-scrollbar-thumb {
   }  
   .dropdown-menu .dropdown .arrow:after {
     content: "";
-    background-image: url(../images/down-arrow.svg);
+    background-image: url(../images/down-arrow.png);
     background-repeat: no-repeat;
     width: 13px;
     height: 8px; 
@@ -210,7 +210,7 @@ body::-webkit-scrollbar-thumb {
 
 }
 .section-title .section-breadcrumb a{
-  background-image: url(../images/breadcrumb-line-icon.svg);
+  background-image: url(../images/breadcrumb-line-icon.png);
   background-position: right;
   background-repeat: no-repeat; 
 }
@@ -224,7 +224,7 @@ body::-webkit-scrollbar-thumb {
 }
 .readmore-btn::before{
   content: "";
-  background-image: url(../images/section-arrow-icon.svg);
+  background-image: url(../images/section-arrow-icon.png);
   display: block;
   width: 12px;
   height: 12px;
@@ -390,7 +390,7 @@ body::-webkit-scrollbar-thumb {
   }
   .mfp-close-btn-in .mfp-close:before{
     content: "";
-    background-image: url(../images/close-icon.svg);
+    background-image: url(../images/close-icon.png);
     background-repeat: no-repeat;
     background-size: contain;
     display: block;
@@ -444,7 +444,7 @@ body::-webkit-scrollbar-thumb {
   }
   .nice-select::after { 
     content: "";
-    background-image: url(../images/multiselect-icon.svg);  
+    background-image: url(../images/multiselect-icon.png);  
     background-position: center;
     background-repeat: no-repeat;
     width: 10px;
