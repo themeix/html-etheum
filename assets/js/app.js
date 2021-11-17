@@ -175,20 +175,6 @@
       status: '.page-load-status',
       history: false,
   });
-  $('.wallet-infinite').infiniteScroll({
-      path: function() {
-          if (this.loadCount < 4) {
-              let nextIndex = this.loadCount + 2;
-              return `wallet/wallet-${nextIndex}.html`;
-          }
-      },
-      append: '.card-wallet-style',
-      button: '.load-more-btn',
-      checkLastPage: false,
-      scrollThreshold: false,
-      status: '.page-load-status',
-      history: false,
-  });
   $('.collection-infinite').infiniteScroll({
       path: function() {
           if (this.loadCount < 4) {
