@@ -244,28 +244,28 @@ body::-webkit-scrollbar-thumb {
   position: absolute; 
   z-index: 1;
   transition: .2s ease-in; 
-}
+} 
 .readmore-btn:hover:after{
   height: 16px;
 } 
 /* START HOVER STYLES */
-.social-share a svg path, 
-.card-product-style .btn-style-1 svg path,
-.card-creator-style .btn-style-1 svg path{ 
-   transition: .2s ease-in;
-} 
-.social-share a:hover svg path,
-.card-product-style:hover .btn-style-1 svg path,
-.card-creator-style:hover .btn-style-1 svg path{ 
+.social-share a img, 
+.card-product-style .btn-style-1 img,
+.card-creator-style .btn-style-1 img{ 
+   transition: .2s ease-in; 
+}   
+.social-share a:hover img,
+.card-product-style:hover .btn-style-1 img, 
+.card-creator-style:hover .btn-style-1 img{ 
   filter: brightness(0) invert(1);
-} 
+}  
 .card-product-style:hover .btn-style-1, 
 .card-creator-style:hover .btn-style-1{ 
     color: var(--white);   
     background: linear-gradient(90deg,var(--teal-400) 0,var(--teal-400) 33%,var(--teal-100) 66%,var(--teal-100) 100%) 100%/200%;
 }
 .card-wallet-style:hover .btn-style-3{
-  opacity: 1; 
+  opacity: 1;  
 }
 /* START BORDER GRADIENT STYLES */
 .btn-style-1 { 
@@ -275,10 +275,14 @@ body::-webkit-scrollbar-thumb {
  .btn-style-1:hover { 
   background: linear-gradient(90deg,var(--teal-400) 0,var(--teal-400) 33%,var(--teal-100) 66%,var(--teal-100) 100%) 100%/200%;
 } 
-.btn-style-1 svg path{   
+.btn-style-1 img, 
+.btn-style-2 img,  
+.btn-style-3 img{   
    transition: .2s ease-in;
 } 
-.btn-style-1:hover svg path{ 
+.btn-style-1:hover img, 
+.btn-style-2:hover img,
+.btn-style-3:hover img{ 
   filter: brightness(0) invert(1); 
 } 
 .tabs-active a{
