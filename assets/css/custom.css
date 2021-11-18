@@ -266,7 +266,7 @@ body::-webkit-scrollbar-thumb {
 }
 .card-wallet-style:hover .btn-style-3{
   opacity: 1;  
-}
+} 
 /* START BORDER GRADIENT STYLES */
 .btn-style-1 { 
   background: linear-gradient(90deg,var(--white) 0,var(--white) 33%,var(--white) 66%,var(--white) 100%) 0/200%; 

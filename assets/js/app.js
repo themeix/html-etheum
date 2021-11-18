@@ -175,20 +175,6 @@
       status: '.page-load-status',
       history: false,
   });
-  $('.collection-infinite').infiniteScroll({
-      path: function() {
-          if (this.loadCount < 4) {
-              let nextIndex = this.loadCount + 2;
-              return `collection/collection-${nextIndex}.html`;
-          }
-      },
-      append: '.card-collection-style',
-      button: '.load-more-btn',
-      checkLastPage: false,
-      scrollThreshold: false,
-      status: '.page-load-status',
-      history: false,
-  });
   /*
   ------------------------  
   Fitvids Js
@@ -350,6 +336,44 @@
   */
   $('.multiple-select1').niceSelect();
   $('.multiple-select2').niceSelect();
+  /*
+  ------------------------  
+  Isotope Collection
+  --------------------------
+  */
+  $(window).on('load', function() {
+    var $grid = $('.filter-collection').isotope({
+        itemSelector: '.card-collection-item',
+        masonry: {  
+            gutter: 12 
+        }, 
+        layoutMode: 'fitRows'     
+    })
+    var filterFns = {
+        numberGreaterThan50: function() {
+            var number = $(this).find('.number').text();
+            return parseInt(number, 10) > 50;
+        },
+        ium: function() {
+            var name = $(this).find('.name').text();
+            return name.match(/ium$/);
+        }
+    };
+    $('.filters-button').on('click', 'button', function() {
+        var filterValue = $(this).attr('data-filter');
+        filterValue = filterFns[filterValue] || filterValue;
+        $grid.isotope({
+            filter: filterValue
+        });
+    });
+    $('.filters-button').each(function(i, buttonGroup) {
+        var $buttonGroup = $(buttonGroup);
+        $buttonGroup.on('click', 'button', function() {
+            $buttonGroup.find('.is-checked').removeClass('is-checked');
+            $(this).addClass('is-checked');
+        });
+    });
+});
   /*
   ------------------------  
   Scrolltop
