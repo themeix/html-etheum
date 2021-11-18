@@ -380,7 +380,7 @@
   --------------------------
   */
   function scrolltop() {
-      var wind = $(window);
+      var wind = $(window);  
       wind.on("scroll", function() {
           var scrollTop = wind.scrollTop();
           if (scrollTop >= 500) {
