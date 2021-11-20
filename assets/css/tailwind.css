@@ -2373,6 +2373,10 @@ video {
 		margin-bottom: 0px;
 	}
 
+	.lg\:ml-9 {
+		margin-left: 2.25rem;
+	}
+
 	.lg\:block {
 		display: block;
 	}
