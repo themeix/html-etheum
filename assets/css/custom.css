@@ -135,7 +135,7 @@ body::-webkit-scrollbar-thumb {
 @media only screen and (max-width: 976px) { 
   .toggle-menu-class{
     overflow-y: auto;  
-    max-height: 26rem; 
+    max-height: 15rem; 
   }
 }
 @media only screen and (min-width: 976px) { 
@@ -395,6 +395,7 @@ body::-webkit-scrollbar-thumb {
   .mfp-close-btn-in .mfp-close:before{
     content: "";
     background-image: url(../images/close-icon.png);
+    filter: invert(0%) grayscale(1) contrast(0%);
     background-repeat: no-repeat;
     background-size: contain;
     display: block;
@@ -403,6 +404,10 @@ body::-webkit-scrollbar-thumb {
     margin: auto;
     top: 12px;
     position: relative;
+    transition: .2s ease-in;
+  }
+  .mfp-close-btn-in .mfp-close:hover:before{
+    filter: none; 
   }
   .mfp-bg.my-mfp-zoom-in{
     background: transparent; 
@@ -422,23 +427,14 @@ body::-webkit-scrollbar-thumb {
     font-family: 'Red Hat Display', 'sans-serif'; 
     border-radius: 0; 
     border-color: var(--coolGray-300);
-    height: 46px; 
+    height: 46px;  
+    width: 200px;
     line-height: 44px; 
  }
   .nice-select .list {
     border:0; 
     box-shadow:none;
     border-radius:4px; 
-  }
-  .multiple-select1 .list {
-    left:0;
-    right:auto;
-    width:200px; 
-  }
-  .multiple-select2 .list {
-    left:auto;
-    right:0;
-    width:200px; 
   }
   .nice-select .list li {
      color:var(--coolGray-600);
@@ -461,6 +457,14 @@ body::-webkit-scrollbar-thumb {
   .nice-select.open:after { 
     transform: rotate(0);
 } 
+.multiple-select1 .list {
+  left:0;
+  width:200px; 
+}
+.multiple-select2 .list {
+  right:0;
+  width:200px; 
+}
 /* DATATABLES STYLES */
 table.dataTable tbody tr:nth-child(odd) {
   background-color: var(--coolGray-50); 

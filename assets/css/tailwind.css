@@ -1086,6 +1086,10 @@ video {
 	margin-top: 1.5rem;
 }
 
+.mb-0 {
+	margin-bottom: 0px;
+}
+
 .block {
 	display: block;
 }
@@ -1824,6 +1828,21 @@ video {
 	padding-right: 5rem;
 }
 
+.py-5 {
+	padding-top: 1.25rem;
+	padding-bottom: 1.25rem;
+}
+
+.py-12 {
+	padding-top: 3rem;
+	padding-bottom: 3rem;
+}
+
+.py-40 {
+	padding-top: 10rem;
+	padding-bottom: 10rem;
+}
+
 .pt-9 {
 	padding-top: 2.25rem;
 }
@@ -2350,6 +2369,10 @@ video {
 		margin-right: 2.5rem;
 	}
 
+	.lg\:mb-0 {
+		margin-bottom: 0px;
+	}
+
 	.lg\:block {
 		display: block;
 	}
@@ -2525,6 +2548,16 @@ video {
 		padding-right: 3.5rem;
 	}
 
+	.lg\:py-5 {
+		padding-top: 1.25rem;
+		padding-bottom: 1.25rem;
+	}
+
+	.lg\:py-9 {
+		padding-top: 2.25rem;
+		padding-bottom: 2.25rem;
+	}
+
 	.lg\:pt-28 {
 		padding-top: 7.5rem;
 	}
@@ -2678,9 +2711,18 @@ video {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
 	}
 
+	.xl\:p-28 {
+		padding: 7.5rem;
+	}
+
 	.xl\:py-28 {
 		padding-top: 7.5rem;
 		padding-bottom: 7.5rem;
+	}
+
+	.xl\:py-60 {
+		padding-top: 15rem;
+		padding-bottom: 15rem;
 	}
 
 	.xl\:pr-10 {
