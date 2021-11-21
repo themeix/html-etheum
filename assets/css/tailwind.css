@@ -881,6 +881,14 @@ video {
 	right: 0.75rem;
 }
 
+.right-60 {
+	right: 15rem;
+}
+
+.left-60 {
+	left: 15rem;
+}
+
 .z-50 {
 	z-index: 50;
 }
