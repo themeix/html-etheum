@@ -392,6 +392,16 @@ body::-webkit-scrollbar-thumb {
     filter: blur(10px);
   }
 /* START NICESELECT STYLES */ 
+.client-slider-container .client-arrow{
+   visibility: hidden;
+   opacity: 0;
+   transition: .2s ease-in;
+} 
+.client-slider-container:hover .client-arrow{
+  visibility: visible;
+  opacity: 1;
+} 
+/* START NICESELECT STYLES */ 
 .nice-select {
     font-size: 16px; 
     padding-left: 14px; 
