@@ -2619,6 +2619,10 @@ video {
 		margin-top: 0px;
 	}
 
+	.xl\:block {
+		display: block;
+	}
+
 	.xl\:flex {
 		display: flex;
 	}
