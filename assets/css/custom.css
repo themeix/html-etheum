@@ -431,6 +431,11 @@ body::-webkit-scrollbar-thumb {
     width: 200px;
     line-height: 44px; 
  }
+ @media only screen and (max-width: 360px) {
+  .nice-select {
+    width: 100%; 
+ } 
+  }
   .nice-select .list {
     border:0; 
     box-shadow:none;
@@ -441,8 +446,8 @@ body::-webkit-scrollbar-thumb {
   }
   .nice-select .option.focus,.nice-select .option.selected.focus,.nice-select .option:hover {
     background-color:var(--coolGray-50);
-  }
-  .nice-select::after { 
+}
+.nice-select::after { 
     content: "";
     background-image: url(../images/multiselect-icon.png);  
     background-position: center;
@@ -453,8 +458,8 @@ body::-webkit-scrollbar-thumb {
     transform: rotate(0);  
     transition: none;  
     margin-top: -5px;
-  }
-  .nice-select.open:after { 
+}
+.nice-select.open:after { 
     transform: rotate(0);
 } 
 .multiple-select1 .list {
@@ -478,7 +483,7 @@ table.dataTable thead td, table.dataTable thead th{
 .dataTables_wrapper .dataTables_filter{
   color: var(--coolGray-600); 
   margin-bottom: 16px;
-}
+} 
 .dataTables_wrapper .dataTables_filter input{
   border: 1px solid var(--coolGray-300);
   border-radius: 4px; 
