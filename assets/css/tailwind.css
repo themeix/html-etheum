@@ -1481,6 +1481,11 @@ video {
 	border-color: rgba(156, 163, 175, var(--tw-border-opacity));
 }
 
+.border-coolGray-50 {
+	--tw-border-opacity: 1;
+	border-color: rgba(249, 250, 251, var(--tw-border-opacity));
+}
+
 .bg-teal-50 {
 	--tw-bg-opacity: 1;
 	background-color: rgba(204, 251, 241, var(--tw-bg-opacity));
