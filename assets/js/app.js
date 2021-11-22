@@ -6,8 +6,10 @@
   --------------------------
   */
   $(window).on('load', function() {
+     var boddy = $("body"); 
       var preLoder = $(".preloader");
       preLoder.fadeOut(800);
+      boddy.addClass('body-scroll');   
   });
   /*
   ------------------------  

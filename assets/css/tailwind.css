@@ -873,6 +873,18 @@ video {
 	bottom: 5rem;
 }
 
+.right-2\/4 {
+	right: 50%;
+}
+
+.bottom-60 {
+	bottom: 15rem;
+}
+
+.right-8 {
+	right: 2rem;
+}
+
 .z-50 {
 	z-index: 50;
 }
@@ -1876,6 +1888,10 @@ video {
 	padding-bottom: 2.5rem;
 }
 
+.pb-14 {
+	padding-bottom: 3.5rem;
+}
+
 .text-left {
 	text-align: left;
 }
@@ -2011,6 +2027,11 @@ video {
 	color: rgba(209, 213, 219, var(--tw-placeholder-opacity));
 }
 
+.placeholder-coolGray-400::placeholder {
+	--tw-placeholder-opacity: 1;
+	color: rgba(156, 163, 175, var(--tw-placeholder-opacity));
+}
+
 .opacity-0 {
 	opacity: 0;
 }
@@ -2055,6 +2076,10 @@ video {
 
 .duration-500 {
 	transition-duration: 500ms;
+}
+
+.duration-200 {
+	transition-duration: 200ms;
 }
 
 .hover\:border-teal-400:hover {
@@ -2633,6 +2658,10 @@ video {
 
 	.\32xl\:pt-20 {
 		padding-top: 5rem;
+	}
+
+	.\32xl\:pb-24 {
+		padding-bottom: 6rem;
 	}
 
 	.\32xl\:text-3xl {
