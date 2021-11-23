@@ -1806,10 +1806,6 @@ video {
 	padding-bottom: 0.5rem;
 }
 
-.pt-20 {
-	padding-top: 5rem;
-}
-
 .pr-2 {
 	padding-right: 0.5rem;
 }
@@ -1868,6 +1864,10 @@ video {
 
 .pt-28 {
 	padding-top: 7.5rem;
+}
+
+.pt-20 {
+	padding-top: 5rem;
 }
 
 .pb-10 {
@@ -2011,6 +2011,10 @@ video {
 
 .opacity-0 {
 	opacity: 0;
+}
+
+.opacity-25 {
+	opacity: 0.25;
 }
 
 .shadow {
@@ -2197,6 +2201,11 @@ video {
 	.md\:py-3 {
 		padding-top: 0.75rem;
 		padding-bottom: 0.75rem;
+	}
+
+	.md\:text-xl {
+		font-size: 1.25rem;
+		line-height: 1.75rem;
 	}
 }
 
@@ -2571,12 +2580,12 @@ video {
 		padding-bottom: 15rem;
 	}
 
-	.xl\:pt-28 {
-		padding-top: 7.5rem;
-	}
-
 	.xl\:pb-28 {
 		padding-bottom: 7.5rem;
+	}
+
+	.xl\:pt-28 {
+		padding-top: 7.5rem;
 	}
 
 	.xl\:pl-10 {
@@ -2644,5 +2653,9 @@ video {
 
 	.\32xl\:text-6xl {
 		font-size: 4rem;
+	}
+
+	.\32xl\:opacity-100 {
+		opacity: 1;
 	}
 }
