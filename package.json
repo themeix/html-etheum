@@ -71,7 +71,7 @@
 		"postcss": "8.3.11",
 		"postcss-import": "14.1.0",
 		"run-sequence": "2.2.1",
-		"sass": "1.43.4"
+		"sass": "1.54.3"
 	},
 	"homepage": "https://github.com/themeix/gulp-quickstart-pack#readme",
 	"main": "gulpfile.js"
