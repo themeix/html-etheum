@@ -46,7 +46,7 @@
 		"@fullhuman/postcss-purgecss": "4.0.3",
 		"ansi-colors": "4.1.1",
 		"concat": "1.0.3",
-		"del": "6.1.1",
+		"del": "7.0.0",
 		"gulp": "4.0.2",
 		"gulp-autoprefixer": "8.0.0",
 		"gulp-clean": "0.4.0",
