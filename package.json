@@ -68,7 +68,7 @@
 		"gulp-zip": "5.1.0",
 		"jshint": "2.13.5",
 		"jshint-stylish": "2.2.1",
-		"postcss": "8.4.16",
+		"postcss": "8.5.35",
 		"postcss-import": "14.1.0",
 		"run-sequence": "2.2.1",
 		"sass": "1.54.3"
