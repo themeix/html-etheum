@@ -66,7 +66,7 @@
 		"gulp-uglify": "3.0.2",
 		"gulp-update": "0.0.2",
 		"gulp-zip": "5.1.0",
-		"jshint": "2.13.5",
+		"jshint": "2.13.6",
 		"jshint-stylish": "2.2.1",
 		"postcss": "8.4.16",
 		"postcss-import": "14.1.0",
